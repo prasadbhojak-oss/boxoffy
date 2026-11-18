@@ -5994,3 +5994,16 @@ ramayana,Ramayana: Part 1,India,2026-11-14,,10,day,nett,72.9,INR_cr,,"Ramayana t
 ramayana,Ramayana: Part 1,India,2026-11-15,,11,day,nett,75,INR_cr,,"Ramayana tracker · to Wed 18 Nov (live) · nett, 14 days · ₹1,009.05 Cr gross",industry,final,Sun Day 11,2026-11-18T19:06Z,import:ramayana
 ramayana,Ramayana: Part 1,India,2026-11-16,,12,day,nett,32,INR_cr,,"Ramayana tracker · to Wed 18 Nov (live) · nett, 14 days · ₹1,009.05 Cr gross",industry,final,Mon Day 12,2026-11-18T19:06Z,import:ramayana
 ramayana,Ramayana: Part 1,India,2026-11-17,,13,day,nett,28.6,INR_cr,,"Ramayana tracker · to Wed 18 Nov (live) · nett, 14 days · ₹1,009.05 Cr gross",industry,final,Tue Day 13,2026-11-18T19:06Z,import:ramayana
+ramayana,,India,2026-11-17,,13,day,tickets,1381000,tickets,,industry figure,industry,final,Tue footfalls 13.81 lakh (was 13.70 lakh),2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
+ramayana,,India,2026-11-18,,14,day,nett,23.2,INR_cr,,industry figure,industry,live,"Wed live 10:18 PM IST, Hindi 16.50 Kannada 1.65 Telugu 1.30 Tamil 1.60 Malayalam 2.15",2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
+ramayana,,India,2026-11-18,,14,day,gross,27.65,INR_cr,,industry figure,industry,live,Wed live 10:18 PM IST,2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
+ramayana,,India,2026-11-18,,14,day,tickets,1127000,tickets,,industry figure,industry,live,11.27 lakh footfalls,2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
+ramayana,,India,2026-11-18,,14,day,shows,21357,count,,industry figure,industry,live,shows tracked 11:15 PM IST,2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
+ramayana,,India,2026-11-18,,14,day,occupancy,8,pct,,industry figure,industry,live,all shows tracked 11:15 PM IST,2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
+ramayana,,India,2026-11-18,2026-11-05,,to_date,nett,844.4,INR_cr,,industry figure,industry,live,14 days,2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
+ramayana,,India,2026-11-18,2026-11-05,,to_date,gross,1009.05,INR_cr,,industry figure,industry,live,14 days,2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
+ramayana,,India,2026-11-19,,15,presale,gross,11.05,INR_cr,,industry figure,industry,partial,"Thu advance with block seats, 12:00 AM IST 19 Nov; 7.54 without",2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
+ramayana,,India,2026-11-19,,15,presale,tickets,422000,tickets,,industry figure,industry,partial,"4.22 lakh, 12:00 AM IST",2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
+ramayana,,India,2026-11-19,,15,presale,shows,21932,count,,industry figure,industry,partial,12:00 AM IST,2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
+ramayana,,India,2026-11-18,,14,presale,gross,14.7,INR_cr,,industry figure,industry,final,Wed advance final 6 AM IST,2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
+ramayana,,Worldwide,2026-11-18,2026-11-05,,to_date,gross,1519.05,INR_cr,159900000,industry figure,industry,live,"industry worldwide to Wed (India 1009.05 + overseas 510), $ at 95",2026-11-18T19:46Z,inbox:ramayana-india-20261118-1350
