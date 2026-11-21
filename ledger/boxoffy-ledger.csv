@@ -6911,3 +6911,6 @@ ramayana,Ramayana: Part 1,India,2026-11-19,,15,day,nett,19.35,INR_cr,,"Ramayana 
 ramayana,Ramayana: Part 1,India,2026-11-20,,16,day,nett,16.3,INR_cr,,"Ramayana tracker · to Sat 21 Nov · nett, 17 days · ₹1,058.98 Cr gross",industry,final,Fri Day 16,2026-11-21T08:01Z,import:ramayana
 ramayana,Ramayana,India,2026-11-21,2026-11-21,17,day,nett,6.25,INR_cr,,"industry figure (day-wise page, 1:03 PM IST)",industry,live,Sat live 1:03 PM IST,2026-11-21T08:10:00Z,claude-chat
 ramayana,Ramayana,India,2026-11-21,2026-11-21,17,day,gross,7.38,INR_cr,,"industry figure (day-wise page, 1:03 PM IST)",industry,live,Sat live 1:03 PM IST,2026-11-21T08:10:00Z,claude-chat
+ramayana,Ramayana: Part 1,North America,2026-11-20,2026-11-04,,to_date,gross,26794000,USD,,Ramayana tracker · to Fri 20 Nov so far · actuals to Thu + our Friday count,industry,final,,2026-11-21T09:26Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-11-19,,15,day,gross,240000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Thu Day 15,2026-11-21T09:26Z,import:ramayana
+ramayana,Ramayana,North America,2026-11-19,2026-11-19,15,day,gross,235683,USD,235683,The Numbers (via Grok Total count build 1:20 AM CT),official,final,"domestic Thu 19 Nov; domestic to Thu $26,343,872",2026-11-21T09:30:00Z,claude-chat
