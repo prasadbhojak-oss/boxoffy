@@ -8345,3 +8345,7 @@ wildwood,Wildwood,North America,2026-11-22,2026-11-20,,weekend,gross,2111703,USD
 wildwood,Wildwood,North America,2026-11-22,,,to_date,gross,52200000,USD,,Comscore weekend actuals via The Numbers (Mon 23 Nov),official,final,"Week 47, 2026",2026-11-23T22:13Z,import:us
 wildwood,Wildwood,North America,2026-11-22,2026-11-20,,weekend,theaters,1302,count,,Comscore weekend actuals via The Numbers (Mon 23 Nov),official,final,"Week 47, 2026",2026-11-23T22:13Z,import:us
 wildwood,Wildwood,North America,2026-11-22,2026-11-20,,weekend,rank,10,rank,,Comscore weekend actuals via The Numbers (Mon 23 Nov),official,final,"Week 47, 2026",2026-11-23T22:13Z,import:us
+drishyam-3-the-conclusion,Drishyam: The Conclusion,India,2026-11-23,2026-10-02,,to_date,nett,381.13,INR_cr,,Boxoffy India chart sheet,industry,estimate,,2026-11-23T22:44Z,import:sheet
+drishyam-3-the-conclusion,Drishyam: The Conclusion,Worldwide,2026-11-23,2026-10-02,,to_date,gross,589.46,INR_cr,,Boxoffy India chart sheet,industry,estimate,,2026-11-23T22:44Z,import:sheet
+ramayana,Ramayana,India,2026-11-23,2026-11-05,,to_date,nett,955.45,INR_cr,,Boxoffy India chart sheet,industry,estimate,,2026-11-23T22:44Z,import:sheet
+ramayana,Ramayana,Worldwide,2026-11-23,2026-11-05,,to_date,gross,1704.65,INR_cr,,Boxoffy India chart sheet,industry,estimate,,2026-11-23T22:44Z,import:sheet
