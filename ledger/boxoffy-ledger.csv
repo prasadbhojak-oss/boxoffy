@@ -13400,3 +13400,14 @@ king,King,Germany,2026-11-24,,,listing,cinemas,1,count,,Boxoffy listing sweep,ou
 king,King,Germany,2026-11-24,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-24T16:44Z,import:king
 king,King,Sweden,2026-11-24,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-24T16:44Z,import:king
 king,King,Norway,2026-11-24,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-24T16:44Z,import:king
+ramayana,Ramayana: Part 1,North America,2026-11-23,2026-11-04,,to_date,gross,28805000,USD,,"Ramayana tracker · to Mon 23 Nov · $28,805,031 · published figure",industry,final,,2026-11-24T18:43Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-11-23,,19,day,gross,300000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Mon Day 19,2026-11-24T18:43Z,import:ramayana
+ramayana,Ramayana: Part 1,New Zealand,2026-11-23,2026-11-05,,to_date,gross,629000,USD,,"Ramayana tracker · to Mon 23 Nov · $628,630 · published figure",industry,final,,2026-11-24T18:43Z,import:ramayana
+ramayana,Ramayana: Part 1,New Zealand,2026-11-05,,1,day,gross,46000,USD,,"Ramayana tracker · to Mon 23 Nov · $628,630 · published figure",industry,final,Thu Day 1,2026-11-24T18:43Z,import:ramayana
+ramayana,Ramayana: Part 1,New Zealand,2026-11-06,,2,day,gross,64000,USD,,"Ramayana tracker · to Mon 23 Nov · $628,630 · published figure",industry,final,Fri Day 2,2026-11-24T18:43Z,import:ramayana
+ramayana,Ramayana: Part 1,New Zealand,2026-11-07,,3,day,gross,73000,USD,,"Ramayana tracker · to Mon 23 Nov · $628,630 · published figure",industry,final,Sat Day 3,2026-11-24T18:43Z,import:ramayana
+ramayana,Ramayana: Part 1,New Zealand,2026-11-08,,4,day,gross,46000,USD,,"Ramayana tracker · to Mon 23 Nov · $628,630 · published figure",industry,final,Sun Diwali,2026-11-24T18:43Z,import:ramayana
+ramayana,Ramayana: Part 1,New Zealand,2026-11-09,,5,day,gross,52000,USD,,"Ramayana tracker · to Mon 23 Nov · $628,630 · published figure",industry,final,Mon Day 5,2026-11-24T18:43Z,import:ramayana
+ramayana,Ramayana: Part 1,New Zealand,2026-11-11,2026-11-10,,period,gross,244000,USD,,"Ramayana tracker · to Mon 23 Nov · $628,630 · published figure",industry,estimate,Tue–Sun rest to 15 Nov · derived,2026-11-24T18:43Z,import:ramayana
+ramayana,Ramayana: Part 1,New Zealand,2026-11-13,2026-11-12,,period,gross,31000,USD,,"Ramayana tracker · to Mon 23 Nov · $628,630 · published figure",industry,estimate,Fri–Sat 20–21 Nov · est.,2026-11-24T18:43Z,import:ramayana
+ramayana,Ramayana: Part 1,New Zealand,2026-11-15,,11,day,gross,5000,USD,,"Ramayana tracker · to Mon 23 Nov · $628,630 · published figure",industry,estimate,Sun 22 Nov · our count,2026-11-24T18:43Z,import:ramayana
