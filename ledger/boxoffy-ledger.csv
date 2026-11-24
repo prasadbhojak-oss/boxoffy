@@ -13348,3 +13348,8 @@ ramayana,,India,2026-11-24,,20,day,occupancy,26,pct,,industry figure,industry,li
 ramayana,Ramayana: Part 1,North America,2026-11-23,2026-11-04,,to_date,gross,28817000,USD,,Ramayana tracker · to Mon 23 Nov · published to Sun + our Mon count,industry,final,,2026-11-24T12:41Z,import:ramayana
 avengers-doomsday,Avengers: Doomsday,Australia,2026-12-18,2026-12-17,,presale,tickets,25204,tickets,,Boxoffy seat count,ours,partial,"Event Cinemas only, Thu 17 + Fri 18 Dec, 46 cinemas, 1,353 sessions; read 24 Nov 2026 07:16 CT. HOYTS seats not readable.",2026-11-24T13:39Z,inbox:doomsday-20261124-1338
 avengers-doomsday,Avengers: Doomsday,Australia,2026-12-18,2026-12-17,,presale,gross,691000,AUD,456060,Boxoffy seat count,ours,partial,"Event Cinemas only, Thu 17 + Fri 18 Dec; read 24 Nov 2026 07:16 CT; USD at our rate.",2026-11-24T13:39Z,inbox:doomsday-20261124-1338
+ramayana,Ramayana: Part 1,Worldwide,2026-11-23,,,to_date,gross,1704.65,INR_cr,179400000,Boxoffy India board (industry figure),industry,final,,2026-11-24T13:44Z,import:board
+o-m-operation-mole,O.M Operation Mole,Worldwide,2026-11-23,,,to_date,gross,93.4,INR_cr,9800000,Boxoffy India board (industry figure),industry,final,,2026-11-24T13:44Z,import:board
+aakasamlo-oka-tara,Aakasamlo Oka Tara,Worldwide,2026-11-23,,,to_date,gross,27.45,INR_cr,2900000,Boxoffy India board (industry figure),industry,final,,2026-11-24T13:44Z,import:board
+ene-repeat,ENE Repeat,Worldwide,2026-11-23,,,to_date,gross,39.15,INR_cr,4100000,Boxoffy India board (industry figure),industry,final,,2026-11-24T13:44Z,import:board
+scene,Scene,Worldwide,2026-11-23,,,to_date,gross,265.15,INR_cr,27900000,Boxoffy India board (industry figure),industry,final,,2026-11-24T13:44Z,import:board
