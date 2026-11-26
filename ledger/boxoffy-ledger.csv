@@ -14029,3 +14029,11 @@ ramayana,Ramayana,Australia,2026-11-26,,,day,tickets,1061,tickets,,Boxoffy HOYTS
 ramayana,Ramayana,Thailand,2026-11-26,,,day,tickets,774,tickets,,Boxoffy Major Cineplex seat read,ours,final,79 shows,2026-11-26T19:44Z,claude
 ramayana,Ramayana,New Zealand,2026-11-26,,,day,tickets,98,tickets,,Boxoffy Event NZ seat read,ours,final,14 shows,2026-11-26T19:44Z,claude
 ramayana,Ramayana,Germany,2026-11-26,,,day,tickets,14,tickets,,"Grok seat read 1:12 PM CT, CineStar + CinemaxX",ours,partial,3 shows,2026-11-26T19:44Z,claude
+ramayana,Ramayana: Part 1,North America,2026-11-06,,2,day,gross,2420000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Fri Day 2,2026-11-26T20:49Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-11-07,,3,day,gross,3830000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Sat Day 3,2026-11-26T20:49Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-11-08,,4,day,gross,2700000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Sun Day 4,2026-11-26T20:49Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-11-11,,7,day,gross,1870000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Wed Day 7,2026-11-26T20:49Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-11-13,,9,day,gross,1430000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Fri Day 9,2026-11-26T20:49Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-11-21,,17,day,gross,880000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Sat Day 17,2026-11-26T20:49Z,import:ramayana
+avengers-doomsday,Avengers: Doomsday,Australia,2026-11-26,,,presale,tickets,27255,tickets,,"Boxoffy seat count, Event Cinemas (Thu 17 + Fri 18 Dec), world pass read 26 Nov 1:26 PM CT",ours,partial,"1,367 sessions, 256 screens, 11.5% full; Thu 17 Dec 17,454, Fri 18 Dec 9,801; up 658 since 25 Nov 10:13 PM CT read; HOYTS 1,975 showtimes at 50 cinemas not readable; floor",2026-11-26T20:49Z,claude
+avengers-doomsday,Avengers: Doomsday,Australia,2026-11-26,,,presale,gross,740845,AUD,488958,"Boxoffy seat count, Event Cinemas (Thu 17 + Fri 18 Dec), world pass read 26 Nov 1:26 PM CT",ours,partial,"A$740,845 on 27,255 tickets at assumed prices (our estimate of value); floor",2026-11-26T20:49Z,claude
