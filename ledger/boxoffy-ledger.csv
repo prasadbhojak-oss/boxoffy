@@ -13781,3 +13781,13 @@ ramayana,,India,2026-11-26,,22,presale,tickets,249000,tickets,,industry figure,i
 ramayana,,India,2026-11-26,,22,day,shows,15355,count,,industry figure,industry,live,"shows tracked today, 11:14 PM IST 25 Nov listing; 7% occupancy",2026-11-25T19:44Z,inbox:ramayana-india-20261125-1345
 avengers-doomsday,Avengers: Doomsday,Canada,2026-12-17,2026-12-17,,presale,tickets,183201,tickets,,Boxoffy seat count,ours,partial,"Cineplex public seat maps, occupied seats on 1,146 of 2,650 listed shows, Thu 17-Sun 20 Dec (Thu 45,529, Fri 51,103, Sat 48,741, Sun 37,828), 67.3% full of 272,018 seats; 3,075 more held (wheelchair/companion/broken) not counted. Reads 24 Nov 2:30 PM - 25 Nov 3:21 PM CT (Grok world pass 1521CT).",2026-11-25T22:20:00Z,claude-dd-scheduled
 avengers-doomsday,Avengers: Doomsday,Hong Kong,2026-12-16,2026-12-16,,presale,tickets,5060,tickets,,Boxoffy seat count,ours,partial,"Emperor Cinemas official showtimes listing (saleCount), 32 shows at 8 cinemas, 16-18 Dec, 84.6% full. Read 25 Nov 3:14 PM CT.",2026-11-25T22:20:00Z,claude-dd-scheduled
+ramayana,Ramayana,North America,2026-11-25,,,day,gross,390000,USD,,"Boxoffy Fandango + Cineplex seat count, 23.4K tickets by 7 PM CT + late shows",ours,estimate,Wednesday 25 Nov estimate,2026-11-26T02:59Z,claude
+ramayana,Ramayana,the UK,2026-11-25,,,day,tickets,2835,tickets,,Boxoffy Cineworld + Showcase seat read,ours,partial,104 shows,2026-11-26T02:59Z,claude
+ramayana,Ramayana,Australia,2026-11-25,,,day,tickets,1701,tickets,,Boxoffy HOYTS + Event seat read,ours,final,146 shows,2026-11-26T02:59Z,claude
+ramayana,Ramayana,New Zealand,2026-11-25,,,day,tickets,114,tickets,,Boxoffy Event NZ seat read,ours,final,20 shows,2026-11-26T02:59Z,claude
+ramayana,Ramayana,Thailand,2026-11-25,,,day,tickets,808,tickets,,Boxoffy Major Cineplex seat read,ours,partial,"46 shows read, most had played",2026-11-26T02:59Z,claude
+ramayana,Ramayana,Nepal,2026-11-25,,,day,tickets,953,tickets,,Boxoffy QFX seat read,ours,partial,"+98 held, 30 shows",2026-11-26T02:59Z,claude
+ramayana,Ramayana,Sri Lanka,2026-11-25,,,day,tickets,161,tickets,,Boxoffy Scope seat read,ours,partial,12 shows,2026-11-26T02:59Z,claude
+ramayana,Ramayana,Overseas,2026-11-25,,,day,gross,580000,USD,,Boxoffy count + estimate (week-3 ratio 0.55% of running total for unread markets),ours,estimate,ex-India Wednesday incl North America ~$390K,2026-11-26T02:59Z,claude
+ramayana,Ramayana,Worldwide,2026-11-25,,,day,gross,1790000,USD,,India industry gross ₹11.45 Cr + Boxoffy overseas estimate,ours,estimate,Wednesday 25 Nov,2026-11-26T02:59Z,claude
+ramayana,Ramayana,Worldwide,2026-11-25,2026-11-04,,to_date,gross,189460000,USD,,$183.0M published to Sun 22 Nov + Boxoffy Mon/Tue/Wed,ours,estimate,running total,2026-11-26T02:59Z,claude
