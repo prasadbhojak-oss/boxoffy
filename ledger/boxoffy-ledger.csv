@@ -13803,3 +13803,30 @@ avengers-doomsday,Avengers: Doomsday,Uruguay,2026-12-16,2026-12-16,,presale,tick
 avengers-doomsday,Avengers: Doomsday,Australia,2026-12-17,2026-12-17,,presale,tickets,26597,tickets,,Boxoffy seat count,ours,partial,"Event Cinemas public session data, 1367 sessions at 46 cinemas, Thu 17 + Fri 18 Dec, 11.21% of 237,310 seats. Read 25 Nov 22:13 CT. HOYTS not counted.",2026-11-26T04:46:32Z,claude-dd-scheduled
 avengers-doomsday,Avengers: Doomsday,India,2026-12-17,2026-12-17,,presale,tickets,240989,tickets,,Boxoffy seat count,ours,partial,"District public seat maps, opening day Thu 17 Dec: 1,636 shows at 235 cinemas, 57.5% full, 110 sold out, Rs 19.12 Cr gross. Read 25 Nov 22:10 CT.",2026-11-26T04:46:32Z,claude-dd-scheduled
 avengers-doomsday,Avengers: Doomsday,"World ex-North America, China, India",2026-12-16,2026-12-16,,presale,tickets,598676,tickets,,Boxoffy seat count,ours,partial,"Grok world pass 25 Nov 22:00 CT: 124 countries, 168,519 timed shows, seat maps read on 13,182 shows, 21.2% full.",2026-11-26T04:46:32Z,claude-dd-scheduled
+king,King,United States,2026-11-26,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,the UK,2026-11-26,,,listing,cinemas,20,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,UAE,2026-11-26,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Saudi Arabia,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Qatar,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Kuwait,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Oman,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Bahrain,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Australia,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,New Zealand,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Fiji,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Malaysia,2026-11-26,,,listing,cinemas,4,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Nepal,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Sri Lanka,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Germany,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-11-26T05:44Z,import:king
+king,King,Germany,2026-11-26,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Sweden,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+king,King,Norway,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-11-26T05:44Z,import:king
+king,King,Denmark,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-11-26T05:44Z,import:king
+king,King,Denmark,2026-11-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-26T05:44Z,import:king
+ramayana,,India,2026-11-25,,21,day,nett,9.5,INR_cr,,industry figure,industry,final,"Day 21 final, revised from 9.60; Hindi 6.65, Malayalam 1.10, Kannada 0.75, Tamil 0.70, Telugu 0.30",2026-11-26T05:44Z,inbox:ramayana-india-20261125-2350
+ramayana,,India,2026-11-25,,21,day,gross,11.35,INR_cr,,industry figure,industry,final,"Day 21 final, revised from 11.45",2026-11-26T05:44Z,inbox:ramayana-india-20261125-2350
+ramayana,,India,2026-11-25,2026-11-05,21,to_date,nett,982.45,INR_cr,,industry figure,industry,final,"21 days, all final",2026-11-26T05:44Z,inbox:ramayana-india-20261125-2350
+ramayana,,India,2026-11-25,2026-11-05,21,to_date,gross,1173.5,INR_cr,,industry figure,industry,final,"21 days, all final",2026-11-26T05:44Z,inbox:ramayana-india-20261125-2350
+ramayana,,India,2026-11-26,,22,day,nett,0.99,INR_cr,,industry figure,industry,live,"Day 22 live 11:03 AM IST; Hindi 0.74, Tamil 0.12, Kannada 0.09, Telugu 0.04",2026-11-26T05:44Z,inbox:ramayana-india-20261125-2350
+ramayana,,India,2026-11-26,,22,day,gross,1.17,INR_cr,,industry figure,industry,live,Day 22 live 11:03 AM IST,2026-11-26T05:44Z,inbox:ramayana-india-20261125-2350
+ramayana,,India,2026-11-26,,22,day,occupancy,8,pct,,industry figure,industry,live,"all shows tracked, 11:03 AM IST",2026-11-26T05:44Z,inbox:ramayana-india-20261125-2350
