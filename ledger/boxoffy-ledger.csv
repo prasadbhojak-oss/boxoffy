@@ -14855,3 +14855,21 @@ avengers-doomsday,Avengers: Doomsday,India,2026-12-20,2026-12-17,,presale,shows,
 avengers-doomsday,Avengers: Doomsday,India,2026-12-17,,1,presale,tickets,263311,tickets,,Boxoffy seat count,ours,partial,"District only, 1,670 shows, 239 cinemas, 60.7% full, read 28 Nov 4:11 AM CT",2026-11-28T10:49Z,claude-doomsday-3h
 avengers-doomsday,Avengers: Doomsday,India,2026-12-17,,1,presale,gross,20.49,INR_cr,,Boxoffy seat count,ours,partial,"District only, read 28 Nov 4:11 AM CT",2026-11-28T10:49Z,claude-doomsday-3h
 avengers-doomsday,Avengers: Doomsday,Australia,2026-12-18,2026-12-17,,presale,tickets,28565,tickets,,Boxoffy seat count,ours,partial,"Event Cinemas only, 1,368 sessions, 46 cinemas, read 28 Nov 1:42 AM CT",2026-11-28T10:49Z,claude-doomsday-3h
+king,King,the UK,2026-11-28,,,listing,cinemas,21,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T11:49Z,import:king
+king,King,Australia,2026-11-28,,,listing,cinemas,8,count,,Boxoffy listing sweep,ours,final,booking open,2026-11-28T11:49Z,import:king
+king,King,Australia,2026-11-28,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T11:49Z,import:king
+king,King,Australia,2026-11-28,,,presale,tickets,38,tickets,,Boxoffy listing sweep,ours,partial,,2026-11-28T11:49Z,import:king
+king,King,Australia,2026-12-25,,,presale,tickets,2,tickets,,Boxoffy seat count,ours,partial,"HOYTS Chatswood Mandarin 1 session (sold only, not 'unavailable'); advance read 28 Nov 05:19-05:45 CT",2026-11-28T11:49Z,king-presales-task
+king,King,Australia,2026-12-26,,,presale,tickets,36,tickets,,Boxoffy seat count,ours,partial,"HOYTS 7 sessions read (Belconnen 21, Chadstone 7, Bankstown 6, Joondalup 2, Garden City/Ipswich/Tweed 0); Greensborough HTTP 503 not read; advance read 28 Nov 05:19-05:45 CT",2026-11-28T11:49Z,king-presales-task
+king,King,Australia,2026-12-25,,,listing,shows,1,count,,Boxoffy seat count,ours,partial,HOYTS; advance read 28 Nov 05:19-05:45 CT,2026-11-28T11:49Z,king-presales-task
+king,King,Australia,2026-12-26,,,listing,shows,7,count,,Boxoffy seat count,ours,partial,HOYTS sessions read; Greensborough not read (503); advance read 28 Nov 05:19-05:45 CT,2026-11-28T11:49Z,king-presales-task
+king,King,Australia,2026-12-24,,,listing,cinemas,11,count,,Boxoffy seat count,ours,partial,"HOYTS cinemas listing King (Hindi, Eng Sub); Event none; advance read 28 Nov 05:19-05:45 CT",2026-11-28T11:49Z,king-presales-task
+king,King,Germany,2026-12-24,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,Filmhaus Langerringen seat map 0 of 130; advance read 28 Nov 05:19-05:45 CT,2026-11-28T11:49Z,king-presales-task
+king,King,Germany,2026-12-25,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,Filmhaus Langerringen seat map 0 of 130; advance read 28 Nov 05:19-05:45 CT,2026-11-28T11:49Z,king-presales-task
+king,King,Germany,2026-12-26,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,Filmhaus Langerringen seat map 0 of 130; advance read 28 Nov 05:19-05:45 CT,2026-11-28T11:49Z,king-presales-task
+king,King,Germany,2026-12-28,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,Filmhaus Langerringen seat map 0 of 130; advance read 28 Nov 05:19-05:45 CT,2026-11-28T11:49Z,king-presales-task
+king,King,Germany,2026-12-24,,,listing,shows,2,count,,Boxoffy seat count,ours,partial,Filmstarts: Langerringen 13:00 + Apollo Wiesbaden 14:00; advance read 28 Nov 05:19-05:45 CT,2026-11-28T11:49Z,king-presales-task
+king,King,Germany,2026-12-24,,,listing,cinemas,4,count,,Boxoffy seat count,ours,partial,"Langerringen, Wiesbaden, Karlsruhe, Düsseldorf; advance read 28 Nov 05:19-05:45 CT",2026-11-28T11:49Z,king-presales-task
+king,King,the UK,2026-12-24,,,listing,cinemas,19,count,,Boxoffy seat count,ours,partial,"7 The Light + 12 Reel listed, none booking; Cineworld/Showcase 0 sessions 23-26 Dec; advance read 28 Nov 05:19-05:45 CT",2026-11-28T11:49Z,king-presales-task
+king,King,the UK,2026-12-24,,,listing,shows,0,count,,Boxoffy seat count,ours,partial,no sessions at any chain read; advance read 28 Nov 05:19-05:45 CT,2026-11-28T11:49Z,king-presales-task
+king,King,Italy,2026-12-24,,,listing,cinemas,0,count,,Boxoffy seat count,ours,partial,"not on ComingSoon.it 24 Dec calendar, no MYmovies page; advance read 28 Nov 05:19-05:45 CT",2026-11-28T11:49Z,king-presales-task
