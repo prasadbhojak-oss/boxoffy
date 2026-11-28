@@ -14958,3 +14958,5 @@ cosmic-samson,Cosmic Samson,Worldwide,2026-11-27,,,to_date,gross,0.95,INR_cr,100
 lakshmiputhra,Lakshmiputhra,India,2026-11-27,,1,day,nett,0.46,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
 lakshmiputhra,Lakshmiputhra,India,2026-11-27,,,to_date,nett,0.46,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
 lakshmiputhra,Lakshmiputhra,Worldwide,2026-11-27,,,to_date,gross,0.51,INR_cr,100000,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+avengers-doomsday,Avengers: Doomsday,Australia,2026-12-18,2026-12-17,,presale,tickets,28788,tickets,,Boxoffy seat count,ours,partial,"Event Cinemas only, 1,368 sessions, 46 cinemas, 12.2% full, read 28 Nov 7:36 AM CT (up 223 since 1:42 AM CT)",2026-11-28T14:20Z,claude-doomsday-3h
+avengers-doomsday,Avengers: Doomsday,Australia,2026-12-18,2026-12-17,,presale,gross,778880,AUD,514061,Boxoffy seat count,ours,partial,"Event Cinemas only, value at assumed prices, read 28 Nov 7:36 AM CT",2026-11-28T14:20Z,claude-doomsday-3h
