@@ -14638,3 +14638,26 @@ maatrubhumi,Maatrubhumi,Australia,2026-12-04,,,presale,tickets,10,tickets,,Boxof
 ramayana,Ramayana: Part 1,North America,2026-11-27,2026-11-04,,to_date,gross,30482000,USD,,Ramayana tracker · to Fri 27 Nov · $30.09M to Thu published + Fri ~$395K our count,industry,final,,2026-11-28T04:49Z,import:ramayana
 avengers-doomsday,,India,2026-12-17,,1,presale,tickets,261708,tickets,,Boxoffy seat count,ours,live,"District only, Thu 17 Dec, 1,670 shows at 239 cinemas, 60.3% full, 125 sold out, read 27 Nov 10:15 PM CT; a subset of the market",2026-11-28T04:49Z,inbox:doomsday-20261127-2230
 avengers-doomsday,,India,2026-12-17,,1,presale,gross,20.35,INR_cr,,Boxoffy seat count,ours,live,"District only, Thu 17 Dec, read 27 Nov 10:15 PM CT",2026-11-28T04:49Z,inbox:doomsday-20261127-2230
+king,King,United States,2026-11-28,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,the UK,2026-11-28,,,listing,cinemas,20,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,UAE,2026-11-28,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Saudi Arabia,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Qatar,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Kuwait,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Oman,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Bahrain,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Australia,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-11-28T05:29Z,import:king
+king,King,Australia,2026-11-28,,,listing,cinemas,10,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,New Zealand,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Fiji,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Malaysia,2026-11-28,,,listing,cinemas,4,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Nepal,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Sri Lanka,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Germany,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-11-28T05:29Z,import:king
+king,King,Germany,2026-11-28,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Sweden,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+king,King,Norway,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-11-28T05:29Z,import:king
+king,King,Denmark,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-11-28T05:29Z,import:king
+king,King,Denmark,2026-11-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-28T05:29Z,import:king
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-27,,1,day,nett,4,INR_cr,,"Sacnilk (early estimate, 7,251 shows, 11% occupancy)",industry,estimate,,2026-11-28T05:29Z,claude
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-27,,1,day,gross,4.7,INR_cr,,"Sacnilk (early estimate, 7,251 shows, 11% occupancy)",industry,estimate,,2026-11-28T05:29Z,claude
