@@ -14875,3 +14875,55 @@ king,King,the UK,2026-12-24,,,listing,shows,0,count,,Boxoffy seat count,ours,par
 king,King,Italy,2026-12-24,,,listing,cinemas,0,count,,Boxoffy seat count,ours,partial,"not on ComingSoon.it 24 Dec calendar, no MYmovies page; advance read 28 Nov 05:19-05:45 CT",2026-11-28T11:49Z,king-presales-task
 avengers-doomsday,Avengers: Doomsday,United States,2026-11-25,,,presale,gross,100000000,USD,100000000,Deadline,industry,live,"US presales past $100M (floor), Deadline 25 Nov 2026; re-confirmed 28 Nov, no newer approved figure",2026-11-28T12:54Z,claude-doomsday-global
 avengers-doomsday,Avengers: Doomsday,Australia,2026-09-25,,,presale,gross,1000000,AUD,650000,Disney via Variety Australia / THR Australia,industry,live,More than A$1M in first 24 hours of presales (floor); re-confirmed 28 Nov,2026-11-28T12:54Z,claude-doomsday-global
+ramayana,Ramayana: Part 1,India,2026-11-27,,23,day,nett,8.45,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, day-wise table",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+ramayana,Ramayana: Part 1,India,2026-11-27,2026-11-27,,week,nett,8.45,INR_cr,,Sacnilk,industry,partial,"Fri 27 Nov - Thu 3 Dec week, 1 day so far",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+ramayana,Ramayana: Part 1,India,2026-11-27,2026-11-05,,to_date,nett,1000.55,INR_cr,,Sacnilk,industry,final,"to Fri 27 Nov, 23 days",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+ramayana,Ramayana: Part 1,Worldwide,2026-11-27,2026-11-05,,to_date,gross,1790.1,INR_cr,,Sacnilk,industry,final,worldwide gross to Fri 27 Nov; $188.4M at Rs95/$ (ours),2026-11-28T13:44Z,inbox:india-board-20261128-0745
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-27,,1,day,nett,4,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, day-wise table",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-27,2026-11-27,,week,nett,4,INR_cr,,Sacnilk,industry,partial,"Fri 27 Nov - Thu 3 Dec week, 1 day so far",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-27,2026-11-27,,to_date,nett,4,INR_cr,,Sacnilk,industry,final,"to Fri 27 Nov, 1 days",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+yeh-prem-mol-liya,Yeh Prem Mol Liya,Worldwide,2026-11-27,2026-11-27,,to_date,gross,8.45,INR_cr,,Sacnilk,industry,final,worldwide gross to Fri 27 Nov; $0.9M at Rs95/$ (ours),2026-11-28T13:44Z,inbox:india-board-20261128-0745
+gunmaaster-g9,Gunmaaster G9,India,2026-11-27,,1,day,nett,3.65,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, day-wise table",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+gunmaaster-g9,Gunmaaster G9,India,2026-11-27,2026-11-27,,week,nett,3.65,INR_cr,,Sacnilk,industry,partial,"Fri 27 Nov - Thu 3 Dec week, 1 day so far",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+gunmaaster-g9,Gunmaaster G9,India,2026-11-27,2026-11-27,,to_date,nett,3.65,INR_cr,,Sacnilk,industry,final,"to Fri 27 Nov, 1 days",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+gunmaaster-g9,Gunmaaster G9,Worldwide,2026-11-27,2026-11-27,,to_date,gross,4.6,INR_cr,,Sacnilk,industry,final,worldwide gross to Fri 27 Nov; $0.5M at Rs95/$ (ours),2026-11-28T13:44Z,inbox:india-board-20261128-0745
+aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-11-27,,8,day,nett,2.8,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, day-wise table",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-11-27,2026-11-27,,week,nett,2.8,INR_cr,,Sacnilk,industry,partial,"Fri 27 Nov - Thu 3 Dec week, 1 day so far",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-11-27,2026-11-20,,to_date,nett,27.85,INR_cr,,Sacnilk,industry,final,"to Fri 27 Nov, 8 days",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+aakasamlo-oka-tara,Aakasamlo Oka Tara,Worldwide,2026-11-27,2026-11-20,,to_date,gross,46.33,INR_cr,,Sacnilk,industry,final,worldwide gross to Fri 27 Nov; $4.9M at Rs95/$ (ours),2026-11-28T13:44Z,inbox:india-board-20261128-0745
+o-m-operation-mole,O.M Operation Mole,India,2026-11-27,,8,day,nett,2.47,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, day-wise table",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+o-m-operation-mole,O.M Operation Mole,India,2026-11-27,2026-11-27,,week,nett,2.47,INR_cr,,Sacnilk,industry,partial,"Fri 27 Nov - Thu 3 Dec week, 1 day so far",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+o-m-operation-mole,O.M Operation Mole,India,2026-11-27,2026-11-20,,to_date,nett,71.77,INR_cr,,Sacnilk,industry,final,"to Fri 27 Nov, 8 days",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+o-m-operation-mole,O.M Operation Mole,Worldwide,2026-11-27,2026-11-20,,to_date,gross,114.3,INR_cr,,Sacnilk,industry,final,worldwide gross to Fri 27 Nov; $12.0M at Rs95/$ (ours),2026-11-28T13:44Z,inbox:india-board-20261128-0745
+bhogi,Bhogi,India,2026-11-27,,1,day,nett,1.9,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, day-wise table",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+bhogi,Bhogi,India,2026-11-27,2026-11-27,,week,nett,1.9,INR_cr,,Sacnilk,industry,partial,"Fri 27 Nov - Thu 3 Dec week, 1 day so far",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+bhogi,Bhogi,India,2026-11-27,2026-11-27,,to_date,nett,1.9,INR_cr,,Sacnilk,industry,final,"to Fri 27 Nov, 1 days",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+bhogi,Bhogi,Worldwide,2026-11-27,2026-11-27,,to_date,gross,2.53,INR_cr,,Sacnilk,industry,final,worldwide gross to Fri 27 Nov; $0.3M at Rs95/$ (ours),2026-11-28T13:44Z,inbox:india-board-20261128-0745
+hail-mary,Hail Mary,India,2026-11-27,,2,day,nett,1.2,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, day-wise table",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+hail-mary,Hail Mary,India,2026-11-27,2026-11-27,,week,nett,1.2,INR_cr,,Sacnilk,industry,partial,"Fri 27 Nov - Thu 3 Dec week, 1 day so far",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+hail-mary,Hail Mary,India,2026-11-27,2026-11-26,,to_date,nett,1.95,INR_cr,,Sacnilk,industry,final,"to Fri 27 Nov, 2 days",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+hail-mary,Hail Mary,Worldwide,2026-11-27,2026-11-26,,to_date,gross,2.27,INR_cr,,Sacnilk,industry,final,worldwide gross to Fri 27 Nov; $0.2M at Rs95/$ (ours),2026-11-28T13:44Z,inbox:india-board-20261128-0745
+ene-repeat,ENE Repeat,India,2026-11-27,,9,day,nett,1.1,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, day-wise table",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+ene-repeat,ENE Repeat,India,2026-11-27,2026-11-27,,week,nett,1.1,INR_cr,,Sacnilk,industry,partial,"Fri 27 Nov - Thu 3 Dec week, 1 day so far",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+ene-repeat,ENE Repeat,India,2026-11-27,2026-11-19,,to_date,nett,25.65,INR_cr,,Sacnilk,industry,final,"to Fri 27 Nov, 9 days",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+ene-repeat,ENE Repeat,Worldwide,2026-11-27,2026-11-19,,to_date,gross,49.3,INR_cr,,Sacnilk,industry,final,worldwide gross to Fri 27 Nov; $5.2M at Rs95/$ (ours),2026-11-28T13:44Z,inbox:india-board-20261128-0745
+cosmic-samson,Cosmic Samson,India,2026-11-27,,1,day,nett,0.82,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, day-wise table",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+cosmic-samson,Cosmic Samson,India,2026-11-27,2026-11-27,,week,nett,0.82,INR_cr,,Sacnilk,industry,partial,"Fri 27 Nov - Thu 3 Dec week, 1 day so far",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+cosmic-samson,Cosmic Samson,India,2026-11-27,2026-11-27,,to_date,nett,0.82,INR_cr,,Sacnilk,industry,final,"to Fri 27 Nov, 1 days",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+cosmic-samson,Cosmic Samson,Worldwide,2026-11-27,2026-11-27,,to_date,gross,0.95,INR_cr,,Sacnilk,industry,final,worldwide gross to Fri 27 Nov; $0.1M at Rs95/$ (ours),2026-11-28T13:44Z,inbox:india-board-20261128-0745
+lakshmiputhra,Lakshmiputhra,India,2026-11-27,,1,day,nett,0.46,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, day-wise table",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+lakshmiputhra,Lakshmiputhra,India,2026-11-27,2026-11-27,,week,nett,0.46,INR_cr,,Sacnilk,industry,partial,"Fri 27 Nov - Thu 3 Dec week, 1 day so far",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+lakshmiputhra,Lakshmiputhra,India,2026-11-27,2026-11-27,,to_date,nett,0.46,INR_cr,,Sacnilk,industry,final,"to Fri 27 Nov, 1 days",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+lakshmiputhra,Lakshmiputhra,Worldwide,2026-11-27,2026-11-27,,to_date,gross,0.51,INR_cr,,Sacnilk,industry,final,worldwide gross to Fri 27 Nov; $0.1M at Rs95/$ (ours),2026-11-28T13:44Z,inbox:india-board-20261128-0745
+scene,Scene,India,2026-11-27,,22,day,nett,0.38,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, latest-collection list; below board top 10",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+scene,Scene,India,2026-11-27,,,to_date,nett,153.05,INR_cr,,Sacnilk,industry,final,to Fri 27 Nov,2026-11-28T13:44Z,inbox:india-board-20261128-0745
+sadhak-bamakhyapa,Sadhak Bamakhyapa,India,2026-11-27,,8,day,nett,0.34,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, latest-collection list; below board top 10",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+appakutty,Appakutty,India,2026-11-27,,8,day,nett,0.28,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, latest-collection list; below board top 10",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+godzilla-minus-zero,Godzilla Minus Zero,India,2026-11-27,,8,day,nett,0.27,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, latest-collection list; below board top 10",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+godzilla-minus-zero,Godzilla Minus Zero,India,2026-11-27,,,to_date,nett,4.8,INR_cr,,Sacnilk,industry,final,to Fri 27 Nov,2026-11-28T13:44Z,inbox:india-board-20261128-0745
+the-hunger-games-sunrise-on-the-reaping,The Hunger Games: Sunrise on the Reaping,India,2026-11-27,,8,day,nett,0.14,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, latest-collection list; below board top 10",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+aadi-anant,Aadi Anant,India,2026-11-27,,16,day,nett,0.09,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, latest-collection list; below board top 10",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+brindavihari,Brindavihari,India,2026-11-27,,8,day,nett,0.06,INR_cr,,Sacnilk,industry,final,"Fri 27 Nov, latest-collection list; below board top 10",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+ene-repeat,ENE Repeat,India,2026-11-26,,8,day,nett,1.4,INR_cr,,Sacnilk,industry,final,revised from 1.30 (Sacnilk day-wise now shows 1.40),2026-11-28T13:44Z,inbox:india-board-20261128-0745
+ene-repeat,ENE Repeat,India,2026-11-26,2026-11-19,,week,nett,24.55,INR_cr,,Sacnilk,industry,final,"Week 1 Days 1-8 final, revised from 24.45",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+hail-mary,Hail Mary,India,2026-11-26,,1,day,nett,0.75,INR_cr,,Sacnilk,industry,final,"Day 1 Thu 26 Nov, unchanged",2026-11-28T13:44Z,inbox:india-board-20261128-0745
