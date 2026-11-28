@@ -15010,3 +15010,5 @@ yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-27,,1,day,nett,4,INR_cr,,"Sacn
 yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-27,,1,day,gross,4.7,INR_cr,,"Sacnilk (day 1 report, marked final, updated 27 Nov 10:12 PM IST)",industry,final,,2026-11-28T17:29Z,claude
 yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-28,,2,day,nett,2.28,INR_cr,,"Sacnilk live early estimate through 4:03 PM IST, as reported by India TV (partial day)",industry,estimate,,2026-11-28T17:29Z,claude
 yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-28,,2,day,gross,2.69,INR_cr,,Sacnilk live early estimate through 4:03 PM IST via India TV (2-day gross 7.39 minus day 1 gross 4.70; partial day),industry,estimate,,2026-11-28T17:29Z,claude
+ramayana,Ramayana: Part 1,North America,2026-11-27,2026-11-04,,to_date,gross,30527000,USD,,"Ramayana tracker · to Fri 27 Nov · published figure, $30,526,625",industry,final,,2026-11-28T18:49Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-11-27,,23,day,gross,440000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Fri Day 23,2026-11-28T18:49Z,import:ramayana
