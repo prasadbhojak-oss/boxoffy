@@ -14927,3 +14927,34 @@ brindavihari,Brindavihari,India,2026-11-27,,8,day,nett,0.06,INR_cr,,Sacnilk,indu
 ene-repeat,ENE Repeat,India,2026-11-26,,8,day,nett,1.4,INR_cr,,Sacnilk,industry,final,revised from 1.30 (Sacnilk day-wise now shows 1.40),2026-11-28T13:44Z,inbox:india-board-20261128-0745
 ene-repeat,ENE Repeat,India,2026-11-26,2026-11-19,,week,nett,24.55,INR_cr,,Sacnilk,industry,final,"Week 1 Days 1-8 final, revised from 24.45",2026-11-28T13:44Z,inbox:india-board-20261128-0745
 hail-mary,Hail Mary,India,2026-11-26,,1,day,nett,0.75,INR_cr,,Sacnilk,industry,final,"Day 1 Thu 26 Nov, unchanged",2026-11-28T13:44Z,inbox:india-board-20261128-0745
+ramayana,Ramayana: Part 1,India,2026-11-27,,23,day,nett,8.45,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+ramayana,Ramayana: Part 1,India,2026-11-27,,,to_date,nett,1000.55,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+ramayana,Ramayana: Part 1,Worldwide,2026-11-27,,,to_date,gross,1790.1,INR_cr,188400000,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-27,,1,day,nett,4,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-27,,,to_date,nett,4,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+yeh-prem-mol-liya,Yeh Prem Mol Liya,Worldwide,2026-11-27,,,to_date,gross,8.45,INR_cr,900000,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+gunmaaster-g9,Gunmaaster G9,India,2026-11-27,,1,day,nett,3.65,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+gunmaaster-g9,Gunmaaster G9,India,2026-11-27,,,to_date,nett,3.65,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+gunmaaster-g9,Gunmaaster G9,Worldwide,2026-11-27,,,to_date,gross,4.6,INR_cr,500000,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-11-27,,8,day,nett,2.8,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-11-27,,,to_date,nett,27.85,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+aakasamlo-oka-tara,Aakasamlo Oka Tara,Worldwide,2026-11-27,,,to_date,gross,46.33,INR_cr,4900000,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+o-m-operation-mole,O.M Operation Mole,India,2026-11-27,,8,day,nett,2.47,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+o-m-operation-mole,O.M Operation Mole,India,2026-11-27,,,to_date,nett,71.77,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+o-m-operation-mole,O.M Operation Mole,Worldwide,2026-11-27,,,to_date,gross,114.3,INR_cr,12000000,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+bhogi,Bhogi,India,2026-11-27,,1,day,nett,1.9,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+bhogi,Bhogi,India,2026-11-27,,,to_date,nett,1.9,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+bhogi,Bhogi,Worldwide,2026-11-27,,,to_date,gross,2.53,INR_cr,300000,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+hail-mary,Hail Mary,India,2026-11-27,,2,day,nett,1.2,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+hail-mary,Hail Mary,India,2026-11-27,,,to_date,nett,1.95,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+hail-mary,Hail Mary,Worldwide,2026-11-27,,,to_date,gross,2.27,INR_cr,200000,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+ene-repeat,ENE Repeat,India,2026-11-26,,8,day,nett,1.4,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+ene-repeat,ENE Repeat,India,2026-11-27,,9,day,nett,1.1,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+ene-repeat,ENE Repeat,India,2026-11-27,,,to_date,nett,25.65,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+ene-repeat,ENE Repeat,Worldwide,2026-11-27,,,to_date,gross,49.3,INR_cr,5200000,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+cosmic-samson,Cosmic Samson,India,2026-11-27,,1,day,nett,0.82,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+cosmic-samson,Cosmic Samson,India,2026-11-27,,,to_date,nett,0.82,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+cosmic-samson,Cosmic Samson,Worldwide,2026-11-27,,,to_date,gross,0.95,INR_cr,100000,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+lakshmiputhra,Lakshmiputhra,India,2026-11-27,,1,day,nett,0.46,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+lakshmiputhra,Lakshmiputhra,India,2026-11-27,,,to_date,nett,0.46,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
+lakshmiputhra,Lakshmiputhra,Worldwide,2026-11-27,,,to_date,gross,0.51,INR_cr,100000,Boxoffy India board (industry figure),industry,final,,2026-11-28T13:49Z,import:board
