@@ -16503,3 +16503,106 @@ king,King,Germany,2026-12-25,2026-11-29,,listing,shows,1,count,,Boxoffy Filmstar
 king,King,Germany,2026-12-26,2026-11-29,,listing,shows,1,count,,Boxoffy Filmstarts read,ours,partial,Filmstarts: Langerringen,2026-11-29T11:49Z,claude
 king,King,UK,2026-12-24,2026-11-29,,listing,shows,0,count,,Boxoffy Cineworld/Piccadilly read,ours,partial,"Cineworld/Showcase reader (id 1000039097): 0 King sessions 23-26 Dec; Piccadilly only King Of Salangpur (different film); 19 The Light/Reel cinemas list King, booking not open",2026-11-29T11:49Z,claude
 king,King,Italy,2026-12-24,2026-11-29,,listing,shows,0,count,,Boxoffy web check,ours,partial,"Not listed: no MYmovies film page, not on MYmovies coming-soon list; The Space Cinema blocked (403 challenge); read 29 Nov 05:30 CT",2026-11-29T11:49Z,claude
+ramayana,Ramayana: Part 1,India,2026-11-28,,24,day,nett,14.65,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+ramayana,Ramayana: Part 1,India,2026-11-28,,,to_date,nett,1015.2,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+ramayana,Ramayana: Part 1,Worldwide,2026-11-28,,,to_date,gross,1814.55,INR_cr,191000000,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-27,,1,day,nett,3.75,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-28,,2,day,nett,5.25,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-28,,,to_date,nett,9,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+yeh-prem-mol-liya,Yeh Prem Mol Liya,Worldwide,2026-11-28,,,to_date,gross,18.55,INR_cr,2000000,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-11-28,,9,day,nett,4.65,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-11-28,,,to_date,nett,32.5,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+aakasamlo-oka-tara,Aakasamlo Oka Tara,Worldwide,2026-11-28,,,to_date,gross,54.23,INR_cr,5700000,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+gunmaaster-g9,Gunmaaster G9,India,2026-11-28,,2,day,nett,4.35,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+gunmaaster-g9,Gunmaaster G9,India,2026-11-28,,,to_date,nett,8,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+gunmaaster-g9,Gunmaaster G9,Worldwide,2026-11-28,,,to_date,gross,10.3,INR_cr,1100000,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+o-m-operation-mole,O.M Operation Mole,India,2026-11-28,,9,day,nett,3.33,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+o-m-operation-mole,O.M Operation Mole,India,2026-11-28,,,to_date,nett,75.1,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+o-m-operation-mole,O.M Operation Mole,Worldwide,2026-11-28,,,to_date,gross,118.65,INR_cr,12500000,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+hail-mary,Hail Mary,India,2026-11-28,,3,day,nett,1.83,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+hail-mary,Hail Mary,India,2026-11-28,,,to_date,nett,3.78,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+ene-repeat,ENE Repeat,India,2026-11-28,,10,day,nett,1.69,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+ene-repeat,ENE Repeat,India,2026-11-28,,,to_date,nett,27.34,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+ene-repeat,ENE Repeat,Worldwide,2026-11-28,,,to_date,gross,49.3,INR_cr,5200000,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+bhogi,Bhogi,India,2026-11-28,,2,day,nett,1.37,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+bhogi,Bhogi,India,2026-11-28,,,to_date,nett,3.27,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+bhogi,Bhogi,Worldwide,2026-11-28,,,to_date,gross,4.06,INR_cr,400000,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+cosmic-samson,Cosmic Samson,India,2026-11-28,,2,day,nett,0.92,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+cosmic-samson,Cosmic Samson,India,2026-11-28,,,to_date,nett,1.74,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+scene,Scene,India,2026-11-27,,22,day,nett,0.38,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+scene,Scene,India,2026-11-28,,23,day,nett,0.71,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+scene,Scene,India,2026-11-28,,,to_date,nett,153.76,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+scene,Scene,Worldwide,2026-11-28,,,to_date,gross,267.32,INR_cr,28100000,Boxoffy India board (industry figure),industry,final,,2026-11-29T13:49Z,import:board
+ramayana,Ramayana: Part 1,North America,2026-11-28,2026-11-04,,to_date,gross,31006000,USD,,Ramayana tracker · to Sat 28 Nov · $30.53M to Fri 27 (published) + Sat ~$479K (our count),industry,final,,2026-11-29T13:49Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-27,2026-11-05,,to_date,gross,6350000,USD,,"Ramayana tracker · to Fri 27 Nov · $6.28M to Wed 25 (published) + our count, with Ireland",industry,final,,2026-11-29T13:49Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-05,,1,day,gross,2840000,USD,,"Ramayana tracker · to Fri 27 Nov · $6.28M to Wed 25 (published) + our count, with Ireland",industry,final,Wk 1 5–8 Nov · £2.2M official,2026-11-29T13:49Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-06,,2,day,gross,2580000,USD,,"Ramayana tracker · to Fri 27 Nov · $6.28M to Wed 25 (published) + our count, with Ireland",industry,final,Wk 2 9–15 Nov · official,2026-11-29T13:49Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-07,,3,day,gross,770000,USD,,"Ramayana tracker · to Fri 27 Nov · $6.28M to Wed 25 (published) + our count, with Ireland",industry,final,Wk 3 16–22 Nov · official,2026-11-29T13:49Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-09,2026-11-08,,period,gross,160000,USD,,"Ramayana tracker · to Fri 27 Nov · $6.28M to Wed 25 (published) + our count, with Ireland",industry,final,Mon–Fri 23–27 Nov · published + our count,2026-11-29T13:49Z,import:ramayana
+avengers-doomsday,Avengers: Doomsday,United States,2026-11-25,,,presale,gross,100000000,USD,100000000,Deadline,industry,live,"US presales past $100M (floor), Deadline 25 Nov 2026; re-confirmed 29 Nov, no newer approved figure",2026-11-29T13:49Z,claude-doomsday-global
+avengers-doomsday,Avengers: Doomsday,Australia,2026-09-25,,,presale,gross,1000000,AUD,650000,Disney via Variety Australia / THR Australia,industry,live,More than A$1M in first 24 hours of presales (floor); re-confirmed 29 Nov,2026-11-29T13:49Z,claude-doomsday-global
+avengers-doomsday,Avengers: Doomsday,UK,2027-01-13,2026-12-16,,presale,tickets,112843,tickets,,Boxoffy seat count,ours,live,"Seat-map count, all dates 16 Dec - 13 Jan, Grok world pass read 29 Nov 5:30 AM CT (public seat maps only; a floor; 21.0% full of 538,558 seats read)",2026-11-29T13:49Z,claude-doomsday-global
+avengers-doomsday,Avengers: Doomsday,Argentina,2027-01-13,2026-12-16,,presale,tickets,138218,tickets,,Boxoffy seat count,ours,live,"Seat-map count, all dates 16 Dec - 13 Jan, Grok world pass read 29 Nov 5:30 AM CT (public seat maps only; a floor; 16.6% full of 830,223 seats read)",2026-11-29T13:49Z,claude-doomsday-global
+avengers-doomsday,Avengers: Doomsday,Germany,2027-01-13,2026-12-16,,presale,tickets,134166,tickets,,Boxoffy seat count,ours,live,"Seat-map count, all dates 16 Dec - 13 Jan, Grok world pass read 29 Nov 5:30 AM CT (public seat maps only; a floor; 24.2% full of 553,645 seats read)",2026-11-29T13:49Z,claude-doomsday-global
+avengers-doomsday,Avengers: Doomsday,Peru,2027-01-13,2026-12-16,,presale,tickets,136690,tickets,,Boxoffy seat count,ours,live,"Seat-map count, all dates 16 Dec - 13 Jan, Grok world pass read 29 Nov 5:30 AM CT (public seat maps only; a floor; 24.3% full of 562,504 seats read)",2026-11-29T13:49Z,claude-doomsday-global
+avengers-doomsday,Avengers: Doomsday,Poland,2027-01-13,2026-12-16,,presale,tickets,58072,tickets,,Boxoffy seat count,ours,live,"Seat-map count, all dates 16 Dec - 13 Jan, Grok world pass read 29 Nov 5:30 AM CT (public seat maps only; a floor; 19.0% full of 304,967 seats read)",2026-11-29T13:49Z,claude-doomsday-global
+avengers-doomsday,Avengers: Doomsday,Switzerland,2027-01-13,2026-12-16,,presale,tickets,8520,tickets,,Boxoffy seat count,ours,live,"Seat-map count, all dates 16 Dec - 13 Jan, Grok world pass read 29 Nov 5:30 AM CT (public seat maps only; a floor; 7.2% full of 118,071 seats read)",2026-11-29T13:49Z,claude-doomsday-global
+avengers-doomsday,Avengers: Doomsday,Taiwan,2027-01-13,2026-12-16,,presale,tickets,20204,tickets,,Boxoffy seat count,ours,live,"Seat-map count, all dates 16 Dec - 13 Jan, Grok world pass read 29 Nov 5:30 AM CT (public seat maps only; a floor; 22.6% full of 89,249 seats read)",2026-11-29T13:49Z,claude-doomsday-global
+avengers-doomsday,Avengers: Doomsday,Paraguay,2027-01-13,2026-12-16,,presale,tickets,12845,tickets,,Boxoffy seat count,ours,live,"Seat-map count, all dates 16 Dec - 13 Jan, Grok world pass read 29 Nov 5:30 AM CT (public seat maps only; a floor; 24.0% full of 53,544 seats read)",2026-11-29T13:49Z,claude-doomsday-global
+avengers-doomsday,Avengers: Doomsday,Costa Rica,2027-01-13,2026-12-16,,presale,tickets,2328,tickets,,Boxoffy seat count,ours,live,"Seat-map count, all dates 16 Dec - 13 Jan, Grok world pass read 29 Nov 5:30 AM CT (public seat maps only; a floor; 9.1% full of 25,709 seats read)",2026-11-29T13:49Z,claude-doomsday-global
+avengers-doomsday,Avengers: Doomsday,Uruguay,2027-01-13,2026-12-16,,presale,tickets,1711,tickets,,Boxoffy seat count,ours,live,"Seat-map count, all dates 16 Dec - 13 Jan, Grok world pass read 29 Nov 5:30 AM CT (public seat maps only; a floor; 7.5% full of 22,905 seats read)",2026-11-29T13:49Z,claude-doomsday-global
+ramayana,Ramayana: Part 1,India,2026-11-28,,24,day,nett,14.65,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+ramayana,Ramayana: Part 1,India,2026-11-28,2026-11-27,,week,nett,23.1,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+ramayana,Ramayana: Part 1,India,2026-11-28,,,to_date,nett,1015.2,INR_cr,,Sacnilk,industry,final,24 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+ramayana,Ramayana: Part 1,Worldwide,2026-11-28,,,to_date,gross,1814.55,INR_cr,,Sacnilk,industry,final,worldwide gross to Sat 28 Nov; $191.0M at Rs95/$ (ours),2026-11-29T13:49Z,inbox:india-board-20261129-0740
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-28,,2,day,nett,5.25,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-28,2026-11-27,,week,nett,9,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-28,,,to_date,nett,9,INR_cr,,Sacnilk,industry,final,2 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+yeh-prem-mol-liya,Yeh Prem Mol Liya,Worldwide,2026-11-28,,,to_date,gross,18.55,INR_cr,,Sacnilk,industry,final,worldwide gross to Sat 28 Nov; $2.0M at Rs95/$ (ours),2026-11-29T13:49Z,inbox:india-board-20261129-0740
+aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-11-28,,9,day,nett,4.65,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-11-28,2026-11-27,,week,nett,7.45,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-11-28,,,to_date,nett,32.5,INR_cr,,Sacnilk,industry,final,9 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+aakasamlo-oka-tara,Aakasamlo Oka Tara,Worldwide,2026-11-28,,,to_date,gross,54.23,INR_cr,,Sacnilk,industry,final,worldwide gross to Sat 28 Nov; $5.7M at Rs95/$ (ours),2026-11-29T13:49Z,inbox:india-board-20261129-0740
+gunmaaster-g9,Gunmaaster G9,India,2026-11-28,,2,day,nett,4.35,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+gunmaaster-g9,Gunmaaster G9,India,2026-11-28,2026-11-27,,week,nett,8,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+gunmaaster-g9,Gunmaaster G9,India,2026-11-28,,,to_date,nett,8,INR_cr,,Sacnilk,industry,final,2 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+gunmaaster-g9,Gunmaaster G9,Worldwide,2026-11-28,,,to_date,gross,10.3,INR_cr,,Sacnilk,industry,final,worldwide gross to Sat 28 Nov; $1.1M at Rs95/$ (ours),2026-11-29T13:49Z,inbox:india-board-20261129-0740
+o-m-operation-mole,O.M Operation Mole,India,2026-11-28,,9,day,nett,3.33,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+o-m-operation-mole,O.M Operation Mole,India,2026-11-28,2026-11-27,,week,nett,5.8,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+o-m-operation-mole,O.M Operation Mole,India,2026-11-28,,,to_date,nett,75.1,INR_cr,,Sacnilk,industry,final,9 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+o-m-operation-mole,O.M Operation Mole,Worldwide,2026-11-28,,,to_date,gross,118.65,INR_cr,,Sacnilk,industry,final,worldwide gross to Sat 28 Nov; $12.5M at Rs95/$ (ours),2026-11-29T13:49Z,inbox:india-board-20261129-0740
+hail-mary,Hail Mary,India,2026-11-28,,3,day,nett,1.83,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+hail-mary,Hail Mary,India,2026-11-28,2026-11-27,,week,nett,3.03,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+hail-mary,Hail Mary,India,2026-11-28,,,to_date,nett,3.78,INR_cr,,Sacnilk,industry,final,3 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+ene-repeat,ENE Repeat,India,2026-11-28,,10,day,nett,1.69,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+ene-repeat,ENE Repeat,India,2026-11-28,2026-11-27,,week,nett,2.79,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+ene-repeat,ENE Repeat,India,2026-11-28,,,to_date,nett,27.34,INR_cr,,Sacnilk,industry,final,10 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+ene-repeat,ENE Repeat,Worldwide,2026-11-28,,,to_date,gross,49.3,INR_cr,,Sacnilk,industry,final,worldwide gross to Sat 28 Nov; $5.2M at Rs95/$ (ours),2026-11-29T13:49Z,inbox:india-board-20261129-0740
+bhogi,Bhogi,India,2026-11-28,,2,day,nett,1.37,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+bhogi,Bhogi,India,2026-11-28,2026-11-27,,week,nett,3.27,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+bhogi,Bhogi,India,2026-11-28,,,to_date,nett,3.27,INR_cr,,Sacnilk,industry,final,2 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+bhogi,Bhogi,Worldwide,2026-11-28,,,to_date,gross,4.06,INR_cr,,Sacnilk,industry,final,worldwide gross to Sat 28 Nov; $0.4M at Rs95/$ (ours),2026-11-29T13:49Z,inbox:india-board-20261129-0740
+cosmic-samson,Cosmic Samson,India,2026-11-28,,2,day,nett,0.92,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+cosmic-samson,Cosmic Samson,India,2026-11-28,2026-11-27,,week,nett,1.74,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+cosmic-samson,Cosmic Samson,India,2026-11-28,,,to_date,nett,1.74,INR_cr,,Sacnilk,industry,final,2 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+scene,Scene,India,2026-11-28,,23,day,nett,0.71,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+scene,Scene,India,2026-11-28,2026-11-27,,week,nett,1.09,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+scene,Scene,India,2026-11-28,,,to_date,nett,153.76,INR_cr,,Sacnilk,industry,final,23 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+scene,Scene,Worldwide,2026-11-28,,,to_date,gross,267.32,INR_cr,,Sacnilk,industry,final,worldwide gross to Sat 28 Nov; $28.1M at Rs95/$ (ours),2026-11-29T13:49Z,inbox:india-board-20261129-0740
+sadhak-bamakhyapa,Sadhak Bamakhyapa,India,2026-11-28,,9,day,nett,0.7,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+sadhak-bamakhyapa,Sadhak Bamakhyapa,India,2026-11-28,,,to_date,nett,3.08,INR_cr,,Sacnilk,industry,final,9 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+lakshmiputhra,Lakshmiputhra,India,2026-11-28,,2,day,nett,0.59,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+lakshmiputhra,Lakshmiputhra,India,2026-11-28,2026-11-27,,week,nett,1.05,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+lakshmiputhra,Lakshmiputhra,India,2026-11-28,,,to_date,nett,1.05,INR_cr,,Sacnilk,industry,final,2 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+godzilla-minus-zero,Godzilla Minus Zero,India,2026-11-28,,9,day,nett,0.58,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+godzilla-minus-zero,Godzilla Minus Zero,India,2026-11-28,2026-11-27,,week,nett,0.85,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+godzilla-minus-zero,Godzilla Minus Zero,India,2026-11-28,,,to_date,nett,5.38,INR_cr,,Sacnilk,industry,final,9 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+appakutty,Appakutty,India,2026-11-28,,9,day,nett,0.42,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+appakutty,Appakutty,India,2026-11-28,,,to_date,nett,3.31,INR_cr,,Sacnilk,industry,final,9 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+bachelor-party-d-eux,Bachelor Party D'eux,India,2026-11-28,,10,day,nett,0.01,INR_cr,,Sacnilk,industry,final,"Sat 28 Nov, day-wise table (not live)",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+bachelor-party-d-eux,Bachelor Party D'eux,India,2026-11-28,2026-11-27,,week,nett,0.02,INR_cr,,Sacnilk,industry,partial,"Fri 27 - Sat 28 Nov, week running",2026-11-29T13:49Z,inbox:india-board-20261129-0740
+bachelor-party-d-eux,Bachelor Party D'eux,India,2026-11-28,,,to_date,nett,4.13,INR_cr,,Sacnilk,industry,final,10 days to Sat 28 Nov,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-27,,1,day,nett,3.75,INR_cr,,Sacnilk,industry,final,Day 1 revised down from 4.00 on Sacnilk day-wise table,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+hail-mary,Hail Mary,India,2026-11-28,,,to_date,gross,4.39,INR_cr,,Sacnilk,industry,final,India gross 3 days; overseas/worldwide not reported,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+cosmic-samson,Cosmic Samson,India,2026-11-28,,,to_date,gross,2.02,INR_cr,,Sacnilk,industry,final,India gross 2 days; overseas/worldwide not reported,2026-11-29T13:49Z,inbox:india-board-20261129-0740
+lakshmiputhra,Lakshmiputhra,India,2026-11-28,,,to_date,gross,1.18,INR_cr,,Sacnilk,industry,final,India gross 2 days; overseas not reported,2026-11-29T13:49Z,inbox:india-board-20261129-0740
