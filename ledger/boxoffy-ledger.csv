@@ -17776,3 +17776,6 @@ king,King,Australia,2026-11-30,,,listing,cinemas,12,count,,Boxoffy listing sweep
 king,King,Australia,2026-11-30,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-11-30T20:04Z,import:king
 king,King,Australia,2026-11-30,,,presale,tickets,96,tickets,,Boxoffy listing sweep,ours,partial,,2026-11-30T20:04Z,import:king
 king,King,Australia,2026-12-24,,,presale,tickets,96,tickets,1560,"Boxoffy HOYTS seat count, all 48 sessions at 12 cinemas (24-31 Dec) read, 7,841 seats, filmUrl king-hindi verified",ours,partial,"read 13:27 CT 30 Nov; Chadstone 23, Belconnen 21, Bankstown 16, Frankston 10; Sat 26 Dec 64; value ~A$2,400 at ~A$25 a ticket (our estimate), x0.65 USD",2026-11-30T20:04Z,claude
+king,King,Norway,2026-11-30,,,presale,tickets,6,tickets,,Boxoffy listing sweep,ours,partial,,2026-11-30T20:49Z,import:king
+king,King,Denmark,2026-11-30,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-11-30T20:49Z,import:king
+king,King,Denmark,2026-11-30,,,presale,tickets,16,tickets,,Boxoffy listing sweep,ours,partial,,2026-11-30T20:49Z,import:king
