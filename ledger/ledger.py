@@ -46,7 +46,7 @@ COLS = ["film", "title", "market", "date", "start", "day_no", "scope", "metric",
         "source", "source_type", "status", "note", "recorded_at", "recorded_by"]
 FILM_COLS = ["film", "title", "language", "release_india", "release_na", "notes"]
 SCOPES = {"day", "weekend", "week", "period", "to_date", "lifetime", "presale", "listing"}
-METRICS = {"nett", "gross", "tickets", "shows", "cinemas", "occupancy", "rank", "theaters", "admits"}
+METRICS = {"nett", "gross", "share", "tickets", "shows", "cinemas", "occupancy", "rank", "theaters", "admits"}
 TYPES = ["official", "studio", "industry", "ours", "archive"]          # trust order, best first
 STATUS = ["final", "estimate", "partial", "live"]
 UNITS = {"INR_cr", "USD", "EUR", "GBP", "AUD", "NZD", "AED", "SAR", "QAR", "KWD", "OMR", "BHD", "MYR", "SGD",
