@@ -272,6 +272,7 @@ function mergeSheetsIntoData(bundledData, rawFilms) {
 // ── Live data layer — starts as null, populated from Sheets on mount ──
 // Components subscribe via useSheetData() to re-render when data arrives.
 let liveData = null;
+let _sheetRawFilms = null;
 let liveWeekly = null;
 const _sheetCallbacks = new Set();
 function useSheetData() {
@@ -350,7 +351,9 @@ const EVENT_TIER = {
    Film and editorial data extracted to /src/data/ for maintainability.
    Edit JSON files directly — no need to touch App.jsx for data updates.
    ─────────────────────────────────────────────────────────────────────────── */
-import DATA               from "./data/films.json";
+import DATA_CURRENT       from "./data/films-current.json";  // 2025 + 2026 only; prebuild.cjs writes it
+/* Full film database is loaded after first paint from /data/films-all.json (prebuild.cjs copies it). */
+let DATA = DATA_CURRENT;
 import US_BO_WEEKLY       from "./data/us-bo-weekly.json";
 import EDITORIALS         from "./data/editorials.json";
 import YEAR_NOTES         from "./data/year-notes.json";
@@ -391,6 +394,61 @@ const BO_WEEK = (() => {
   return { num: num, year: t.getUTCFullYear() };
 })();
 const BO_WEEK_LABEL = "WEEK " + BO_WEEK.num + " \u00b7 " + BO_WEEK.year;
+
+/* ── Chart posters (20 Nov 2026) ─────────────────────────────────────────
+   Small poster beside each film on the India board and the US top 10.
+   POSTER_PIN holds checked TMDB paths for films a title search could get
+   wrong; everything else is a TMDB movie search limited to the release year
+   (±1) and, for Indian films, the film's language. No match = initials tile,
+   never a guessed poster. */
+const POSTER_PIN = {
+  "ramayana": "/hz2Hv8tPToHvQ7HaxzqeLvahmcJ.jpg",
+  "scene": "/kfc4w3OX8QsFm8f9MPUdmGheNl3.jpg",
+  "jailer 2": "/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg",
+  "o.m": "/vFnFLqXjf7RQfkNxrrys43BZKxJ.jpg",
+  "daayra": "/eAsR8oCZGCOqaxDVt0c0WrRFjrn.jpg",
+};
+const LANG_CODE = { hindi:"hi", telugu:"te", tamil:"ta", malayalam:"ml", kannada:"kn", marathi:"mr", bengali:"bn", punjabi:"pa", gujarati:"gu", japanese:"ja", korean:"ko", english:"en", hollywood:"en" };
+const chartPosterCache = {};
+function pinnedPoster(title) {
+  const t = (title || "").toLowerCase();
+  const k = Object.keys(POSTER_PIN).find(k => t === k || t.startsWith(k + ":") || t.startsWith(k + " "));
+  return k ? "https://image.tmdb.org/t/p/w92" + POSTER_PIN[k] : null;
+}
+function useChartPoster(title, year, lang) {
+  const pin = pinnedPoster(title);
+  const [url, setUrl] = React.useState(pin);
+  React.useEffect(() => {
+    if (pin || !title) return;
+    const code = LANG_CODE[((lang || "").toLowerCase().match(/[a-z]+/) || [""])[0]] || "";
+    const key = title + "|" + year + "|" + code;
+    if (chartPosterCache[key] !== undefined) { setUrl(chartPosterCache[key]); return; }
+    const clean = title.replace(/\s*\(.*?\)\s*/g, " ").trim();
+    fetch("https://api.themoviedb.org/3/search/movie?query=" + encodeURIComponent(clean) + "&include_adult=false&language=en-US&page=1",
+      { headers: { "Authorization": "Bearer " + TMDB_BEARER, "accept": "application/json" } })
+      .then(r => r.json())
+      .then(d => {
+        const y = +year || 0;
+        const ok = (d.results || []).filter(r => r.poster_path
+          && (!y || Math.abs(+(r.release_date || "0").slice(0,4) - y) <= 1)
+          && (!code || code === "en" || r.original_language === code));
+        const u = ok.length ? "https://image.tmdb.org/t/p/w92" + ok[0].poster_path : null;
+        chartPosterCache[key] = u; setUrl(u);
+      })
+      .catch(() => { chartPosterCache[key] = null; });
+  }, [title, year, lang, pin]);
+  return url;
+}
+function ChartPoster({ title, year, lang, w = 30 }) {
+  const src = useChartPoster(title, year, lang);
+  const [bad, setBad] = React.useState(false);
+  const h = Math.round(w * 1.5);
+  if (src && !bad) return <img src={src} alt={title + " poster"} width={w} height={h} loading="lazy" onError={() => setBad(true)} style={{ width:w, height:h, objectFit:"cover", borderRadius:3, display:"block", border:`0.5px solid ${T.border}`, flexShrink:0 }} />;
+  return <div aria-hidden="true" style={{ width:w, height:h, borderRadius:3, background:T.surfaceAlt, border:`0.5px solid ${T.border}`, display:"flex", alignItems:"center", justifyContent:"center", flexShrink:0, fontFamily:"'Barlow Condensed',sans-serif", fontWeight:800, fontSize:9, color:T.textMuted }}>{(title||"").split(/\s+/).map(x=>x[0]).join("").slice(0,3).toUpperCase()}</div>;
+}
+function ShareChip({ open, onClick }) {
+  return <button onClick={onClick} aria-label="Share this film's numbers" style={{ fontFamily:"'DM Sans',sans-serif", fontWeight:700, fontSize:10, background: open ? T.accent : "#F3F4F6", color: open ? "#fff" : "#374151", border:"none", borderRadius:4, padding:"3px 9px", cursor:"pointer", whiteSpace:"nowrap", flexShrink:0 }}>↗ Share</button>;
+}
 
 // ── TMDB poster by exact movie id (for pinned hero posters) ─────────────
 function useTMDBPosterById(id, size) {
@@ -599,7 +657,24 @@ function FootnotesBar({ ns }) {
    ═══════════════════════════════════════════════════════════════ */
 
 // Flatten DATA into a searchable array once at module level
-const SEARCH_INDEX = (() => {
+// 29 Nov 2026: every film with verified box office (public/data/search-films.json, from make_film_pages.py),
+// loaded the first time someone uses the search box. Films already in DATA keep their own entry.
+let EXTRA_FILMS = [];
+let EXTRA_STATE = 0; // 0 not loaded, 1 loading, 2 loaded
+function loadExtraFilms() {
+  if (EXTRA_STATE) return Promise.resolve(EXTRA_STATE === 2);
+  EXTRA_STATE = 1;
+  return fetch("/data/search-films.json").then(r => r.ok ? r.json() : []).then(list => {
+    EXTRA_FILMS = (list || []).map(s => ({
+      title: s.t, language: s.l || "", director: s.d || "", cast: s.c || "", year: String(s.y || ""),
+      verdict: s.v || "", indiaNet: s.n ? "₹" + (s.n >= 100 ? Math.round(s.n).toLocaleString("en-IN") : String(+(+s.n).toFixed(2))) + " Cr" : "",
+      pageUrl: String(s.u || "").replace(/^\//, ""), posterUrl: "",
+      _q: (s.t + " " + (s.d || "") + " " + (s.c || "")).toLowerCase(),
+    }));
+    EXTRA_STATE = 2; SEARCH_INDEX = buildSearchIndex(); return true;
+  }).catch(() => { EXTRA_STATE = 0; return false; });
+}
+const buildSearchIndex = () => {
   const list = [];
   Object.entries(DATA).forEach(([year, films]) => {
     if (!Array.isArray(films)) return;
@@ -620,8 +695,11 @@ const SEARCH_INDEX = (() => {
       });
     });
   });
+  const have = new Set(list.map(f => f.title.toLowerCase() + "|" + f.year));
+  EXTRA_FILMS.forEach(f => { const k = f.title.toLowerCase() + "|" + f.year; if (!have.has(k)) { have.add(k); list.push(f); } });
   return list;
-})();
+};
+let SEARCH_INDEX = buildSearchIndex();
 
 function highlight(text, query) {
   if (!query || !text) return text;
@@ -644,13 +722,15 @@ function SearchBar() {
   const [active,  setActive]  = React.useState(-1);
   const [open,    setOpen]    = React.useState(false);
   const [focused, setFocused] = React.useState(false);
+  const [extraVer, setExtraVer] = React.useState(0);
   const inputRef = React.useRef(null);
   const dropRef  = React.useRef(null);
   const isMobile = useIsMobile();
 
-  // Search on every keystroke — instant, no debounce needed for 549 films
+  // Search on every keystroke — instant, no debounce needed (~4,000 films)
   React.useEffect(() => {
     const q = query.trim().toLowerCase();
+    if (q.length >= 2 && EXTRA_STATE === 0) loadExtraFilms().then(ok => ok && setExtraVer(v => v + 1));
     if (q.length < 2) {
       setResults([]);
       setOpen(false);
@@ -672,7 +752,7 @@ function SearchBar() {
     setResults(scored);
     setOpen(scored.length > 0);
     setActive(-1);
-  }, [query]);
+  }, [query, extraVer]);
 
   // Keyboard navigation
   function onKeyDown(e) {
@@ -735,7 +815,7 @@ function SearchBar() {
         background: focused ? "#fff" : "#FFF5F5",
         border:`1px solid ${focused ? "#C8201A" : "#FBBFBB"}`,
         borderRadius:6, padding:"5px 10px", gap:6,
-        width: inputW, transition:"all 0.2s ease",
+        width: inputW, transition:"color 0.2s, background-color 0.2s, border-color 0.2s, opacity 0.2s",
         boxShadow: focused ? "0 0 0 3px rgba(200,32,26,0.12)" : "0 0 0 1px rgba(200,32,26,0.06)",
       }}>
         {/* Search icon */}
@@ -748,7 +828,7 @@ function SearchBar() {
           value={query}
           onChange={e => setQuery(e.target.value)}
           onKeyDown={onKeyDown}
-          onFocus={() => setFocused(true)}
+          onFocus={() => { setFocused(true); loadExtraFilms().then(ok => ok && setExtraVer(v => v + 1)); }}
           onBlur={() => setFocused(false)}
           placeholder="Search films, directors..."
           style={{
@@ -2316,7 +2396,7 @@ function BoxOfficeRow({ movie, rank, maxWeeks }) {
                   color: tab === key ? "#fff" : T.textMuted,
                   border:"none", cursor:"pointer",
                   borderRight:`1px solid ${T.border}`,
-                  transition:"all 0.12s",
+                  transition:"color 0.12s, background-color 0.12s, border-color 0.12s, opacity 0.12s",
                 }}
               >{label}</button>
             ))}
@@ -2493,18 +2573,18 @@ const INDIA_DAILY = {
   ],
 };
 const INDIA_WEEKLY = {
-  range: "Fri 13 – Thu 19 Nov 2026 · running, to Sun 15",
+  range: "Fri 27 Nov – Thu 3 Dec 2026 · running, to Sun 29",
   rows: [
-    { title:"Ramayana: Part 1", lang:"Hindi + 4 dubs", wk:2, week:196.0, est:true, total:760.6, note:"Fri–Sun · Sunday ₹75.00 Cr" },
-    { title:"Scene", lang:"Tamil + dubs", wk:2, week:24.8, est:true, total:136.5, note:"Fri–Sun" },
-    { title:"Donga Naa Koduku", lang:"Telugu", wk:1, week:5.8, est:true, total:5.8, note:"Opened Fri 13 Nov", tag:"NEW" },
-    { title:"Bouma", lang:"Malayalam", wk:1, week:3.65, est:true, total:4.15, note:"Fri–Sun; opened Thu 12 Nov", tag:"NEW" },
-    { title:"Itllu Arjuna", lang:"Telugu", wk:1, week:3.09, est:true, total:3.09, note:"Opened Fri 13 Nov", tag:"NEW" },
-    { title:"Mookuthi Amman 2", lang:"Tamil", wk:2, week:2.2, est:true, total:20.13, note:"Fri–Sun" },
-    { title:"Jailer 2", lang:"Tamil", wk:5, week:1.41, est:true, total:474.81 },
-    { title:"Udta Teer", lang:"Hindi", wk:4, week:0.92, est:true, total:49.47 },
-    { title:"Pyre", lang:"Hindi", wk:3, week:0.75, est:true, total:3.34 },
-    { title:"Aadarsha Kutumbam House No: 47", lang:"Telugu", wk:3, week:0.73, est:true, total:49.6 },
+    { title:"Ramayana: Part 1", lang:"Hindi + 4 dubs", wk:4, week:40.6, total:1032.7, note:"Day 25; fourth weekend ₹40.60 Cr, Sunday up 19%" },
+    { title:"Yeh Prem Mol Liya", lang:"Hindi", wk:1, week:14.65, total:14.65, note:"Opened Fri 27 Nov; ₹14.65 Cr opening weekend", tag:"NEW" },
+    { title:"Gunmaaster G9", lang:"Hindi", wk:1, week:13.0, total:13.0, note:"Opened Fri 27 Nov; Sunday up 15%", tag:"NEW" },
+    { title:"Aakasamlo Oka Tara", lang:"Telugu + Malayalam, Tamil", wk:2, week:12.75, total:37.8, note:"Day 10; second weekend ₹12.75 Cr vs ₹13.10 Cr first" },
+    { title:"O.M Operation Mole", lang:"Tamil + dubs", wk:2, week:9.65, total:78.95, note:"Day 10" },
+    { title:"Hail Mary", lang:"Malayalam", wk:1, week:5.4, total:6.15, note:"Day 4; opened Thu 26 Nov", tag:"NEW" },
+    { title:"ENE Repeat", lang:"Telugu", wk:2, week:4.4, total:28.95, note:"Day 11" },
+    { title:"Bhogi", lang:"Telugu", wk:1, week:4.25, total:4.25, note:"Opened Fri 27 Nov; day 2 revised to ₹1.20 Cr", tag:"NEW" },
+    { title:"Cosmic Samson", lang:"Malayalam", wk:1, week:2.66, total:2.66, note:"Opened Fri 27 Nov", tag:"NEW" },
+    { title:"Sadhak Bamakhyapa", lang:"Bengali", wk:2, week:2.1, total:4.14, note:"Day 10; Sunday up 51%" },
   ],
 };
 function IndiaWeeklyTop10() { return null; }
@@ -2535,20 +2615,20 @@ function IndiaWeeklyTop10_old() {
    page /india-box-office.html, which AI search and crawlers can read.
    All India figures nett, to the date in INDIA_BOARD.date. ~ = estimate. */
 const INDIA_BOARD = {
-  date: "Sun 15 Nov 2026",
-  week: "Fri 13 – Sun 15 Nov",
+  date: "Sun 29 Nov 2026",
+  week: "Fri 27 - Sun 29 Nov",
   trendDays: ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
   rows: [
-  {"title":"Ramayana: Part 1", "lang":"Hindi + 4 dubs", "day":11, "nett":75.0, "prev":72.9, "trend":[107.5, 94.1, 70.65, 53.5, 48.1, 72.9, 75.0], "week":196.0, "total":760.6, "ww":"₹1,401 Cr", "wwUsd":"$147.5M", "wwNote":"to Sun 15 Nov, industry figure"},
-  {"title":"Scene", "lang":"Tamil + dubs", "day":10, "nett":9.3, "prev":9.5, "trend":[21.4, 12.85, 8.05, 6.25, 6.0, 9.5, 9.3], "week":24.8, "total":136.5, "ww":"₹242.05 Cr", "wwUsd":"$25.5M"},
-  {"title":"Donga Naa Koduku", "lang":"Telugu", "day":3, "nett":1.95, "prev":2.0, "trend":[1.85, 2.0, 1.95], "week":5.8, "total":5.8, "ww":"₹6.70 Cr", "wwUsd":"$0.7M", "tag":"NEW"},
-  {"title":"Bouma", "lang":"Malayalam", "day":4, "nett":1.5, "prev":1.32, "trend":[0.5, 0.83, 1.32, 1.5], "week":3.65, "total":4.15, "tag":"NEW"},
-  {"title":"Itllu Arjuna", "lang":"Telugu", "day":3, "nett":1.0, "prev":1.04, "trend":[1.05, 1.04, 1.0], "week":3.09, "total":3.09, "ww":"₹3.58 Cr", "wwUsd":"$0.4M", "tag":"NEW"},
-  {"title":"Mookuthi Amman 2", "lang":"Tamil", "day":10, "nett":0.87, "prev":0.86, "trend":[5.15, 2.1, 1.0, 0.75, 0.47, 0.86, 0.87], "week":2.2, "total":20.13},
-  {"title":"Jailer 2", "lang":"Tamil", "day":32, "nett":0.52, "prev":0.5, "trend":[1.25, 0.88, 0.52, 0.35, 0.39, 0.5, 0.52], "week":1.41, "total":474.81, "ww":"₹832.31 Cr", "wwUsd":"$87.6M"},
-  {"title":"Udta Teer", "lang":"Hindi", "day":24, "nett":0.41, "prev":0.31, "trend":[0.4, 0.4, 0.3, 0.22, 0.2, 0.31, 0.41], "week":0.92, "total":49.47, "ww":"₹68.88 Cr", "wwUsd":"$7.3M"},
-  {"title":"Pyre", "lang":"Hindi", "day":17, "nett":0.37, "prev":0.27, "trend":[0.25, 0.25, 0.21, 0.13, 0.11, 0.27, 0.37], "week":0.75, "total":3.34, "ww":"₹3.74 Cr", "wwUsd":"$0.4M"},
-  {"title":"Premada Oorali", "lang":"Kannada", "day":52, "nett":0.34, "prev":0.25, "trend":[0.48, 0.52, 0.29, 0.19, 0.13, 0.25, 0.34], "week":0.72, "total":116.05, "ww":"₹139.17 Cr", "wwUsd":"$14.6M"}
+  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 25, "nett": 17.5, "prev": 14.65, "trend": [12.7, 17.5, 9.5, 9.65, 8.45, 14.65, 17.5], "week": 40.6, "total": 1032.7, "ww": "₹1,841.35 Cr", "wwUsd": "$193.8M", "wwNote": "to Sun 29 Nov, industry figure"},
+  {"title": "Yeh Prem Mol Liya", "lang": "Hindi", "day": 3, "nett": 5.65, "prev": 5.25, "trend": [3.75, 5.25, 5.65], "week": 14.65, "total": 14.65, "ww": "₹27.80 Cr", "wwUsd": "$2.9M", "tag": "NEW"},
+  {"title": "Aakasamlo Oka Tara", "lang": "Telugu + Malayalam, Tamil", "day": 10, "nett": 5.3, "prev": 4.65, "trend": [3.3, 3.25, 2.7, 2.7, 2.8, 4.65, 5.3], "week": 12.75, "total": 37.8, "ww": "₹61.38 Cr", "wwUsd": "$6.5M"},
+  {"title": "Gunmaaster G9", "lang": "Hindi", "day": 3, "nett": 5.0, "prev": 4.35, "trend": [3.65, 4.35, 5.0], "week": 13.0, "total": 13.0, "ww": "₹16.50 Cr", "wwUsd": "$1.7M", "tag": "NEW"},
+  {"title": "O.M Operation Mole", "lang": "Tamil + dubs", "day": 10, "nett": 3.85, "prev": 3.33, "trend": [6.3, 5.4, 4.1, 3.75, 2.47, 3.33, 3.85], "week": 9.65, "total": 78.95, "ww": "₹123.35 Cr", "wwUsd": "$13.0M"},
+  {"title": "Hail Mary", "lang": "Malayalam", "day": 4, "nett": 2.3, "prev": 1.9, "trend": [0.75, 1.2, 1.9, 2.3], "week": 5.4, "total": 6.15, "ww": "₹7.12 Cr", "wwUsd": "$0.7M", "tag": "NEW"},
+  {"title": "ENE Repeat", "lang": "Telugu", "day": 11, "nett": 1.63, "prev": 1.67, "trend": [2.0, 1.8, 1.35, 1.4, 1.1, 1.67, 1.63], "week": 4.4, "total": 28.95, "ww": "₹53.95 Cr", "wwUsd": "$5.7M"},
+  {"title": "Bhogi", "lang": "Telugu", "day": 3, "nett": 1.15, "prev": 1.2, "trend": [1.9, 1.2, 1.15], "week": 4.25, "total": 4.25, "ww": "₹5.43 Cr", "wwUsd": "$0.6M", "tag": "NEW"},
+  {"title": "King of Salangpur", "lang": "Gujarati", "day": 3, "nett": 1.1, "prev": 0.49, "trend": [0.2, 0.49, 1.1], "week": 1.79, "total": 1.79, "tag": "NEW"},
+  {"title": "Sadhak Bamakhyapa", "lang": "Bengali", "day": 10, "nett": 1.06, "prev": 0.7, "trend": [0.21, 0.4, 0.34, 0.43, 0.34, 0.7, 1.06], "week": 2.1, "total": 4.14, "ww": "₹4.63 Cr", "wwUsd": "$0.5M"}
 ],
 };
 
@@ -2565,6 +2645,54 @@ function Spark({ v, hot }) {
   );
 }
 
+function IndiaBoardRow({ r, i, d, isMobile, cr, pct, num, GRID }) {
+  const [shareOpen, setShareOpen] = React.useState(false);
+  const p = pct(r);
+  const pc = p == null ? null : <span style={{ display:"inline-block", borderRadius:999, padding:"1px 7px", fontSize:10.5, background: p >= 0 ? "#DCFCE7" : "#FEE4E2", color: p >= 0 ? "#15803D" : "#B42318", fontWeight:700 }}>{p > 0 ? "+" : ""}{p}%</span>;
+  const movie = { title:r.title, weeklyCollection:r.week, indiaNet:cr(r.total), weekNum:Math.ceil((r.day||1)/7), verdict:"" };
+  const share = <ShareChip open={shareOpen} onClick={() => setShareOpen(v => !v)} />;
+  const poster = <ChartPoster title={r.title} year={(d.date.match(/20\d\d/)||["2026"])[0]} lang={r.lang} w={isMobile ? 28 : 30} />;
+  const name = (
+    <div style={{ minWidth:0 }}>
+      <div style={{ display:"flex", alignItems:"center", gap:6, minWidth:0 }}>
+        <span style={{ fontFamily:"'DM Sans',sans-serif", fontWeight:700, fontSize:13, color:T.text, whiteSpace:"nowrap", overflow:"hidden", textOverflow:"ellipsis", minWidth:0 }}>{r.title}</span>
+        {r.tag && <span style={{ fontSize:9, color:"#fff", background:T.accent, borderRadius:3, padding:"1px 4px", flexShrink:0 }}>{r.tag}</span>}
+        {!isMobile && share}
+      </div>
+      <div style={{ fontFamily:"'DM Sans',sans-serif", fontSize:10.5, color:T.textMuted }}>{r.lang} · Day {r.day}{isMobile ? ` · week ${r.est?"~":""}${cr(r.week)} · total ${cr(r.total)}${r.ww ? ` · WW ${r.ww}` : ""}` : ""}</div>
+    </div>
+  );
+  const rank = <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:800, fontSize:18, color:i<3?T.accent:T.textMuted, textAlign:"center" }}>{i+1}</div>;
+  const panel = shareOpen && <SharePanel movie={movie} onClose={() => setShareOpen(false)} />;
+  if (isMobile) return (
+    <div>
+      {panel}
+      <div style={{ display:"grid", gridTemplateColumns:"22px 28px minmax(0,1fr) auto", gap:8, alignItems:"center", padding:"8px 10px", borderBottom:`1px solid ${T.border}` }}>
+        {rank}{poster}{name}
+        <div style={{ ...num, display:"flex", flexDirection:"column", alignItems:"flex-end", gap:3 }}>
+          <div style={{ fontWeight:800, fontSize:14, color:T.text }}>{r.est?"~":""}{cr(r.nett)}</div>
+          <div style={{ fontSize:11 }}>{pc}</div>
+          {share}
+        </div>
+      </div>
+    </div>
+  );
+  return (
+    <div>
+      {panel}
+      <div style={{ display:"grid", gridTemplateColumns:GRID, gap:8, alignItems:"center", padding:"8px 12px", borderBottom:`1px solid ${T.border}` }}>
+        {rank}{poster}{name}
+        <div style={{ ...num, fontWeight:800, fontSize:14, color:T.text }}>{r.est?"~":""}{cr(r.nett)}</div>
+        <div style={{ ...num, fontSize:12 }}>{pc || <span style={{ color:T.textMuted }}>—</span>}</div>
+        <div><Spark v={r.trend} hot={i===0} /></div>
+        <div style={{ ...num, fontSize:12.5, color:T.text }}>{r.est?"~":""}{cr(r.week)}</div>
+        <div style={{ ...num, fontSize:12.5, fontWeight:700, color:T.text }}>{cr(r.total)}</div>
+        <div style={{ ...num, fontSize:12.5, color:T.text }}>{r.ww ? <>{r.ww}<div style={{ fontSize:10, color:T.textMuted }}>{r.wwUsd}</div></> : <span style={{ color:T.textMuted }}>—</span>}</div>
+      </div>
+    </div>
+  );
+}
+
 function IndiaDailyTop10() {
   const isMobile = useIsMobile();
   const d = INDIA_BOARD, all = d.rows.reduce((a,r)=>a+r.nett,0);
@@ -2572,7 +2700,7 @@ function IndiaDailyTop10() {
   const pct = r => r.prev ? Math.round((r.nett - r.prev) / r.prev * 100) : null;
   const head = { fontFamily:"'IBM Plex Mono',monospace", fontSize:9, fontWeight:700, color:T.textMuted, letterSpacing:"0.08em", textTransform:"uppercase" };
   const num = { fontFamily:"'DM Sans',sans-serif", fontVariantNumeric:"tabular-nums", textAlign:"right", whiteSpace:"nowrap" };
-  const GRID = "30px minmax(0,1fr) 92px 56px 92px 96px 104px 112px";
+  const GRID = "30px 30px minmax(0,1fr) 92px 56px 92px 96px 104px 112px";
   const top = d.rows[0], tmx = Math.max(...top.trend);
   return (
     <div style={{ marginBottom:14 }}>
@@ -2602,47 +2730,20 @@ function IndiaDailyTop10() {
 
       {/* The board */}
       <div style={{ border:`1px solid ${T.border}`, borderRadius:8, overflow:"hidden", background:T.surface }}>
-        <div style={{ padding:"8px 12px", background:"#FEF2F2", borderBottom:`1px solid ${T.border}`, display:"flex", justifyContent:"space-between", flexWrap:"wrap", gap:6 }}>
-          <span style={{ fontFamily:"'DM Sans',sans-serif", fontSize:11, fontWeight:800, color:T.accent, letterSpacing:"0.08em", textTransform:"uppercase" }}>India Box Office · {d.date}</span>
-          <span style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:10, color:T.textMuted }}>All films ₹{all.toFixed(2)} Cr nett that day</span>
+        <div style={{ padding:"10px 16px", background:"#111827", borderTop:`3px solid ${T.accent}`, display:"flex", justifyContent:"space-between", alignItems:"flex-end", flexWrap:"wrap", gap:6 }}>
+          <div>
+            <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:900, fontSize:16, color:"#fff", letterSpacing:"0.04em", textTransform:"uppercase" }}>🇮🇳 India Box Office · Daily</div>
+            <div style={{ fontFamily:"'DM Sans',sans-serif", fontSize:10, color:"#9CA3AF", marginTop:2 }}>{d.date} · India nett · industry figure</div>
+          </div>
+          <span style={{ fontFamily:"'IBM Plex Mono',monospace", fontSize:10, color:"#D1D5DB", textAlign:"right" }}>All films that day <b style={{ color:"#fff", fontSize:12 }}>₹{all.toFixed(2)} Cr</b></span>
         </div>
         {!isMobile && (
           <div style={{ display:"grid", gridTemplateColumns:GRID, gap:8, padding:"7px 12px", borderBottom:`1px solid ${T.border}`, background:T.surfaceAlt }}>
-            <span /><span style={head}>Film</span><span style={{...head,textAlign:"right"}}>{d.date.slice(0,10)}</span><span style={{...head,textAlign:"right"}}>vs prev</span>
+            <span /><span /><span style={head}>Film</span><span style={{...head,textAlign:"right"}}>{d.date.slice(0,10)}</span><span style={{...head,textAlign:"right"}}>vs prev</span>
             <span style={head}>7-day trend</span><span style={{...head,textAlign:"right"}}>This week</span><span style={{...head,textAlign:"right"}}>India total</span><span style={{...head,textAlign:"right"}}>Worldwide</span>
           </div>
         )}
-        {d.rows.map((r,i) => {
-          const p = pct(r);
-          const pc = p == null ? null : <span style={{ color: p >= 0 ? "#15803D" : "#B42318", fontWeight:700 }}>{p > 0 ? "+" : ""}{p}%</span>;
-          const name = (
-            <div style={{ minWidth:0 }}>
-              <div style={{ fontFamily:"'DM Sans',sans-serif", fontWeight:700, fontSize:13, color:T.text, whiteSpace:"nowrap", overflow:"hidden", textOverflow:"ellipsis" }}>{r.title}{r.tag && <span style={{ marginLeft:6, fontSize:9, color:"#fff", background:T.accent, borderRadius:3, padding:"1px 4px" }}>{r.tag}</span>}</div>
-              <div style={{ fontFamily:"'DM Sans',sans-serif", fontSize:10.5, color:T.textMuted }}>{r.lang} · Day {r.day}{isMobile ? ` · week ${r.est?"~":""}${cr(r.week)} · total ${cr(r.total)}${r.ww ? ` · WW ${r.ww}` : ""}` : ""}</div>
-            </div>
-          );
-          const rank = <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:800, fontSize:18, color:i<3?T.accent:T.textMuted, textAlign:"center" }}>{i+1}</div>;
-          if (isMobile) return (
-            <div key={r.title} style={{ display:"grid", gridTemplateColumns:"24px minmax(0,1fr) auto", gap:8, alignItems:"center", padding:"8px 10px", borderBottom:`1px solid ${T.border}` }}>
-              {rank}{name}
-              <div style={{ ...num }}>
-                <div style={{ fontWeight:800, fontSize:14, color:T.text }}>{r.est?"~":""}{cr(r.nett)}</div>
-                <div style={{ fontSize:11 }}>{pc}</div>
-              </div>
-            </div>
-          );
-          return (
-            <div key={r.title} style={{ display:"grid", gridTemplateColumns:GRID, gap:8, alignItems:"center", padding:"8px 12px", borderBottom:`1px solid ${T.border}` }}>
-              {rank}{name}
-              <div style={{ ...num, fontWeight:800, fontSize:14, color:T.text }}>{r.est?"~":""}{cr(r.nett)}</div>
-              <div style={{ ...num, fontSize:12 }}>{pc || <span style={{ color:T.textMuted }}>—</span>}</div>
-              <div><Spark v={r.trend} hot={i===0} /></div>
-              <div style={{ ...num, fontSize:12.5, color:T.text }}>{r.est?"~":""}{cr(r.week)}</div>
-              <div style={{ ...num, fontSize:12.5, fontWeight:700, color:T.text }}>{cr(r.total)}</div>
-              <div style={{ ...num, fontSize:12.5, color:T.text }}>{r.ww ? <>{r.ww}<div style={{ fontSize:10, color:T.textMuted }}>{r.wwUsd}</div></> : <span style={{ color:T.textMuted }}>—</span>}</div>
-            </div>
-          );
-        })}
+        {d.rows.map((r,i) => <IndiaBoardRow key={r.title} r={r} i={i} d={d} isMobile={isMobile} cr={cr} pct={pct} num={num} GRID={GRID} />)}
         <div style={{ padding:"7px 12px", fontFamily:"'DM Sans',sans-serif", fontSize:10.5, color:T.textMuted, display:"flex", justifyContent:"space-between", flexWrap:"wrap", gap:6 }}>
           <span>India nett · this week = {d.week} · worldwide = India gross + overseas · ~ = Boxoffy estimate · BCM12</span>
           <a href="/india-box-office.html" style={{ color:T.accent, fontWeight:700, textDecoration:"none" }}>Full India box office table →</a>
@@ -3763,7 +3864,10 @@ function USBoMobileCard({ film, getRankColor, getChangeColor }) {
             <span style={{ fontFamily:"'DM Sans',sans-serif", fontSize:10, color:"#DC2626", fontWeight:700 }}>🍅 {film.rtScore}</span>
           )}
         </div>
-        <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:700, fontSize:18, color: film.isIndian ? "#92400E" : T.text, lineHeight:1.1, marginBottom:5 }}>{film.title}</div>
+        <div style={{ display:"flex", gap:10, alignItems:"center", marginBottom:5 }}>
+          <ChartPoster title={film.title} year={2026} lang={film.isIndian ? "" : "english"} w={30} />
+          <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:700, fontSize:18, color: film.isIndian ? "#92400E" : T.text, lineHeight:1.1 }}>{film.title}</div>
+        </div>
         <div style={{ display:"flex", gap:14, alignItems:"center", flexWrap:"wrap", marginBottom:4 }}>
           <span style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:800, fontSize:21, color: film.rank === 1 ? T.accent : film.isIndian ? "#D97706" : T.text }}>{film.weekend}</span>
           <span style={{ fontFamily:"'DM Sans',sans-serif", fontSize:11, color:T.textMuted }}>Total: {film.total}</span>
@@ -3826,76 +3930,13 @@ function latestUsWeek() {
   return US_BO_WEEKLY[keys.slice().sort((a, b) => parse(b) - parse(a))[0]];
 }
 
-function USBoTop10({ weekData }) {
-  if (!weekData) return <div style={{ padding:24, color:T.textMuted, fontFamily:"'DM Sans',sans-serif", fontSize:12 }}>No US BO data available.</div>;
-
-  const getRankColor = (rank) => {
-    if (rank === 1) return "#D97706";
-    if (rank <= 3) return "#6B7280";
-    return T.textMuted;
-  };
-  const getChangeColor = (ch) => {
-    if (!ch || ch === "NEW" || ch === "LTD") return "#16A34A";
-    const n = parseFloat(ch);
-    if (n > 0) return "#16A34A";
-    if (n < -50) return "#DC2626";
-    if (n < -20) return "#D97706";
-    return "#6B7280";
-  };
-
-  const isMobile = useIsMobile();
-
+/* ── US BO desktop row (20 Nov 2026: poster + per-film share) ── */
+function USBoDesktopRow({ film, i, getRankColor, getChangeColor }) {
+  const [shareOpen, setShareOpen] = React.useState(false);
   return (
-    <div style={{ animation:"fadeIn 0.2s ease both" }}>
-      {/* Week header */}
-      <div style={{ padding:"10px 16px", background:"#111827", display:"flex", alignItems:"center", gap:12, flexWrap:"wrap" }}>
-        <div>
-          <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:900, fontSize:16, color:"#fff", letterSpacing:"0.04em", textTransform:"uppercase" }}>
-            🇺🇸 US BOX OFFICE — TOP 10
-          </div>
-          <div style={{ fontFamily:"'DM Sans',sans-serif", fontSize:10, color:"#9CA3AF", marginTop:2 }}>
-            {weekData.dateRange} · Sources: {weekData.source}
-          </div>
-        </div>
-        <div style={{ flex:1 }} />
-        <div style={{ fontFamily:"'DM Sans',sans-serif", fontSize:11, color:"#FCD34D", fontStyle:"italic" }}>
-          {weekData.headline}
-        </div>
-      </div>
-
-      {/* Share row — matches India BO pattern */}
-      <USBoShareRow weekData={weekData} />
-
-      {/* Column headers — desktop only */}
-      {!isMobile && (
+    <div>
+      {shareOpen && <USBoFilmSharePanel film={film} onClose={() => setShareOpen(false)} />}
         <div style={{
-          display:"grid",
-          gridTemplateColumns:"36px 28px 1fr 100px 110px 80px 70px 60px",
-          background:"#F5F3F0", borderBottom:`1px solid ${T.border}`,
-          padding:"5px 0",
-        }}>
-          {["#","MV","FILM · STUDIO","WEEKEND","TOTAL","THEATERS","CHANGE","ADMITS"].map((h, i) => (
-            <div key={i} style={{
-              fontFamily:"'DM Sans',sans-serif", fontWeight:700, fontSize:9,
-              color:T.textMuted, letterSpacing:"0.1em", textTransform:"uppercase",
-              padding:"0 8px", textAlign: i >= 3 ? "right" : "left",
-            }}>{h}</div>
-          ))}
-        </div>
-      )}
-
-      {/* Rows */}
-      {weekData.chart.map((film, i) => isMobile ? (
-        /* Mobile card — per-row share via USBoMobileCard */
-        <USBoMobileCard
-          key={i}
-          film={film}
-          getRankColor={getRankColor}
-          getChangeColor={getChangeColor}
-        />
-      ) : (
-        /* Desktop row */
-        <div key={i} style={{
           display:"grid",
           gridTemplateColumns:"36px 28px 1fr 100px 110px 80px 70px 60px",
           borderBottom:`1px solid ${T.border}`,
@@ -3916,9 +3957,11 @@ function USBoTop10({ weekData }) {
             </span>
           </div>
           <div style={{ padding:"8px 12px" }}>
-            <div style={{ display:"flex", alignItems:"center", gap:5 }}>
+            <div style={{ display:"flex", alignItems:"center", gap:8 }}>
+              <ChartPoster title={film.title} year={2026} lang={film.isIndian ? "" : "english"} w={28} />
               {film.isIndian && <span style={{ fontSize:12, lineHeight:1 }}>🇮🇳</span>}
               <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:700, fontSize:15, color: film.isIndian ? "#92400E" : T.text, lineHeight:1.1 }}>{film.title}</div>
+              <ShareChip open={shareOpen} onClick={() => setShareOpen(v => !v)} />
             </div>
             <div style={{ display:"flex", gap:6, marginTop:2, alignItems:"center", flexWrap:"wrap" }}>
               <span style={{ fontFamily:"'DM Sans',sans-serif", fontSize:10, color:T.textMuted }}>{film.studio}</span>
@@ -3939,12 +3982,83 @@ function USBoTop10({ weekData }) {
             <div style={{ fontFamily:"'DM Sans',sans-serif", fontSize:9, color:T.textMuted }}>Locations</div>
           </div>
           <div style={{ padding:"0 8px", textAlign:"right" }}>
-            <span style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:700, fontSize:13, color:getChangeColor(film.change) }}>{film.change}</span>
+            <span style={{ display:"inline-block", borderRadius:999, padding:"1px 7px", fontFamily:"'DM Sans',sans-serif", fontWeight:700, fontSize:10.5, color: film.change==="NEW"||film.change==="LTD" ? "#fff" : getChangeColor(film.change), background: film.change==="NEW"||film.change==="LTD" ? T.accent : parseFloat(film.change) > 0 ? "#DCFCE7" : parseFloat(film.change) < 0 ? "#FEE4E2" : "#F3F4F6" }}>{film.change}</span>
           </div>
           <div style={{ padding:"0 8px", textAlign:"right" }}>
             <div style={{ fontFamily:"'DM Sans',sans-serif", fontSize:10, color:T.textMuted, lineHeight:1.3 }}>{film.admitsNote}</div>
           </div>
         </div>
+    </div>
+  );
+}
+
+function USBoTop10({ weekData }) {
+  if (!weekData) return <div style={{ padding:24, color:T.textMuted, fontFamily:"'DM Sans',sans-serif", fontSize:12 }}>No US BO data available.</div>;
+
+  const getRankColor = (rank) => {
+    if (rank <= 3) return T.accent;
+    return T.textMuted;
+  };
+  const getChangeColor = (ch) => {
+    if (!ch || ch === "NEW" || ch === "LTD") return T.accent;
+    const n = parseFloat(ch);
+    if (n > 0) return "#15803D";
+    if (n < 0) return "#B42318";
+    return "#6B7280";
+  };
+
+  const isMobile = useIsMobile();
+
+  return (
+    <div style={{ animation:"fadeIn 0.2s ease both" }}>
+      {/* Week header */}
+      <div style={{ padding:"10px 16px", background:"#111827", borderTop:`3px solid ${T.accent}`, display:"flex", alignItems:"center", gap:12, flexWrap:"wrap" }}>
+        <div>
+          <div style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:900, fontSize:16, color:"#fff", letterSpacing:"0.04em", textTransform:"uppercase" }}>
+            🇺🇸 US Box Office · Weekend Top 10
+          </div>
+          <div style={{ fontFamily:"'DM Sans',sans-serif", fontSize:10, color:"#9CA3AF", marginTop:2 }}>
+            {weekData.dateRange} · Sources: {weekData.source}
+          </div>
+        </div>
+        <div style={{ flex:1 }} />
+        <div style={{ fontFamily:"'DM Sans',sans-serif", fontSize:11, color:"#D1D5DB" }}>
+          {weekData.headline}
+        </div>
+      </div>
+
+      {/* Share row — matches India BO pattern */}
+      <USBoShareRow weekData={weekData} />
+
+      {/* Column headers — desktop only */}
+      {!isMobile && (
+        <div style={{
+          display:"grid",
+          gridTemplateColumns:"36px 28px 1fr 100px 110px 80px 70px 60px",
+          background:T.surfaceAlt, borderBottom:`1px solid ${T.border}`,
+          padding:"6px 0",
+        }}>
+          {["","","Film","Weekend","Total","Theaters","vs last wk","Admits"].map((h, i) => (
+            <div key={i} style={{
+              fontFamily:"'IBM Plex Mono',monospace", fontWeight:700, fontSize:9,
+              color:T.textMuted, letterSpacing:"0.1em", textTransform:"uppercase",
+              padding:"0 8px", textAlign: i >= 3 ? "right" : "left",
+            }}>{h}</div>
+          ))}
+        </div>
+      )}
+
+      {/* Rows */}
+      {weekData.chart.map((film, i) => isMobile ? (
+        /* Mobile card — per-row share via USBoMobileCard */
+        <USBoMobileCard
+          key={i}
+          film={film}
+          getRankColor={getRankColor}
+          getChangeColor={getChangeColor}
+        />
+      ) : (
+        <USBoDesktopRow key={i} film={film} i={i} getRankColor={getRankColor} getChangeColor={getChangeColor} />
       ))}
 
       {/* India Spotlight — Indian films ranked outside the top 10 */}
@@ -3987,7 +4101,7 @@ function USBoTop10({ weekData }) {
                 {film.theaters ? <div style={{ fontFamily:"'DM Sans',sans-serif", fontSize:9, color:"#B45309" }}>Locations</div> : null}
               </div>
               <div style={{ padding:"0 8px", textAlign:"right" }}>
-                <span style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:700, fontSize:13, color:getChangeColor(film.change) }}>{film.change}</span>
+                <span style={{ display:"inline-block", borderRadius:999, padding:"1px 7px", fontFamily:"'DM Sans',sans-serif", fontWeight:700, fontSize:10.5, color: film.change==="NEW"||film.change==="LTD" ? "#fff" : getChangeColor(film.change), background: film.change==="NEW"||film.change==="LTD" ? T.accent : parseFloat(film.change) > 0 ? "#DCFCE7" : parseFloat(film.change) < 0 ? "#FEE4E2" : "#F3F4F6" }}>{film.change}</span>
               </div>
               <div style={{ padding:"0 8px", textAlign:"right" }}>
                 <div style={{ fontFamily:"'DM Sans',sans-serif", fontSize:10, color:"#B45309", lineHeight:1.3 }}>{film.admitsNote}</div>
@@ -4565,6 +4679,91 @@ function UpcomingCalendarGrid({ movies }) {
    their poster paths are aIzU9bVUvqphq8rPnvAS5N1Zd5o, aZEKuzGt7ObqoKjTM4kcMd0klYy
    and g2bZzjWzdPZ5GXrN8dQ8sixant3 if the id lookup ever needs checking.
    ─────────────────────────────────────────────────────────────────────────── */
+/* ── LIVE RAIL CARD (21 Nov 2026, PB: header took too much room) ─────────
+   One compact, equal-height card per live tracker: small poster, coloured
+   chip, a two-line headline, one line of detail. Cards sit side by side in
+   the "Live now" rail; on phones the rail scrolls sideways with snap.
+   ─────────────────────────────────────────────────────────────────────── */
+function LiveCard(props) {
+  if (props.variant === "light") return <LiveCardLight {...props} />;
+  if (props.variant === "ticker") return <LiveCardTicker {...props} />;
+  return <LiveCardDark {...props} />;
+}
+/* Option B: light card, one big number does the talking. */
+function LiveCardLight({ href, accent, title, tag, big, label, big2, sub, poster, posterAlt, posterText, posterBg }) {
+  const [hover, setHover] = React.useState(false);
+  return (
+    <a href={href} className="bx-livecard" style={{ textDecoration:"none", display:"block", minWidth:0 }}>
+      <div onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)}
+        style={{ height:"100%", boxSizing:"border-box", background:"#FFFFFF", border:`1px solid ${hover ? accent : T.border}`, borderRadius:10,
+          padding:"12px 14px", display:"flex", gap:12, alignItems:"center", boxShadow: hover ? "0 6px 18px rgba(16,24,40,0.10)" : "0 1px 2px rgba(16,24,40,0.05)",
+          transition:"box-shadow 0.15s, border-color 0.15s" }}>
+        <div style={{ flexShrink:0, width:44, height:66, borderRadius:5, overflow:"hidden", background: posterBg || "#1F2937", position:"relative",
+          display:"flex", alignItems:"center", justifyContent:"center", textAlign:"center" }}>
+          {posterText && <span style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:9, lineHeight:1.05, color:"#F5D08A", padding:2 }}>{posterText}</span>}
+          {poster && <img src={poster} alt={posterAlt || ""} width={44} height={66} loading="lazy" style={{ position:"absolute", inset:0, width:"100%", height:"100%", objectFit:"cover" }}
+            onError={e => { e.currentTarget.style.display = "none"; }} />}
+        </div>
+        <div style={{ flex:1, minWidth:0 }}>
+          <div style={{ display:"flex", alignItems:"center", gap:6, fontFamily:"'DM Sans', sans-serif", fontSize:11.5, fontWeight:600, color:T.textMid, whiteSpace:"nowrap", overflow:"hidden", textOverflow:"ellipsis" }}>
+            {tag === "Report" ? <span style={{ fontSize:10 }}>📌</span> : <span style={{ width:6, height:6, borderRadius:"50%", background:accent, flexShrink:0, animation:"pulse 2s ease-in-out infinite" }} />}
+            <span style={{ overflow:"hidden", textOverflow:"ellipsis" }}>{title}</span>
+            <span style={{ color:T.textMuted, fontWeight:500 }}>· {tag}</span>
+          </div>
+          <div style={{ display:"flex", alignItems:"baseline", gap:6, marginTop:2, minWidth:0 }}>
+            <span style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:800, fontSize:26, lineHeight:1, color:T.text, letterSpacing:"-0.01em", whiteSpace:"nowrap", flexShrink:0 }}>{big}</span>
+            <span style={{ fontFamily:"'DM Sans', sans-serif", fontSize:11.5, color:T.textMuted, whiteSpace:"nowrap", overflow:"hidden", textOverflow:"ellipsis" }}>{label}</span>
+          </div>
+          <div style={{ fontFamily:"'DM Sans', sans-serif", fontSize:11, color:T.textMid, marginTop:3, whiteSpace:"nowrap", overflow:"hidden", textOverflow:"ellipsis" }}>
+            {big2 ? <b style={{ color:accent === "#E5C882" ? "#A16207" : accent, fontWeight:700 }}>{big2}</b> : null}{big2 && sub ? " · " : ""}{sub}
+          </div>
+        </div>
+      </div>
+    </a>
+  );
+}
+/* Option C: one slim dark ticker band, each tracker a single line. */
+function LiveCardTicker({ href, accent, title, short, big, label, big2 }) {
+  return (
+    <a href={href} className="bx-livecard" style={{ textDecoration:"none", display:"flex", alignItems:"center", gap:8, minWidth:0, padding:"0 14px", borderRight:"1px solid #1F2937", whiteSpace:"nowrap" }}>
+      <span style={{ width:6, height:6, borderRadius:"50%", background:accent, flexShrink:0 }} />
+      <span style={{ fontFamily:"'DM Sans', sans-serif", fontSize:12, color:"#D1D5DB" }}>{short || title}</span>
+      <span style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:800, fontSize:17, color:"#FFFFFF" }}>{big}</span>
+      <span style={{ fontFamily:"'DM Sans', sans-serif", fontSize:11, color:"#9CA3AF" }}>{label}</span>
+      <span style={{ color:"#6B7280" }}>→</span>
+    </a>
+  );
+}
+/* Option A: compact dark card (first proposal). */
+function LiveCardDark({ href, accent, chip, chipInk, head, sub, poster, posterAlt, posterText, posterBg, cta }) {
+  const [hover, setHover] = React.useState(false);
+  const clamp = n => ({ display:"-webkit-box", WebkitLineClamp:n, WebkitBoxOrient:"vertical", overflow:"hidden" });
+  return (
+    <a href={href} className="bx-livecard" style={{ textDecoration:"none", display:"block", minWidth:0 }}>
+      <div onMouseEnter={() => setHover(true)} onMouseLeave={() => setHover(false)}
+        style={{ height:"100%", boxSizing:"border-box", background: hover ? "#0F1115" : "#14171C", borderRadius:8,
+          borderTop:`3px solid ${accent}`, padding:"10px 12px", display:"flex", gap:11, alignItems:"center",
+          transition:"background 0.15s, transform 0.15s", transform: hover ? "translateY(-1px)" : "none" }}>
+        <div style={{ flexShrink:0, width:46, height:69, borderRadius:4, overflow:"hidden", background: posterBg || "#1F2937",
+          position:"relative", display:"flex", alignItems:"center", justifyContent:"center", textAlign:"center" }}>
+          {posterText && <span style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:9, lineHeight:1.05, color:"#F5D08A", padding:2 }}>{posterText}</span>}
+          {poster && <img src={poster} alt={posterAlt || ""} width={46} height={69} loading="lazy"
+            style={{ position:"absolute", inset:0, width:"100%", height:"100%", objectFit:"cover", display:"block" }}
+            onError={e => { e.currentTarget.style.display = "none"; }} />}
+        </div>
+        <div style={{ flex:1, minWidth:0 }}>
+          <span style={{ display:"inline-block", background:accent, color:chipInk || "#FFFFFF", fontFamily:"'Barlow Condensed', sans-serif",
+            fontWeight:900, fontSize:8.5, letterSpacing:"0.12em", padding:"1px 6px", borderRadius:2, marginBottom:4, whiteSpace:"nowrap",
+            maxWidth:"100%", overflow:"hidden", textOverflow:"ellipsis" }}>{chip}</span>
+          <div style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:800, fontSize:15, color:"#FFFFFF", lineHeight:1.12, ...clamp(2) }}>{head}</div>
+          <div style={{ fontFamily:"'DM Sans', sans-serif", fontSize:10.5, color:"#9CA3AF", marginTop:3, lineHeight:1.35, ...clamp(1) }}>{sub}</div>
+        </div>
+        <span aria-hidden="true" style={{ flexShrink:0, color: hover ? "#FFFFFF" : "#6B7280", fontSize:16, transition:"color 0.15s" }}>→</span>
+      </div>
+    </a>
+  );
+}
+
 function WeekendLeadHero() {
   // If a search-by-title poster ever mismatches, pin it with useTMDBPosterById(<tmdbId>, "w185").
   // 27 OCT: tiles follow the 23-25 Oct recap - Udta Teer, Jailer 2, Premada
@@ -4602,10 +4801,10 @@ function WeekendLeadHero() {
         <div style={{ flex:1, minWidth:0, display:"flex", flexDirection:"column", justifyContent:"center" }}>
           <span style={{ alignSelf:"flex-start", background:"#C8201A", color:"#FFFFFF", fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:9, letterSpacing:"0.12em", padding:"2px 7px", borderRadius:2, marginBottom:7 }}>LIVE · RAMAYANA · RUNNING TOTAL</span>
           <div style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:"clamp(15px, 1.7vw, 17px)", color:"#FFFFFF", lineHeight:1.15, letterSpacing:"-0.01em" }}>
-            RAMAYANA: $147.5M (₹1,401 CR) WORLDWIDE TO SUNDAY.
+            RAMAYANA: $200.8M (₹1,889 CR) WORLDWIDE SO FAR.
           </div>
           <div style={{ fontFamily:"'DM Sans', sans-serif", fontSize:10.5, color:"#9CA3AF", marginTop:5, lineHeight:1.4 }}>
-            India ₹785.53 Cr nett in 12 days. North America $24.1M.
+            India ₹1,032.70 Cr nett, 25 days final. North America ~$31.4M.
           </div>
           <span style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:700, fontSize:11, color:"#E5C882", letterSpacing:"0.06em", marginTop:8 }}>OPEN THE LIVE TRACKER →</span>
         </div>
@@ -4620,7 +4819,7 @@ function WeekendLeadHero() {
    counts what is selling, so it never goes stale. Poster: TMDB
    Aq5J3pzesN7WJLIzEkWD2b4FqV9, served from /king-poster.jpg.
    ─────────────────────────────────────────────────────────────────────── */
-function KingLiveHero() {
+function KingLiveHero({ variant }) {
   const [d, setD] = React.useState(null);
   const [hover, setHover] = React.useState(false);
   React.useEffect(() => {
@@ -4630,6 +4829,7 @@ function KingLiveHero() {
     return () => { on = false; };
   }, []);
   let head = "KING: PRESALES TRACKER IS LIVE.", sub = "Shah Rukh Khan · Christmas Eve · every country, city and cinema we can count.";
+  let big = "Live", label = "presales tracker", big2 = "";
   if (d) {
     const cs = d.countries;
     const tix = cs.reduce((a, c) => a + (c.tickets || 0), 0);
@@ -4639,43 +4839,133 @@ function KingLiveHero() {
     let cin = 0;
     sell.forEach(c => (c.cities || []).forEach(x => (x.cin || []).forEach(k => { if ((k.st || "selling") === "selling") cin++; })));
     const days = Math.ceil((new Date((d.release || "2026-12-24") + "T00:00:00+05:30") - Date.now()) / 864e5);
+    // 28 Nov 2026 (PB): lead with the $ total, tickets second
+    const usd = cs.reduce((a, c) => a + (c.usd || 0), 0);
+    const m$ = v => v >= 1e6 ? "$" + (v / 1e6).toFixed(2) + "M" : v >= 1e4 ? "$" + (v / 1e3).toFixed(1) + "K" : "$" + Math.round(v).toLocaleString("en-US");
+    big = usd > 0 ? "~" + m$(usd) : tix > 0 ? tix.toLocaleString("en-US") : String(sell.length + listed.length);
+    label = usd > 0 ? "presales so far (est.)" : tix > 0 ? "tickets sold" : "markets listed";
+    big2 = tix > 0 ? tix.toLocaleString("en-US") + " tickets" + (days > 0 ? " · " + days + " days to go" : "") : days > 0 ? days + " days to go" : "";
     head = tix > 0
-      ? `KING: ${tix.toLocaleString("en-US")} TICKETS SOLD IN ${sell.length} ${sell.length === 1 ? "COUNTRY" : "COUNTRIES"}.`
+      ? `KING: ${usd > 0 ? "~" + m$(usd) + " IN PRESALES · " : ""}${tix.toLocaleString("en-US")} TICKETS IN ${sell.length} ${sell.length === 1 ? "COUNTRY" : "COUNTRIES"}.`
       : sell.length
         ? `KING: NOW SELLING IN ${sell.map(c => c.name.toUpperCase()).join(", ")}.`
         : "KING: PRESALES TRACKER IS LIVE.";
     sub = `${cin ? cin + " cinema" + (cin === 1 ? "" : "s") + " selling · " : ""}${listed.length ? listed.length + " more listed (" + listed.map(c => c.name).join(", ") + ") · " : ""}${cs.length} markets tracked${days > 0 ? " · " + days + " days to release" : ""}.`;
   }
-  return (
-    <a href="/king" style={{ textDecoration:"none", display:"block" }}>
-      <div
-        onMouseEnter={() => setHover(true)}
-        onMouseLeave={() => setHover(false)}
-        style={{
-          background: hover ? "#0F1115" : "#14171C",
-          border:"0.5px solid #1F2937", borderLeft:"4px solid #E5C882", borderTop:"none",
-          padding:"14px 16px", cursor:"pointer", display:"flex", gap:14, alignItems:"stretch",
-          transition:"background 0.15s",
-        }}
-      >
-        <div style={{ flexShrink:0, width:78, height:117, borderRadius:4, overflow:"hidden", background:"#1F2937", border:"0.5px solid #374151" }}>
-          <img src="/king-poster.jpg" alt="King (2026) poster" width="78" height="117"
-               onError={e => { e.currentTarget.src = "https://image.tmdb.org/t/p/w185/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg"; }}
-               style={{ width:"100%", height:"100%", objectFit:"cover", display:"block" }} />
-        </div>
-        <div style={{ flex:1, minWidth:0, display:"flex", flexDirection:"column", justifyContent:"center" }}>
-          <span style={{ alignSelf:"flex-start", background:"#E5C882", color:"#14171C", fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:9, letterSpacing:"0.12em", padding:"2px 7px", borderRadius:2, marginBottom:7 }}>LIVE · KING · PRESALES</span>
-          <div style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:"clamp(15px, 1.7vw, 17px)", color:"#FFFFFF", lineHeight:1.15, letterSpacing:"-0.01em" }}>
-            {head}
-          </div>
-          <div style={{ fontFamily:"'DM Sans', sans-serif", fontSize:10.5, color:"#9CA3AF", marginTop:5, lineHeight:1.4 }}>
-            {sub}
-          </div>
-          <span style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:700, fontSize:11, color:"#E5C882", letterSpacing:"0.06em", marginTop:8 }}>OPEN THE KING TRACKER →</span>
-        </div>
-      </div>
-    </a>
-  );
+  return <LiveCard variant={variant} href="/king" accent="#E5C882" chipInk="#14171C" chip="LIVE · KING · PRESALES" title="King" tag="Presales" big={big} label={label} big2={big2}
+    head={head.replace(/^KING: /, "").replace(/\.$/, "")} sub={sub} poster="/king-poster.jpg" posterAlt="King (2026) poster" posterText="KING" />;
+}
+
+/* ── MAATRUBHUMI WORLDWIDE PRESALES BANNER (23 Nov 2026) ─────────────────
+   Salman Khan, Fri 4 Dec 2026. Same card as Yeh Prem Mol Liya; reads
+   /maatrubhumi-live.json, which the Maatrubhumi cycle rebuilds every 6 hours.
+   No poster: typographic tile.
+   ─────────────────────────────────────────────────────────────────────── */
+function MaatrubhumiLiveHero({ variant }) {
+  const [d, setD] = React.useState(null);
+  React.useEffect(() => {
+    let on = true;
+    fetch("/maatrubhumi-live.json?t=" + Date.now(), { cache:"no-store" })
+      .then(r => r.ok ? r.json() : null)
+      .then(j => { if (on && j && Array.isArray(j.countries)) setD(j); }).catch(() => {});
+    return () => { on = false; };
+  }, []);
+  let head = "MAATRUBHUMI: WORLDWIDE PRESALES TRACKER IS LIVE.", sub = "Salman Khan · worldwide release Fri 4 Dec.";
+  let big = "Live", label = "presales tracker", big2 = "";
+  if (d) {
+    const cs = d.countries, tix = cs.reduce((a, c) => a + (c.tickets || 0), 0), usd = cs.reduce((a, c) => a + (c.usd || 0), 0);
+    const US = cs.find(c => c.iso === "US") || {};
+    const mk = cs.filter(c => (c.tickets || 0) > 0 || (c.shows || 0) > 0).length;
+    const days = Math.ceil((new Date((d.release || "2026-12-04") + "T00:00:00-06:00") - Date.now()) / 864e5);
+    if (tix) {
+      big = tix.toLocaleString("en-US"); label = "tickets sold"; big2 = usd ? "~$" + (usd / 1e3).toFixed(1) + "K" : "";
+      head = `MAATRUBHUMI: ${tix.toLocaleString("en-US")} TICKETS SOLD${usd ? " · ~$" + (usd / 1e3).toFixed(1) + "K" : ""}.`;
+    }
+    sub = `${US.cinemas ? US.cinemas.toLocaleString("en-US") + " cinemas in North America · " : ""}${mk} ${mk === 1 ? "market" : "markets"} so far${days > 0 ? " · " + days + (days === 1 ? " day" : " days") + " to release" : ""}.`;
+  }
+  return <LiveCard variant={variant} href="/maatrubhumi" accent="#15803D" chip="LIVE · MAATRUBHUMI" title="Maatrubhumi" short="Maatrubhumi" tag="Presales" big={big} label={label} big2={big2}
+    head={head.replace(/^MAATRUBHUMI: /, "").replace(/\.$/, "")} sub={sub}
+    posterText={<>MAATRU<br/>BHUMI</>} posterBg="linear-gradient(160deg,#1f3d2a,#0b1a10)" />;
+}
+
+/* ── YEH PREM MOL LIYA WORLDWIDE PRESALES BANNER (21 Nov 2026) ──────────
+   Same look as the Ramayana and Doomsday banners. Reads /ypml-live.json, the
+   file the YPML tracker cycle rebuilds every 6 hours, so it never goes stale.
+   No poster: typographic tile.
+   ─────────────────────────────────────────────────────────────────────── */
+function YpmlLiveHero({ variant }) {
+  const [d, setD] = React.useState(null);
+  const [hover, setHover] = React.useState(false);
+  React.useEffect(() => {
+    let on = true;
+    fetch("/ypml-live.json?t=" + Date.now(), { cache:"no-store" })
+      .then(r => r.ok ? r.json() : null)
+      .then(j => { if (on && j && Array.isArray(j.countries)) setD(j); }).catch(() => {});
+    return () => { on = false; };
+  }, []);
+  let head = "YEH PREM MOL LIYA: WORLDWIDE PRESALES TRACKER IS LIVE.", sub = "North America previews Thu 26 Nov · India Fri 27 Nov.";
+  let big = "Live", label = "presales tracker", big2 = "";
+  if (d) {
+    const cs = d.countries, tix = cs.reduce((a, c) => a + (c.tickets || 0), 0), usd = cs.reduce((a, c) => a + (c.usd || 0), 0);
+    const US = cs.find(c => c.iso === "US") || {};
+    const mk = cs.filter(c => (c.tickets || 0) > 0 || (c.shows || 0) > 0).length;
+    const days = Math.ceil((new Date((d.release || "2026-11-26") + "T00:00:00-06:00") - Date.now()) / 864e5);
+    big = tix.toLocaleString("en-US"); label = "tickets sold"; big2 = usd ? "~$" + (usd / 1e3).toFixed(1) + "K" : "";
+    head = `YEH PREM MOL LIYA: ${tix.toLocaleString("en-US")} TICKETS SOLD${usd ? " · ~$" + (usd / 1e3).toFixed(1) + "K" : ""}.`;
+    sub = `${(US.cinemas || 0).toLocaleString("en-US")} cinemas in North America${US.blocks ? " · incl. " + US.blocks.toLocaleString("en-US") + " block seats" : ""} · ${mk} ${mk === 1 ? "market" : "markets"} so far${days > 0 ? " · " + days + (days === 1 ? " day" : " days") + " to previews" : ""}.`;
+  }
+  let tag = "Presales", chip = "LIVE · YEH PREM MOL LIYA";
+  const W = d && d.actuals && d.actuals.worldwide;
+  if (W && W.text) {   // 27 Nov 2026 (PB: "call it actuals now")
+    tag = "Actuals"; chip = "LIVE · YEH PREM MOL LIYA ACTUALS";
+    big = W.text.split(" (")[0]; big2 = (W.text.match(/\((₹[^)]*)\)/) || [])[1] || ""; label = "worldwide so far" + (/estimate/.test(W.text) ? " (est.)" : "");
+    const rs = (d.actuals.rows || []).slice(0, 3).map(r => r.market.replace(/^[^A-Za-z]+/, "") + " " + r.fig + (r.dno ? " (" + r.dno.replace(/^(North America|India) /, "") + ")" : ""));
+    head = "YEH PREM MOL LIYA: IN CINEMAS · BOX OFFICE ACTUALS."; sub = rs.join(" · ") + (d.actuals.updated ? " · updated " + d.actuals.updated : "") + ".";
+  }
+  return <LiveCard variant={variant} href="/yeh-prem-mol-liya" accent="#D97706" chip={chip} title="Yeh Prem Mol Liya" short="YPML" tag={tag} big={big} label={label} big2={big2}
+    head={head.replace(/^YEH PREM MOL LIYA: /, "").replace(/\.$/, "")} sub={sub} poster="/ypml-poster.jpg" posterAlt="Yeh Prem Mol Liya (2026) poster"
+    posterText={<>YEH PREM<br/>MOL LIYA</>} posterBg="linear-gradient(160deg,#5b1a2a,#1a0a12)" />;
+}
+
+/* ── AVENGERS: DOOMSDAY WORLDWIDE PRESALES BANNER (16 Nov 2026) ─────────
+   Same look as the Ramayana banner. Reads /doomsday-live.json, the file the
+   Doomsday tracker and the sweeps update, so nothing here goes stale.
+   Headline: the published worldwide figure (worldPub) when there is one,
+   then India in rupees from our own count. No poster: typographic tile.
+   ─────────────────────────────────────────────────────────────────────── */
+function DoomsdayLiveHero({ variant }) {
+  const [d, setD] = React.useState(null);
+  const [hover, setHover] = React.useState(false);
+  React.useEffect(() => {
+    let on = true;
+    const ok = j => j && Array.isArray(j.countries);
+    fetch("/doomsday-summary.json?t=" + Date.now(), { cache:"no-store" })
+      .then(r => r.ok ? r.json() : null)
+      .then(j => ok(j) ? j : fetch("/doomsday-live.json?t=" + Date.now(), { cache:"no-store" }).then(r => r.ok ? r.json() : null))
+      .then(j => { if (on && ok(j)) setD(j); }).catch(() => {});
+    return () => { on = false; };
+  }, []);
+  let head = "AVENGERS: DOOMSDAY: WORLDWIDE PRESALES TRACKER IS LIVE.", sub = "India, North America and the world, counted seat by seat.";
+  let big = "Live", label = "presales tracker", big2 = "";
+  if (d) {
+    const cs = d.countries, W = d.worldPub;
+    const tix = cs.reduce((a, c) => a + (c.tickets || 0), 0);
+    const counted = cs.filter(c => (c.tickets || 0) > 0);
+    const IN = cs.find(c => c.iso === "IN");
+    const cr = IN && IN.gross ? "₹" + (IN.gross / 1e7).toFixed(2) + " CR" : "";
+    const days = Math.ceil((new Date((d.release || "2026-12-17") + "T00:00:00+05:30") - Date.now()) / 864e5);
+    const add = cs.filter(c => c.addBase && c.usd > 0);
+    const addU = add.reduce((a, c) => a + c.usd, 0), addT = add.reduce((a, c) => a + (c.tickets || 0), 0);
+    const totS = W ? "$" + ((W.usd + addU) / 1e6).toFixed(1) + "M" : "";
+    const tixAll = W && W.tickets ? W.tickets + addT : tix;
+    big = W ? totS : (tix / 1e6).toFixed(2) + "M"; label = W ? "worldwide presales" : "tickets counted"; big2 = cr ? "India " + cr.replace(" CR", " Cr") : "";
+    head = W ? `AVENGERS: DOOMSDAY: ${totS} WORLDWIDE PRESALES${cr ? " · INDIA " + cr : ""}.`
+             : `AVENGERS: DOOMSDAY: ${tix.toLocaleString("en-US")} TICKETS COUNTED${cr ? " · INDIA " + cr : ""}.`;
+    sub = `${(tixAll / 1e6).toFixed(2)}M tickets sold worldwide${days > 0 ? " · " + days + " days to release" : ""}.`;
+  }
+  return <LiveCard variant={variant} href="/avengers-doomsday" accent="#C8201A" chip="LIVE · AVENGERS: DOOMSDAY" title="Avengers: Doomsday" short="Doomsday" tag="Presales" big={big} label={label} big2={big2}
+    head={head.replace(/^AVENGERS: DOOMSDAY: /, "").replace(/\.$/, "")} sub={sub} poster="/doomsday-poster.jpg" posterAlt="Avengers: Doomsday (2026) poster"
+    posterText="DOOMSDAY" posterBg="linear-gradient(160deg,#3b0a0a,#14070a)" />;
 }
 
 function SocialLinks({ size }) {
@@ -4692,7 +4982,7 @@ function SocialLinks({ size }) {
         <a key={l.id} href={l.href} target="_blank" rel="noopener noreferrer" aria-label={l.label} title={l.label}
           onMouseEnter={e => { e.currentTarget.style.background=T.accent; e.currentTarget.style.borderColor=T.accent; e.currentTarget.style.color="#FFFFFF"; }}
           onMouseLeave={e => { e.currentTarget.style.background="transparent"; e.currentTarget.style.borderColor=T.border; e.currentTarget.style.color=T.textMuted; }}
-          style={{ width:s, height:s, borderRadius:6, border:"1px solid "+T.border, color:T.textMuted, display:"inline-flex", alignItems:"center", justifyContent:"center", transition:"all 0.15s", textDecoration:"none", flexShrink:0 }}>
+          style={{ width:s, height:s, borderRadius:6, border:"1px solid "+T.border, color:T.textMuted, display:"inline-flex", alignItems:"center", justifyContent:"center", transition:"color 0.15s, background-color 0.15s, border-color 0.15s, opacity 0.15s", textDecoration:"none", flexShrink:0 }}>
           <svg width={s*0.5} height={s*0.5} viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d={l.path} /></svg>
         </a>
       ))}
@@ -4978,13 +5268,430 @@ const RAMAYANA_TRACKER = {
   // 5 NOV 21:40 CT: the homepage strip is now RAMAYANA ACTUALS - a compact
   // running total (previews + Day 1). Presale fields above stay as the record.
   actuals: {
-    asOf: "16 Nov · 9:50 AM CT",
-    ww: "$147.5M", wwInr: "₹1,401 Cr · to Sun 15 Nov · +$38.1M this weekend (industry figure)",
-    india: "₹785.53 Cr", indiaNote: "nett · 12 days, Mon live (₹938.42 Cr gross)",
-    na: "$24.1M", naNote: "to Sun · 2nd weekend $5.5M (Sony est.) · Fri $1.415M actual",
-    overseas: "$26.2M", overseasNote: "outside India & N. America · to Sun (industry figure)",
+    asOf: "30 Nov · 1:50 PM CT",
+    ww: "$198.8M", wwInr: "₹1,870 Cr · Sony to 29 Nov + Mon running total",
+    india: "₹1,038.15 Cr", indiaNote: "nett · 25 days final + Mon live (₹1,240 Cr gross)",
+    na: "$31.39M", naNote: "to Sun 29 Nov · highest-grossing Indian film ever in N. America",
+    overseas: "~$35.0M", overseasNote: "outside India & N. America · to Sun 29 Nov · scaled to Sony",
   },
 };
+
+/* ── EDITORIAL LIVE MODULE (21 Nov 2026, PB: "how would NYT or WSJ do it") ──
+   White, hairline rules, serif display numbers, no black boxes. Everything is
+   read from the live JSON files the trackers already publish, so nothing here
+   is typed in by hand. Three layouts for PB to choose from:
+     nyt - results bar: Ramayana lead column + presales columns
+     wsj - markets strip: one line of quotes with change and sparkline
+     ft  - big number: one large Ramayana figure and a sentence, list beside it
+   ─────────────────────────────────────────────────────────────────────── */
+const ED = { ink:"#121212", mid:"#4B5563", mute:"#6B7280", rule:"#E2E2E2", red:"#C8201A", up:"#0F7B3F", serif:"'Source Serif 4', Georgia, 'Times New Roman', serif", sans:"'Libre Franklin', 'DM Sans', system-ui, sans-serif" };
+function useJSON(url) {
+  const [d, setD] = React.useState(null);
+  React.useEffect(() => { let on = true;
+    fetch(url + "?t=" + Date.now(), { cache:"no-store" }).then(r => r.ok ? r.json() : null).then(j => { if (on && j) setD(j); }).catch(() => {});
+    return () => { on = false; }; }, [url]);
+  return d;
+}
+function EdSpark({ pts, w = 72, h = 20, color = ED.red, last = true }) {
+  if (!pts || pts.length < 2) return null;
+  const mn = Math.min(...pts), mx = Math.max(...pts), r = mx - mn || 1;
+  const xy = pts.map((v, i) => [ (i / (pts.length - 1)) * (w - 4) + 2, h - 2 - ((v - mn) / r) * (h - 4) ]);
+  return (
+    <svg width={w} height={h} viewBox={`0 0 ${w} ${h}`} aria-hidden="true" style={{ display:"block", overflow:"visible" }}>
+      <polyline points={xy.map(p => p.join(",")).join(" ")} fill="none" stroke={color} strokeWidth="1.5" strokeLinejoin="round" strokeLinecap="round" />
+      {last && <circle cx={xy[xy.length - 1][0]} cy={xy[xy.length - 1][1]} r="2.4" fill={color} />}
+    </svg>
+  );
+}
+const daysTo = (iso) => { const n = new Date(), [y, m, d] = iso.split("-").map(Number); return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5); };
+const fM = v => "$" + (v >= 100 ? v.toFixed(0) : v.toFixed(1)) + "M";
+function useLiveSummary() {
+  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json");
+  const out = {};
+  // Ramayana (actuals)
+  const A = RAMAYANA_TRACKER.actuals;
+  out.ram = { big: A.ww, india: A.india, na: A.na, row: A.overseas, asOf: A.asOf, split:[114.1, 26.8, 28.5], spark:null, day:null, dayChg:null, dayN:17 };
+  if (R && Array.isArray(R.countries)) {
+    const IN = R.countries.find(c => c.c === "India"), NA = R.countries.find(c => c.c === "North America");
+    const rest = R.countries.filter(c => c !== IN && c !== NA).reduce((a, c) => a + (c.v || 0), 0);
+    if (IN && NA) out.ram.split = [IN.v, NA.v, rest];
+    if (R.hero && R.hero.big) out.ram.big = R.hero.big;
+    if (IN && Array.isArray(IN.days)) {
+      const dv = IN.days.map(x => x.v); out.ram.spark = dv.slice(-10); out.ram.dayN = IN.days.length; out.ram.days = IN.days;
+      const a = dv[dv.length - 1], b = dv[dv.length - 2]; out.ram.day = a; out.ram.dayChg = b ? Math.round((a / b - 1) * 100) : null;
+      out.ram.dayName = IN.days[IN.days.length - 1].d;
+    }
+    if (R.asOf) out.ram.asOf = R.asOf.replace(/^Updated\s*/, "");
+  }
+  // YPML
+  out.ypml = { t:null, usd:0, cin:0, spark:null, chg:null, days: daysTo("2026-11-26") };
+  if (Y && Array.isArray(Y.countries)) {
+    const cs = Y.countries; out.ypml.t = cs.reduce((a, c) => a + (c.tickets || 0), 0); out.ypml.usd = cs.reduce((a, c) => a + (c.usd || 0), 0);
+    out.ypml.cin = (cs.find(c => c.iso === "US") || {}).cinemas || 0;
+    const h = (Y.hist || []).map(x => x.t); if (h.length > 1) { out.ypml.spark = h; out.ypml.chg = h[h.length - 1] - h[0]; }
+    // 27 Nov 2026 (PB: "call it actuals now"): in cinemas, so lead with the actuals worldwide figure.
+    const W = Y.actuals && Y.actuals.worldwide;
+    if (W && W.text) { out.ypml.act = W.text.split(" (")[0]; out.ypml.actNote = "worldwide so far" + (/estimate/.test(W.text) ? " (est.)" : "") + " · " + out.ypml.t.toLocaleString("en-US") + " tickets counted"; }
+  }
+  // Maatrubhumi (23 Nov 2026)
+  out.mb = { t:0, usd:0, cin:0, days: daysTo("2026-12-04") };
+  if (MB && Array.isArray(MB.countries)) {
+    const cs = MB.countries; out.mb.t = cs.reduce((a, c) => a + (c.tickets || 0), 0); out.mb.usd = cs.reduce((a, c) => a + (c.usd || 0), 0);
+    out.mb.cin = (cs.find(c => c.iso === "US") || {}).cinemas || 0;
+  }
+  // Doomsday
+  out.dd = { big:null, label:"", india:"", ours:null, days: daysTo("2026-12-17") };
+  if (D && Array.isArray(D.countries)) {
+    const W = D.worldPub, IN = D.countries.find(c => c.iso === "IN");
+    const add = D.countries.filter(c => c.addBase && c.usd > 0).reduce((a, c) => a + c.usd, 0);
+    out.dd.big = W ? fM((W.usd + add) / 1e6) : null; out.dd.label = W ? "worldwide presales" : "";
+    out.dd.india = IN && IN.pub ? (typeof IN.pub === "string" ? IN.pub.replace(/ advance.*$/, "").replace(/\+$/, "") : (IN.gross ? "₹" + (IN.gross / 1e7).toFixed(2) + " Cr" : "")) : "";
+    if (D.traj) out.dd.ours = { t: D.traj.t, usd: D.traj.usd, days: D.traj.days.map(x => x.t) };
+  }
+  // King
+  out.king = { n:0, sold:0, days: daysTo("2026-12-24") };
+  if (K && Array.isArray(K.countries)) {
+    const st = c => c.tickets > 0 ? "counted" : (c.status || (c.shows ? "selling" : "waiting"));
+    out.king.n = K.countries.filter(c => ["selling","counted","listed"].includes(st(c))).length; out.king.sold = K.countries.reduce((a, c) => a + (c.tickets || 0), 0); out.king.usd = K.countries.reduce((a, c) => a + (c.usd || 0), 0);
+    out.king.mk = K.countries.length;
+  }
+  return out;
+}
+const Kick = ({ children, color }) => <div style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", textTransform:"uppercase", color: color || ED.mute }}>{children}</div>;
+const LiveDot = () => <span style={{ width:6, height:6, borderRadius:"50%", background:ED.red, display:"inline-block", marginRight:6, verticalAlign:"1px" }} />;
+const fmtT = n => n == null ? "—" : n.toLocaleString("en-US");
+// 28 Nov 2026 (PB): every presales count shows its $ value too
+const fU = v => !v ? "" : v >= 1e6 ? "~$" + (v / 1e6).toFixed(v >= 1e8 ? 0 : 1) + "M" : v >= 1e4 ? "~$" + (v / 1e3).toFixed(0) + "K" : "~$" + Math.round(v).toLocaleString("en-US");
+
+function EdModuleNYT({ S }) {
+  const r = S.ram, tot = r.split.reduce((a, b) => a + b, 0) || 1, cols = ["#C8201A", "#121212", "#B8B8B8"];
+  const col = (href, kick, title, big, cap, spark) => (
+    <a href={href} className="ed-col" style={{ textDecoration:"none", color:"inherit", display:"block", padding:"14px 18px", borderLeft:`1px solid ${ED.rule}`, minWidth:0 }}>
+      <Kick>{kick}</Kick>
+      <div style={{ fontFamily:ED.serif, fontWeight:600, fontSize:17, color:ED.ink, margin:"4px 0 6px", lineHeight:1.2 }}>{title}</div>
+      <div style={{ display:"flex", alignItems:"flex-end", justifyContent:"space-between", gap:8 }}>
+        <div style={{ fontFamily:ED.serif, fontWeight:700, fontSize:28, lineHeight:1, color:ED.ink, fontVariantNumeric:"tabular-nums lining-nums" }}>{big}</div>
+        {spark}
+      </div>
+      <div style={{ fontFamily:ED.sans, fontSize:12, color:ED.mid, marginTop:5, lineHeight:1.35 }}>{cap}</div>
+    </a>
+  );
+  return (
+    <div style={{ background:"#FFFFFF", borderBottom:"1px solid #E2E2E2", paddingBottom:10 }}><section aria-label="Live box office" style={{ maxWidth:1160, margin:"0 auto", padding:"14px 16px 0" }}>
+      <div style={{ borderTop:`2px solid ${ED.ink}`, display:"flex", justifyContent:"space-between", alignItems:"baseline", flexWrap:"wrap", gap:"2px 12px", padding:"8px 0 6px", borderBottom:`1px solid ${ED.rule}` }}>
+        <Kick color={ED.ink}><LiveDot />Live box office</Kick>
+        <span style={{ fontFamily:ED.sans, fontSize:11.5, color:ED.mute }}>Updated {r.asOf} · our seat counts and industry figures</span>
+      </div>
+      <div className="ed-grid" style={{ display:"grid", gridTemplateColumns:"1.6fr 1fr 1fr 1fr", borderBottom:`1px solid ${ED.rule}` }}>
+        <a href="/ramayana" style={{ textDecoration:"none", color:"inherit", display:"block", padding:"14px 18px 14px 0", minWidth:0 }}>
+          <Kick color={ED.red}>Ramayana · day {r.dayN} in cinemas</Kick>
+          <div style={{ display:"flex", alignItems:"baseline", gap:10, flexWrap:"wrap", marginTop:4 }}>
+            <span style={{ fontFamily:ED.serif, fontWeight:700, fontSize:44, lineHeight:1, color:ED.ink, fontVariantNumeric:"tabular-nums lining-nums" }}>{r.big}</span>
+            <span style={{ fontFamily:ED.serif, fontStyle:"italic", fontSize:15, color:ED.mid }}>worldwide so far</span>
+          </div>
+          <div style={{ display:"flex", height:6, margin:"12px 0 6px", gap:2 }}>
+            {r.split.map((v, i) => <span key={i} style={{ flex:v / tot, background:cols[i] }} />)}
+          </div>
+          <div style={{ display:"flex", gap:"4px 14px", flexWrap:"wrap", fontFamily:ED.sans, fontSize:12, color:ED.mid }}>
+            <span><i style={{ display:"inline-block", width:8, height:8, background:cols[0], marginRight:5 }} />India <b style={{ color:ED.ink }}>{r.india}</b> nett</span>
+            <span><i style={{ display:"inline-block", width:8, height:8, background:cols[1], marginRight:5 }} />N. America <b style={{ color:ED.ink }}>{r.na}</b></span>
+            <span><i style={{ display:"inline-block", width:8, height:8, background:cols[2], marginRight:5 }} />Rest <b style={{ color:ED.ink }}>{r.row}</b></span>
+          </div>
+          {r.spark && <div style={{ display:"flex", alignItems:"center", gap:8, marginTop:8, fontFamily:ED.sans, fontSize:12, color:ED.mid }}>
+            <EdSpark pts={r.spark} w={90} h={22} />
+            <span>India {r.dayName} <b style={{ color:ED.ink }}>₹{r.day.toFixed(2)} Cr</b>{r.dayChg != null && <span style={{ color: r.dayChg >= 0 ? ED.up : ED.red, fontWeight:600 }}> {r.dayChg >= 0 ? "▲" : "▼"}{Math.abs(r.dayChg)}%</span>}</span>
+          </div>}
+        </a>
+        {col("/yeh-prem-mol-liya", (S.ypml.act ? "Actuals · in cinemas" : `Presales · ${S.ypml.days} days to go`), "Yeh Prem Mol Liya", (S.ypml.act || fmtT(S.ypml.t)),
+             <>{S.ypml.act ? S.ypml.actNote : <>tickets sold{S.ypml.usd ? ", ~$" + (S.ypml.usd / 1e3).toFixed(1) + "K" : ""}</>}{S.ypml.chg ? <span style={{ color:ED.up, fontWeight:600 }}> ▲{S.ypml.chg.toLocaleString("en-US")} today</span> : null}</>,
+             <EdSpark pts={S.ypml.spark} w={64} h={20} color={ED.ink} />)}
+        {col("/avengers-doomsday", `Presales · ${S.dd.days} days to go`, "Avengers: Doomsday", S.dd.big || "—",
+             <>{S.dd.label}{S.dd.india ? ", India " + S.dd.india : ""}{S.dd.ours ? <><br/>Our count: {(S.dd.ours.t / 1e6).toFixed(1)}M tickets{S.dd.ours.usd ? ", " + fU(S.dd.ours.usd) : ""}</> : null}</>,
+             null)}
+        {col("/king", `Presales · ${S.king.days} days to go`, "King", S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
+             S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : `markets listed of ${S.king.mk || 0} tracked`, null)}
+      </div>
+      <a href="/india-cinema-state-2026.html" style={{ display:"block", textDecoration:"none", padding:"8px 0 2px", fontFamily:ED.serif, fontSize:14.5, color:ED.ink }}>
+        <span style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", textTransform:"uppercase", color:ED.red, marginRight:8 }}>Analysis</span>
+        The State of Indian Cinema 2026: record revenue, fewer seats <span style={{ color:ED.mute, fontFamily:ED.sans, fontSize:12 }}>· 12 min read →</span>
+      </a>
+    </section></div>
+  );
+}
+
+function EdModuleWSJ({ S }) {
+  const r = S.ram;
+  const q = (href, name, val, chg, up, spark) => (
+    <a href={href} className="ed-q" style={{ textDecoration:"none", color:"inherit", display:"flex", alignItems:"center", gap:10, padding:"9px 16px", borderLeft:`1px solid ${ED.rule}`, minWidth:0, whiteSpace:"nowrap" }}>
+      <div style={{ minWidth:0 }}>
+        <div style={{ fontFamily:ED.sans, fontSize:11.5, fontWeight:700, color:ED.ink }}>{name}</div>
+        <div style={{ display:"flex", alignItems:"baseline", gap:6 }}>
+          <span style={{ fontFamily:ED.sans, fontSize:17, fontWeight:600, color:ED.ink, fontVariantNumeric:"tabular-nums" }}>{val}</span>
+          {chg && <span style={{ fontFamily:ED.sans, fontSize:11.5, fontWeight:600, color: up === false ? ED.red : up ? ED.up : ED.mute }}>{chg}</span>}
+        </div>
+      </div>
+      {spark}
+    </a>
+  );
+  return (
+    <div style={{ background:"#FFFFFF", borderBottom:"1px solid #E2E2E2", paddingBottom:10 }}><section aria-label="Live box office" style={{ maxWidth:1160, margin:"0 auto", padding:"12px 16px 0" }}>
+      <div style={{ display:"flex", alignItems:"stretch", background:"#F7F6F3", borderTop:`1px solid ${ED.ink}`, borderBottom:`1px solid ${ED.rule}`, overflowX:"auto", scrollbarWidth:"none" }} className="ed-strip">
+        <div style={{ display:"flex", flexDirection:"column", justifyContent:"center", padding:"9px 16px 9px 12px", whiteSpace:"nowrap" }}>
+          <Kick color={ED.ink}><LiveDot />Box office</Kick>
+          <span style={{ fontFamily:ED.sans, fontSize:10.5, color:ED.mute }}>{r.asOf}</span>
+        </div>
+        {q("/ramayana", "Ramayana · worldwide", r.big, r.split ? "" : "", null, null)}
+        {q("/ramayana", "Ramayana · India nett", r.india, r.day ? `▲₹${r.day.toFixed(2)} Cr ${r.dayName || ""}` : "", true, <EdSpark pts={r.spark} w={56} h={18} />)}
+        {q("/avengers-doomsday", "Doomsday · presales", S.dd.big || "—", S.dd.india ? "India " + S.dd.india : "", null, null)}
+        {q("/yeh-prem-mol-liya", (S.ypml.act ? "Yeh Prem Mol Liya · actuals" : "Yeh Prem Mol Liya · presales"), (S.ypml.act || fmtT(S.ypml.t)), (!S.ypml.act && S.ypml.usd ? fU(S.ypml.usd) + (S.ypml.chg ? " · " : "") : "") + (S.ypml.chg ? "▲" + S.ypml.chg.toLocaleString("en-US") + " today" : ""), true, <EdSpark pts={S.ypml.spark} w={56} h={18} color={ED.up} />)}
+        {q("/maatrubhumi", "Maatrubhumi · presales", S.mb.t ? fmtT(S.mb.t) : "Live", (S.mb.usd ? fU(S.mb.usd) + " · " : "") + S.mb.days + " days to go", null, null)}
+        {q("/king", "King · presales", S.king.sold ? fmtT(S.king.sold) : S.king.n + " mkts", (S.king.usd ? fU(S.king.usd) + " · " : "") + S.king.days + " days to go", null, null)}
+      </div>
+      <a href="/india-cinema-state-2026.html" style={{ display:"block", textDecoration:"none", padding:"7px 0 0", fontFamily:ED.serif, fontSize:14, color:ED.ink }}>
+        <span style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", textTransform:"uppercase", color:ED.red, marginRight:8 }}>Analysis</span>
+        The State of Indian Cinema 2026: record revenue, fewer seats →
+      </a>
+    </section></div>
+  );
+}
+
+function EdModuleFT({ S }) {
+  const r = S.ram;
+  const row = (href, name, val, note) => (
+    <a href={href} style={{ textDecoration:"none", color:"inherit", display:"grid", gridTemplateColumns:"minmax(0,1fr) auto", gap:"0 12px", alignItems:"baseline", padding:"9px 0", borderTop:`1px solid ${ED.rule}` }}>
+      <span style={{ fontFamily:ED.serif, fontWeight:600, fontSize:16, color:ED.ink, minWidth:0 }}>{name}</span>
+      <span style={{ fontFamily:ED.serif, fontWeight:700, fontSize:20, color:ED.ink, fontVariantNumeric:"tabular-nums lining-nums" }}>{val}</span>
+      <span style={{ fontFamily:ED.sans, fontSize:11.5, color:ED.mute, gridColumn:"1 / -1" }}>{note}</span>
+    </a>
+  );
+  return (
+    <div style={{ background:"#FFFFFF", borderBottom:"1px solid #E2E2E2", paddingBottom:10 }}><section aria-label="Live box office" style={{ maxWidth:1160, margin:"0 auto", padding:"18px 16px 4px" }}>
+      <div className="ed-ft" style={{ display:"grid", gridTemplateColumns:"minmax(0,1.25fr) minmax(0,1fr)", gap:"18px 40px", alignItems:"start" }}>
+        <a href="/ramayana" style={{ textDecoration:"none", color:"inherit", display:"block", minWidth:0 }}>
+          <Kick color={ED.red}><LiveDot />Ramayana · live actuals</Kick>
+          <div style={{ fontFamily:ED.serif, fontWeight:700, fontSize:"clamp(48px, 7vw, 76px)", lineHeight:0.95, color:ED.ink, letterSpacing:"-0.02em", margin:"6px 0 8px", fontVariantNumeric:"lining-nums" }}>{r.big}</div>
+          <p style={{ fontFamily:ED.serif, fontSize:18, lineHeight:1.4, color:"#1F2937", margin:0, maxWidth:560 }}>
+            worldwide in {r.dayN} days. India nett stands at <b>{r.india}</b>{r.day ? <>, with <b>₹{r.day.toFixed(2)} Cr</b> on {r.dayName}{r.dayChg != null ? ` (${r.dayChg >= 0 ? "up" : "down"} ${Math.abs(r.dayChg)}% on the day before)` : ""}</> : null}. North America adds <b>{r.na}</b>.
+          </p>
+          <div style={{ display:"flex", alignItems:"center", gap:10, marginTop:10, fontFamily:ED.sans, fontSize:11.5, color:ED.mute }}>
+            <EdSpark pts={r.spark} w={120} h={26} /> India nett, last 10 days · updated {r.asOf}
+          </div>
+        </a>
+        <div style={{ minWidth:0 }}>
+          <Kick color={ED.ink}>Presales, counted seat by seat</Kick>
+          <div style={{ marginTop:4 }}>
+            {row("/avengers-doomsday", "Avengers: Doomsday", S.dd.big || "—", `${S.dd.label}${S.dd.india ? " · India " + S.dd.india : ""} · ${S.dd.days} days to go`)}
+            {row("/yeh-prem-mol-liya", "Yeh Prem Mol Liya", (S.ypml.act || fmtT(S.ypml.t)), (S.ypml.act ? S.ypml.actNote : `tickets sold${S.ypml.usd ? ", ~$" + (S.ypml.usd / 1e3).toFixed(1) + "K" : ""} · ${S.ypml.days} days to previews`))}
+            {row("/maatrubhumi", "Maatrubhumi", S.mb.t ? fmtT(S.mb.t) : "Live", `${S.mb.t ? "tickets sold" + (S.mb.usd ? ", " + fU(S.mb.usd) : "") + " · " : "presales tracker · "}${S.mb.days} days to release`)}
+            {row("/king", "King", S.king.sold ? fmtT(S.king.sold) : S.king.n + " markets", `${S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : "listed so far"} · ${S.king.days} days to go`)}
+            <a href="/india-cinema-state-2026.html" style={{ display:"block", textDecoration:"none", padding:"9px 0 0", borderTop:`1px solid ${ED.rule}`, fontFamily:ED.serif, fontStyle:"italic", fontSize:14.5, color:ED.ink }}>Read: The State of Indian Cinema 2026 →</a>
+          </div>
+        </div>
+      </div>
+    </section></div>
+  );
+}
+
+/* Option M (magazine): the FT big number plus pictures and a real chart.
+   Posters are the site's own files (TMDB art already used across the site). */
+const RAM_POSTER = "https://image.tmdb.org/t/p/w342/dPrtk4iNf6T5w8fWfg4uxDDbJSW.jpg";
+function EdPoster({ src, w, h, text, bg }) {
+  return (
+    <div style={{ flexShrink:0, width:w, height:h, background: bg || "#2A2A2A", position:"relative", overflow:"hidden", boxShadow:"0 1px 0 rgba(0,0,0,0.04), 0 8px 20px -12px rgba(0,0,0,0.45)" }}>
+      <span style={{ position:"absolute", inset:0, display:"flex", alignItems:"center", justifyContent:"center", textAlign:"center", fontFamily:ED.serif, fontWeight:700, fontSize: w > 80 ? 15 : 9, color:"#F5D08A", padding:4, lineHeight:1.1 }}>{text}</span>
+      {src && <img src={src} alt="" width={w} height={h} loading="lazy" style={{ position:"absolute", inset:0, width:"100%", height:"100%", objectFit:"cover" }} onError={e => { e.currentTarget.style.display = "none"; }} />}
+    </div>
+  );
+}
+function DayColumns({ days, h = 74 }) {
+  if (!days || !days.length) return null;
+  const mx = Math.max(...days.map(d => d.v)), last = days.length - 1;
+  return (
+    <div>
+      <div style={{ display:"flex", alignItems:"flex-end", gap:3, height:h }}>
+        {days.map((d, i) => {
+          const wk = /Sat|Sun|Diwali/.test(d.d + d.l);
+          return <div key={i} title={`${d.l} · ₹${d.v} Cr`} style={{ flex:1, minWidth:0, height:Math.max(2, (d.v / mx) * h), background: i === last ? ED.red : wk ? "#3A3A3A" : "#C9C9C9", position:"relative" }}>
+            {i === last && <span style={{ position:"absolute", bottom:"100%", right:0, marginBottom:3, fontFamily:ED.sans, fontSize:11, fontWeight:700, color:ED.red, whiteSpace:"nowrap" }}>₹{d.v.toFixed(2)} Cr</span>}
+          </div>;
+        })}
+      </div>
+      <div style={{ display:"flex", justifyContent:"space-between", fontFamily:ED.sans, fontSize:10.5, color:ED.mute, marginTop:4, borderTop:`1px solid ${ED.ink}`, paddingTop:3 }}>
+        <span>{days[0].d} {days[0].l}</span><span><i style={{ display:"inline-block", width:8, height:8, background:"#3A3A3A", marginRight:4 }} />weekends · <i style={{ display:"inline-block", width:8, height:8, background:"#C9C9C9", margin:"0 4px" }} />weekdays</span><span>{days[last].d} {days[last].l}</span>
+      </div>
+    </div>
+  );
+}
+function EdModuleMag({ S, days }) {
+  const r = S.ram, tot = r.split.reduce((a, b) => a + b, 0) || 1, cols = [ED.red, "#3A3A3A", "#BDBDBD"];
+  const row = (href, poster, ptxt, pbg, name, val, unit, note, spark) => (
+    <a href={href} className="ed-mrow" style={{ textDecoration:"none", color:"inherit", display:"flex", gap:12, alignItems:"center", padding:"10px 0", borderTop:`1px solid ${ED.rule}` }}>
+      <EdPoster src={poster} w={42} h={63} text={ptxt} bg={pbg} />
+      <div style={{ flex:1, minWidth:0 }}>
+        <div style={{ fontFamily:ED.serif, fontWeight:600, fontSize:16.5, color:ED.ink, lineHeight:1.15 }}>{name}</div>
+        <div style={{ fontFamily:ED.sans, fontSize:11.5, color:ED.mute, marginTop:2 }}>{note}</div>
+      </div>
+      {spark}
+      <div style={{ textAlign:"right", flexShrink:0 }}>
+        <div style={{ fontFamily:ED.serif, fontWeight:700, fontSize:22, color:ED.ink, lineHeight:1, fontVariantNumeric:"lining-nums tabular-nums" }}>{val}</div>
+        <div style={{ fontFamily:ED.sans, fontSize:10.5, color:ED.mute, marginTop:2 }}>{unit}</div>
+      </div>
+    </a>
+  );
+  return (
+    <div style={{ background:"#FFFFFF", borderBottom:`1px solid ${ED.rule}` }}>
+      <section aria-label="Live box office" style={{ maxWidth:1160, margin:"0 auto", padding:"16px 16px 12px" }}>
+        <div className="ed-mag" style={{ display:"grid", gridTemplateColumns:"minmax(0,1.55fr) minmax(0,1fr)", gap:"18px 36px" }}>
+          <a href="/ramayana" style={{ textDecoration:"none", color:"inherit", display:"flex", gap:20, minWidth:0 }} className="ed-lead">
+            <div className="ed-leadposter"><EdPoster src={RAM_POSTER} w={132} h={198} text="RAMAYANA" bg="linear-gradient(160deg,#5a2b10,#1b0d05)" /></div>
+            <div style={{ flex:1, minWidth:0 }}>
+              <Kick color={ED.red}><LiveDot />Ramayana · day {r.dayN} · live actuals</Kick>
+              <div style={{ display:"flex", alignItems:"baseline", gap:10, flexWrap:"wrap", margin:"4px 0 2px" }}>
+                <span style={{ fontFamily:ED.serif, fontWeight:700, fontSize:"clamp(44px, 5.4vw, 64px)", lineHeight:0.95, color:ED.ink, letterSpacing:"-0.02em", fontVariantNumeric:"lining-nums" }}>{r.big}</span>
+                <span style={{ fontFamily:ED.serif, fontStyle:"italic", fontSize:16, color:ED.mid }}>worldwide so far</span>
+              </div>
+              <div style={{ display:"flex", height:8, margin:"10px 0 5px", gap:2 }}>{r.split.map((v, i) => <span key={i} style={{ flex:v / tot, background:cols[i] }} />)}</div>
+              <div style={{ display:"flex", gap:"2px 14px", flexWrap:"wrap", fontFamily:ED.sans, fontSize:12, color:ED.mid, marginBottom:12 }}>
+                <span><i style={{ display:"inline-block", width:8, height:8, background:cols[0], marginRight:5 }} />India <b style={{ color:ED.ink }}>{r.india}</b> nett</span>
+                <span><i style={{ display:"inline-block", width:8, height:8, background:cols[1], marginRight:5 }} />N. America <b style={{ color:ED.ink }}>{r.na}</b></span>
+                <span><i style={{ display:"inline-block", width:8, height:8, background:cols[2], marginRight:5 }} />Rest of world <b style={{ color:ED.ink }}>{r.row}</b></span>
+              </div>
+              <div style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.08em", textTransform:"uppercase", color:ED.mute, marginBottom:16 }}>India nett by day, ₹ crore{r.dayChg != null && <span style={{ color: r.dayChg >= 0 ? ED.up : ED.red, marginLeft:8, letterSpacing:0 }}>{r.dayName} {r.dayChg >= 0 ? "▲" : "▼"}{Math.abs(r.dayChg)}% on the day before</span>}</div>
+              <DayColumns days={days} />
+            </div>
+          </a>
+          <div style={{ minWidth:0 }}>
+            <div style={{ display:"flex", justifyContent:"space-between", alignItems:"baseline", gap:8, flexWrap:"wrap" }}>
+              <Kick color={ED.ink}>Presales, counted seat by seat</Kick>
+              <span style={{ fontFamily:ED.sans, fontSize:10.5, color:ED.mute }}>{r.asOf}</span>
+            </div>
+            <div style={{ marginTop:6 }}>
+              {row("/avengers-doomsday", "/doomsday-poster.jpg", "DOOMSDAY", "#3b0a0a", "Avengers: Doomsday", S.dd.big || "—", S.dd.label || "",
+                   `${S.dd.india ? "India " + S.dd.india + " · " : ""}${S.dd.days} days to go${S.dd.ours ? " · our count " + (S.dd.ours.t / 1e6).toFixed(1) + "M tickets" + (S.dd.ours.usd ? ", " + fU(S.dd.ours.usd) : "") : ""}`, null)}
+              {row("/yeh-prem-mol-liya", "/ypml-poster.jpg", "YEH PREM MOL LIYA", "#5b1a2a", "Yeh Prem Mol Liya", (S.ypml.act || fmtT(S.ypml.t)), (S.ypml.act ? "worldwide so far" : "tickets sold"),
+                   <>{S.ypml.act ? S.ypml.actNote : <>{S.ypml.usd ? "~$" + (S.ypml.usd / 1e3).toFixed(1) + "K · " : ""}{S.ypml.days} days to previews</>}{S.ypml.chg ? <span style={{ color:ED.up, fontWeight:600 }}> · ▲{S.ypml.chg.toLocaleString("en-US")} today</span> : null}</>,
+                   <EdSpark pts={S.ypml.spark} w={54} h={22} color={ED.up} />)}
+              {row("/king", "/king-poster.jpg", "KING", "#1F2937", "King", S.king.sold ? fmtT(S.king.sold) : String(S.king.n), S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : "markets listed",
+                   `${S.king.days} days to go · ${S.king.mk || 0} markets tracked`, null)}
+              <a href="/india-cinema-state-2026.html" style={{ display:"flex", justifyContent:"space-between", gap:10, textDecoration:"none", padding:"10px 0 0", borderTop:`1px solid ${ED.rule}`, color:ED.ink }}>
+                <span style={{ fontFamily:ED.serif, fontStyle:"italic", fontSize:14.5 }}><span style={{ fontFamily:ED.sans, fontStyle:"normal", fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", color:ED.red, marginRight:8 }}>ANALYSIS</span>The State of Indian Cinema 2026</span>
+                <span style={{ fontFamily:ED.sans, fontSize:12, color:ED.mute, whiteSpace:"nowrap" }}>12 min →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
+
+/* Option G (equal grid): four equal columns, each with poster, one big number
+   and its own small chart. White, hairline rules, no boxes. */
+function MiniBars({ vals, labels, h = 44, hi = -1, fmt }) {
+  if (!vals || !vals.length) return <div style={{ height:h + 16 }} />;
+  const mx = Math.max(...vals);
+  return (
+    <div>
+      <div style={{ display:"flex", alignItems:"flex-end", gap: vals.length > 8 ? 2 : 6, height:h }}>
+        {vals.map((v, i) => <div key={i} style={{ flex:1, minWidth:0, height:Math.max(2, v / mx * h), background: i === hi ? ED.red : "#BDBDBD", position:"relative" }}>
+          {fmt && vals.length <= 8 && <span style={{ position:"absolute", bottom:"100%", left:0, right:0, textAlign:"center", fontFamily:ED.sans, fontSize:9.5, color: i === hi ? ED.red : ED.mute, marginBottom:2, whiteSpace:"nowrap" }}>{fmt(v)}</span>}
+        </div>)}
+      </div>
+      <div style={{ display:"flex", justifyContent:"space-between", gap:4, fontFamily:ED.sans, fontSize:10, color:ED.mute, borderTop:`1px solid ${ED.ink}`, paddingTop:3, marginTop:0 }}>
+        {labels.map((l, i) => <span key={i} style={{ flex: labels.length > 2 ? 1 : "none", textAlign: labels.length > 2 ? "center" : (i ? "right" : "left") }}>{l}</span>)}
+      </div>
+    </div>
+  );
+}
+function MiniArea({ pts, h = 44, labels }) {
+  if (!pts || pts.length < 2) return <div style={{ height:h + 16 }} />;
+  const w = 200, mn = Math.min(...pts) * 0.9, mx = Math.max(...pts), r = mx - mn || 1;
+  const xy = pts.map((v, i) => [(i / (pts.length - 1)) * w, h - ((v - mn) / r) * (h - 4)]);
+  const line = xy.map(p => p.join(",")).join(" ");
+  return (
+    <div>
+      <svg viewBox={`0 0 ${w} ${h}`} preserveAspectRatio="none" width="100%" height={h} aria-hidden="true" style={{ display:"block" }}>
+        <polygon points={`0,${h} ${line} ${w},${h}`} fill="rgba(200,32,26,0.10)" />
+        <polyline points={line} fill="none" stroke={ED.red} strokeWidth="2" vectorEffect="non-scaling-stroke" />
+      </svg>
+      <div style={{ display:"flex", justifyContent:"space-between", fontFamily:ED.sans, fontSize:10, color:ED.mute, borderTop:`1px solid ${ED.ink}`, paddingTop:3 }}>{labels.map((l, i) => <span key={i}>{l}</span>)}</div>
+    </div>
+  );
+}
+function MiniProgress({ n, of, label }) {
+  const p = of ? Math.min(1, n / of) : 0;
+  return (
+    <div style={{ height:60, display:"flex", flexDirection:"column", justifyContent:"flex-end" }}>
+      <div style={{ display:"flex", gap:2, height:10 }}>
+        {Array.from({ length: Math.max(1, of || 1) }).map((_, i) => <span key={i} style={{ flex:1, background: i < n ? ED.red : "#E3E3E3" }} />)}
+      </div>
+      <div style={{ fontFamily:ED.sans, fontSize:10, color:ED.mute, borderTop:`1px solid ${ED.ink}`, paddingTop:3, marginTop:6 }}>{label}</div>
+    </div>
+  );
+}
+function EdModuleGrid({ S }) {
+  const r = S.ram;
+  const days = r.days || [];
+  const col = (href, poster, ptxt, pbg, kick, title, big, cap, chart, chartTitle) => (
+    <a href={href} className="ed-gcol" style={{ textDecoration:"none", color:"inherit", display:"flex", flexDirection:"column", padding:"14px 18px 12px", borderLeft:`1px solid ${ED.rule}`, minWidth:0 }}>
+      <div style={{ display:"flex", gap:12, alignItems:"flex-start" }}>
+        <EdPoster src={poster} w={54} h={81} text={ptxt} bg={pbg} />
+        <div style={{ minWidth:0 }}>
+          <Kick color={ED.red}>{kick}</Kick>
+          <div style={{ fontFamily:ED.serif, fontWeight:600, fontSize:17, color:ED.ink, lineHeight:1.15, margin:"3px 0 4px" }}>{title}</div>
+          <div style={{ fontFamily:ED.serif, fontWeight:700, fontSize:30, lineHeight:1, color:ED.ink, fontVariantNumeric:"lining-nums tabular-nums", whiteSpace:"nowrap" }}>{big}</div>
+        </div>
+      </div>
+      <div style={{ fontFamily:ED.sans, fontSize:12, color:ED.mid, margin:"8px 0 10px", lineHeight:1.35, minHeight:32 }}>{cap}</div>
+      <div style={{ marginTop:"auto" }}>
+        <div style={{ fontFamily:ED.sans, fontSize:9.5, fontWeight:700, letterSpacing:"0.08em", textTransform:"uppercase", color:ED.mute, marginBottom:14 }}>{chartTitle}</div>
+        {chart}
+      </div>
+    </a>
+  );
+  const dd = S.dd.ours;
+  return (
+    <div style={{ background:"#FFFFFF", borderBottom:`1px solid ${ED.rule}` }}>
+      <section aria-label="Live box office" style={{ maxWidth:1160, margin:"0 auto", padding:"14px 16px 10px" }}>
+        <div style={{ borderTop:`2px solid ${ED.ink}`, display:"flex", justifyContent:"space-between", alignItems:"baseline", flexWrap:"wrap", gap:"2px 12px", padding:"8px 0 6px", borderBottom:`1px solid ${ED.rule}` }}>
+          <Kick color={ED.ink}><LiveDot />Live box office</Kick>
+          <span style={{ fontFamily:ED.sans, fontSize:11.5, color:ED.mute }}>Updated {r.asOf} · our seat counts and industry figures</span>
+        </div>
+        <div className="ed-ggrid" style={{ display:"grid", gridTemplateColumns:"repeat(5, minmax(0,1fr))", borderBottom:`1px solid ${ED.rule}` }}>
+          {col("/ramayana", RAM_POSTER, "RAMAYANA", "linear-gradient(160deg,#5a2b10,#1b0d05)", `Actuals · day ${r.dayN}`, "Ramayana", r.big,
+               <>worldwide · India <b style={{ color:ED.ink }}>{r.india}</b> nett{r.dayChg != null && <>, <span style={{ color: r.dayChg >= 0 ? ED.up : ED.red, fontWeight:600 }}>{r.dayName} {r.dayChg >= 0 ? "▲" : "▼"}{Math.abs(r.dayChg)}%</span></>}</>,
+               <MiniBars vals={days.map(d => d.v)} labels={[days.length ? "Day 1" : "", days.length ? (days[days.length - 1].d + " ₹" + days[days.length - 1].v.toFixed(2) + " Cr") : ""]} hi={days.length - 1} />, "India nett by day")}
+          {col("/avengers-doomsday", "/doomsday-poster.jpg", "DOOMSDAY", "#3b0a0a", `Presales · ${S.dd.days} days to go`, "Avengers: Doomsday", S.dd.big || "—",
+               <>{S.dd.label}{S.dd.india ? <>, India <b style={{ color:ED.ink }}>{S.dd.india}</b></> : null}</>,
+               dd ? <MiniBars vals={dd.days} labels={["Thu", "Fri", "Sat", "Sun"]} hi={0} fmt={v => (v / 1e6).toFixed(1) + "M"} /> : null,
+               dd ? `Our count: ${(dd.t / 1e6).toFixed(1)}M tickets${dd.usd ? " · " + fU(dd.usd) : ""}, opening 4 days` : "Opening days")}
+          {col("/yeh-prem-mol-liya", "/ypml-poster.jpg", "YEH PREM MOL LIYA", "#5b1a2a", (S.ypml.act ? "Actuals · in cinemas" : `Presales · ${S.ypml.days} days to go`), "Yeh Prem Mol Liya", (S.ypml.act || fmtT(S.ypml.t)),
+               <>{S.ypml.act ? S.ypml.actNote : <>tickets sold{S.ypml.usd ? ", ~$" + (S.ypml.usd / 1e3).toFixed(1) + "K" : ""}</>}{S.ypml.chg ? <span style={{ color:ED.up, fontWeight:600 }}> ▲{S.ypml.chg.toLocaleString("en-US")} today</span> : null}</>,
+               <MiniArea pts={S.ypml.spark} labels={["first read", "now"]} />, "Tickets sold, today's reads")}
+          {col("/maatrubhumi", null, "MAATRU BHUMI", "#1f3d2a", `Presales · ${S.mb.days} days to go`, "Maatrubhumi", S.mb.t ? fmtT(S.mb.t) : "Live",
+               S.mb.t ? <>tickets sold{S.mb.usd ? ", ~$" + (S.mb.usd / 1e3).toFixed(1) + "K" : ""}</> : "Salman Khan · worldwide Fri 4 Dec · counting starts as bookings open",
+               null, "Presales tracker")}
+          {col("/king", "/king-poster.jpg", "KING", "#1F2937", `Presales · ${S.king.days} days to go`, "King", S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
+               S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : `markets listed so far, of ${S.king.mk || 0} we track`,
+               <MiniProgress n={S.king.n} of={Math.min(S.king.mk || 12, 24)} label={`${S.king.n} listed · bookings not open in most markets`} />, "Markets on sale")}
+        </div>
+        <a href="/india-cinema-state-2026.html" style={{ display:"flex", justifyContent:"space-between", gap:10, textDecoration:"none", padding:"8px 0 0", color:ED.ink }}>
+          <span style={{ fontFamily:ED.serif, fontSize:14.5 }}><span style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", color:ED.red, marginRight:8 }}>ANALYSIS</span>The State of Indian Cinema 2026: record revenue, fewer seats</span>
+          <span style={{ fontFamily:ED.sans, fontSize:12, color:ED.mute, whiteSpace:"nowrap" }}>12 min →</span>
+        </a>
+      </section>
+    </div>
+  );
+}
+
+function EditorialLiveModule({ variant }) {
+  const S = useLiveSummary();
+  if (variant === "wsj") return <EdModuleWSJ S={S} />;
+  if (variant === "ft") return <EdModuleFT S={S} />;
+  if (variant === "grid") return <EdModuleGrid S={S} />;
+  if (variant === "mag") return <EdModuleMag S={S} days={S.ram.days} />;
+  return <EdModuleNYT S={S} />;
+}
 
 function RamayanaTrackerStrip() {
   const R = RAMAYANA_TRACKER, A = R.actuals;
@@ -5006,13 +5713,13 @@ function RamayanaTrackerStrip() {
             </span>
             <span style={{ fontFamily:"'DM Sans', sans-serif", fontSize:10, color:T.textMuted }}>Running total · since 4 Nov previews</span>
           </div>
-          {figs.map(f => (
-            <div key={f.l} style={{ minWidth:96 }}>
+          <div className="bx-rfigs">{figs.map(f => (
+            <div key={f.l} style={{ minWidth:0 }}>
               <div style={{ fontFamily:"'IBM Plex Mono', monospace", fontWeight:700, fontSize:f.big?19:16, lineHeight:1.1, color:f.big?T.accent:T.text }}>{f.n}</div>
               <div style={{ fontFamily:"'DM Sans', sans-serif", fontSize:9.5, color:T.textMuted, letterSpacing:"0.04em", textTransform:"uppercase" }}>{f.l}</div>
               <div style={{ fontFamily:"'DM Sans', sans-serif", fontSize:9.5, color:T.textMuted }}>{f.s}</div>
             </div>
-          ))}
+          ))}</div>
           <span style={{ marginLeft:"auto", fontFamily:"'DM Sans', sans-serif", fontWeight:700, fontSize:12, color:T.accent, whiteSpace:"nowrap" }}>
             Live tracker → <span style={{ fontWeight:400, color:T.textMuted, fontSize:10 }}>{A.asOf}</span>
           </span>
@@ -5022,66 +5729,22 @@ function RamayanaTrackerStrip() {
   );
 }
 
+// Homepage head layout. ?rail= previews any option (grid, mag, ft, nyt, wsj, light, dark, ticker). PB picked "grid" 21 Nov 7:00 PM CT.
+const HOME_HEAD = (typeof window !== "undefined" && new URLSearchParams(window.location.search).get("rail")) || "grid";
 function HeaderSnapshotCards({ activeSection }) {
-  const isMobile = useIsMobile();
+  // preview switch: ?rail=dark|light|ticker (default chosen by PB)
+  const variant = HOME_HEAD;
+  // 21 Nov 2026 (PB): one row of equal compact cards instead of a tall stacked column.
+  // Ramayana is the strip directly below, so it is not repeated here.
   return (
-    <div style={{ display:"flex", flexDirection:"column", gap:0, flexShrink:0, maxWidth: isMobile ? "100%" : 380 }}>
-      <WeekendLeadHero />
-      <KingLiveHero />
-
-      {/* ── PINNED: Industry Report ─────────────────────────────── */}
-      <a href="/india-cinema-state-2026.html" style={{ textDecoration:"none", display:"block" }}>
-        <div
-          onMouseEnter={e => e.currentTarget.style.background="#101828"}
-          onMouseLeave={e => e.currentTarget.style.background="#0F2340"}
-          style={{
-            background:"#0F2340", borderLeft:"4px solid #D97706",
-            padding:"13px 16px", cursor:"pointer",
-            transition:"background 0.15s",
-          }}
-        >
-          <div style={{ display:"flex", alignItems:"center", justifyContent:"space-between", marginBottom:8 }}>
-            <div style={{ display:"flex", alignItems:"center", gap:6 }}>
-              <span style={{
-                fontFamily:"'IBM Plex Mono', monospace", fontWeight:700, fontSize:8,
-                letterSpacing:"0.16em", textTransform:"uppercase",
-                color:"#D97706", background:"rgba(217,119,6,0.15)",
-                border:"1px solid rgba(217,119,6,0.4)",
-                padding:"2px 7px", borderRadius:2,
-              }}>📌 PINNED</span>
-              <span style={{
-                fontFamily:"'IBM Plex Mono', monospace", fontWeight:600, fontSize:8,
-                letterSpacing:"0.1em", textTransform:"uppercase",
-                color:"rgba(255,255,255,0.35)",
-              }}>DATA SCIENCE</span>
-            </div>
-            <span style={{ fontFamily:"'DM Sans', sans-serif", fontSize:9, color:"rgba(255,255,255,0.3)" }}>12 min →</span>
-          </div>
-          <div style={{
-            fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900,
-            fontSize:14, color:"#FFFFFF", lineHeight:1.25,
-            letterSpacing:"-0.01em", marginBottom:10,
-          }}>
-            The State of Indian Cinema 2026: Record Revenue. Fewer Seats.
-          </div>
-          <div style={{ display:"flex", gap:12 }}>
-            <div>
-              <div style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:15, color:"#FCD34D", lineHeight:1 }}>₹13,395 Cr</div>
-              <div style={{ fontFamily:"'DM Sans', sans-serif", fontSize:8, color:"rgba(255,255,255,0.4)", marginTop:2, letterSpacing:"0.04em", textTransform:"uppercase" }}>2025 Gross</div>
-            </div>
-            <div style={{ width:1, background:"rgba(255,255,255,0.1)", flexShrink:0 }} />
-            <div>
-              <div style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:15, color:"#F87171", lineHeight:1 }}>83.2 Cr ↓</div>
-              <div style={{ fontFamily:"'DM Sans', sans-serif", fontSize:8, color:"rgba(255,255,255,0.4)", marginTop:2, letterSpacing:"0.04em", textTransform:"uppercase" }}>Tickets Sold</div>
-            </div>
-            <div style={{ width:1, background:"rgba(255,255,255,0.1)", flexShrink:0 }} />
-            <div>
-              <div style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:15, color:"#86EFAC", lineHeight:1 }}>5</div>
-              <div style={{ fontFamily:"'DM Sans', sans-serif", fontSize:8, color:"rgba(255,255,255,0.4)", marginTop:2, letterSpacing:"0.04em", textTransform:"uppercase" }}>Anomalies</div>
-            </div>
-          </div>
-        </div>
-      </a>
+    <div className={"bx-rail bx-rail-" + variant} role="list" aria-label="Live trackers">
+      <MaatrubhumiLiveHero variant={variant} />
+      <YpmlLiveHero variant={variant} />
+      <DoomsdayLiveHero variant={variant} />
+      <KingLiveHero variant={variant} />
+      <LiveCard href="/india-cinema-state-2026.html" accent="#0F2340" chip="📌 PINNED · DATA SCIENCE" title="State of Indian Cinema 2026" short="India 2025 report" tag="Report" big="₹13,395 Cr" label="2025 gross" big2="12 min read" variant={variant}
+        head="The State of Indian Cinema 2026: Record Revenue. Fewer Seats."
+        sub="₹13,395 Cr 2025 gross · 83.2 Cr tickets ↓ · 12 min read" posterText="2026" posterBg="#0F2340" />
     </div>
   );
 }
@@ -5193,7 +5856,7 @@ function BoxOfficeSection({ onNavigate, forceAllTime, onClearForceAllTime }) {
               color: showWeekly ? "#fff" : T.textMuted,
               border:"none", cursor:"pointer", flexShrink:0,
               borderBottom: showWeekly ? `2px solid ${T.accent}` : "2px solid transparent",
-              marginBottom:"-1px", transition:"all 0.12s",
+              marginBottom:"-1px", transition:"color 0.12s, background-color 0.12s, border-color 0.12s, opacity 0.12s",
             }}
           >⚡ Weekly</button>
 
@@ -5210,7 +5873,7 @@ function BoxOfficeSection({ onNavigate, forceAllTime, onClearForceAllTime }) {
                 color: isActive ? acc : T.textMuted,
                 border:"none", cursor:"pointer", flexShrink:0,
                 borderBottom: isActive ? `2px solid ${acc}` : "2px solid transparent",
-                marginBottom:"-1px", transition:"all 0.12s",
+                marginBottom:"-1px", transition:"color 0.12s, background-color 0.12s, border-color 0.12s, opacity 0.12s",
               }}>{y}</button>
             );
           })}
@@ -5232,7 +5895,7 @@ function BoxOfficeSection({ onNavigate, forceAllTime, onClearForceAllTime }) {
                 color: isActive ? T.text : T.textMuted,
                 border:"none", cursor:"pointer", flexShrink:0,
                 borderBottom: isActive ? `2px solid ${T.textMuted}` : "2px solid transparent",
-                marginBottom:"-1px", transition:"all 0.12s",
+                marginBottom:"-1px", transition:"color 0.12s, background-color 0.12s, border-color 0.12s, opacity 0.12s",
               }}>{y}</button>
             );
           })}
@@ -5252,7 +5915,7 @@ function BoxOfficeSection({ onNavigate, forceAllTime, onClearForceAllTime }) {
                   background: filter === lang ? T.text : "transparent",
                   color: filter === lang ? "#fff" : T.textMuted,
                   border:`1px solid ${filter === lang ? T.text : T.border}`,
-                  cursor:"pointer", transition:"all 0.12s",
+                  cursor:"pointer", transition:"color 0.12s, background-color 0.12s, border-color 0.12s, opacity 0.12s",
                 }}>{lang}</button>
               ))}
             </div>
@@ -5265,7 +5928,7 @@ function BoxOfficeSection({ onNavigate, forceAllTime, onClearForceAllTime }) {
                   background: sortBy === key ? T.accent : "transparent",
                   color: sortBy === key ? "#fff" : T.textMuted,
                   border:`1px solid ${sortBy === key ? T.accent : T.border}`,
-                  cursor:"pointer", transition:"all 0.12s",
+                  cursor:"pointer", transition:"color 0.12s, background-color 0.12s, border-color 0.12s, opacity 0.12s",
                 }}>{label}</button>
               ))}
             </div>
@@ -6025,7 +6688,7 @@ function OTTRankingsSection() {
           border:"none", cursor:"pointer", flexShrink:0,
           borderBottom: val===k ? `2px solid ${T.accent}` : "2px solid transparent",
           background: val===k ? "#FFF5F5" : T.surface,
-          color: val===k ? T.accent : T.textMuted, transition:"all 0.12s",
+          color: val===k ? T.accent : T.textMuted, transition:"color 0.12s, background-color 0.12s, border-color 0.12s, opacity 0.12s",
         }}>{label}</button>
       ))}
     </div>
@@ -6067,7 +6730,7 @@ function OTTRankingsSection() {
             border:"none", cursor:"pointer", flexShrink:0,
             borderBottom: tab===t.key ? `2px solid ${T.accent}` : "2px solid transparent",
             background: tab===t.key ? T.surface : "transparent",
-            color: tab===t.key ? T.accent : T.textMuted, transition:"all 0.12s",
+            color: tab===t.key ? T.accent : T.textMuted, transition:"color 0.12s, background-color 0.12s, border-color 0.12s, opacity 0.12s",
           }}>{t.label}</button>
         ))}
         <span style={{ fontFamily:"'DM Sans',sans-serif", fontSize:9, color:T.textMuted, padding:"10px 16px", marginLeft:"auto", alignSelf:"center", flexShrink:0 }}>
@@ -6225,7 +6888,7 @@ function OTTRankingsSection() {
                 padding:"9px 18px", border:"none", cursor:"pointer", flexShrink:0,
                 borderBottom: editorialIdx===i ? `2px solid ${T.accent}` : "2px solid transparent",
                 background: editorialIdx===i ? T.surface : "transparent",
-                color: editorialIdx===i ? T.accent : T.textMuted, transition:"all 0.12s",
+                color: editorialIdx===i ? T.accent : T.textMuted, transition:"color 0.12s, background-color 0.12s, border-color 0.12s, opacity 0.12s",
               }}>{e.week}</button>
             ))}
           </div>
@@ -6297,7 +6960,7 @@ function OTTRankingsSection() {
                 background:"transparent", border:"none",
                 borderBottom:`2px solid ${activePlatform===p.id ? p.color : "transparent"}`,
                 padding:"10px 18px", cursor:"pointer", flexShrink:0,
-                display:"flex", alignItems:"center", gap:8, transition:"all 0.12s",
+                display:"flex", alignItems:"center", gap:8, transition:"color 0.12s, background-color 0.12s, border-color 0.12s, opacity 0.12s",
               }}>
                 <div style={{ width:7, height:7, borderRadius:"50%", background:p.color }} />
                 <span style={{ fontFamily:"'Barlow Condensed',sans-serif", fontWeight:700, fontSize:12,
@@ -6798,7 +7461,7 @@ function CookieBanner({ onConsent }) {
               fontFamily:"'Barlow Condensed',sans-serif", letterSpacing:"0.08em",
               textTransform:"uppercase", border:"1px solid #374151",
               background:"transparent", color:"#9CA3AF", cursor:"pointer",
-              borderRadius:2, transition:"all 0.15s",
+              borderRadius:2, transition:"color 0.15s, background-color 0.15s, border-color 0.15s, opacity 0.15s",
             }}
               onMouseEnter={e => { e.target.style.borderColor="#6B7280"; e.target.style.color="#fff"; }}
               onMouseLeave={e => { e.target.style.borderColor="#374151"; e.target.style.color="#9CA3AF"; }}
@@ -7394,11 +8057,21 @@ export default function App() {
 
   // ── Google Sheets live data — fetch on mount if SHEETS_ID is set ──
   useSheetData();
+  // Full film database (all years), loaded after first paint so the main bundle stays small.
+  useEffect(() => {
+    const load = () => fetch("/data/films-all.json").then(r => r.ok ? r.json() : null).then(j => {
+      if (!j) return;
+      DATA = j; SEARCH_INDEX = buildSearchIndex();
+      if (_sheetRawFilms) liveData = mergeSheetsIntoData(DATA, _sheetRawFilms);
+      triggerSheetRefresh();
+    }).catch(e => console.warn("[Boxoffy] full film data failed, showing 2025–2026 only:", e));
+    if ("requestIdleCallback" in window) requestIdleCallback(load, { timeout: 2000 }); else setTimeout(load, 300);
+  }, []);
   useEffect(() => {
     if (!SHEETS_ID) return;
     loadFromSheets().then(out => {
       if (!out) return;
-      if (out.rawFilms) liveData = mergeSheetsIntoData(DATA, out.rawFilms);
+      if (out.rawFilms) { _sheetRawFilms = out.rawFilms; liveData = mergeSheetsIntoData(DATA, out.rawFilms); }
       if (out.weeklyCommentary?.length) liveWeekly = out.weeklyCommentary;
       triggerSheetRefresh();
       console.log("[Boxoffy] Live data loaded from Google Sheets ✓");
@@ -7449,13 +8122,30 @@ export default function App() {
       {/* Subscribe popup */}
       {showSubscribe && <SubscribePopup onClose={() => setShowSubscribe(false)} />}
       <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=Libre+Franklin:wght@400;600;700&display=swap');
         @keyframes fadeIn { from { opacity:0; transform:translateY(8px); } to { opacity:1; transform:translateY(0); } }
         @keyframes boPulse { 0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.4;transform:scale(.7)} }
         * { box-sizing: border-box; margin:0; padding:0; }
         ::-webkit-scrollbar { width:5px; }
         ::-webkit-scrollbar-track { background:${T.bg}; }
         ::-webkit-scrollbar-thumb { background:${T.borderDark}; border-radius:3px; }
+        .bx-rail { display:grid; grid-template-columns:repeat(5, minmax(0,1fr)); gap:10px; }
+        @media (max-width: 1100px) { .bx-rail { grid-template-columns:repeat(2, minmax(0,1fr)); } }
+        @media (max-width: 640px) { .bx-rail { display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:8px; margin:0 -16px; padding:0 16px 4px; scrollbar-width:none; }
+          .bx-rail::-webkit-scrollbar { display:none; } .bx-rail > .bx-livecard { flex:0 0 84%; scroll-snap-align:start; } }
+        .bx-rfigs { display:grid; grid-template-columns:repeat(4, minmax(0,auto)); gap:6px 22px; flex:1 1 520px; min-width:0; }
+        @media (max-width: 640px) { .bx-rfigs { grid-template-columns:repeat(2, minmax(0,1fr)); flex-basis:100%; } }
+        .bx-rail-ticker { display:flex; gap:0; background:#14171C; border-radius:8px; height:44px; overflow-x:auto; scrollbar-width:none; }
+        .bx-rail-ticker::-webkit-scrollbar { display:none; }
+        .bx-rail-ticker > .bx-livecard { flex:1 1 auto; }
+        @media (max-width: 640px) { .bx-rail.bx-rail-ticker { margin:0; padding:0; } .bx-rail-ticker > .bx-livecard { flex:0 0 auto; } }
+        @media (max-width: 900px) { .ed-grid { grid-template-columns:1fr 1fr !important; } .ed-grid > a:first-child { grid-column:1 / -1; padding-right:0 !important; border-bottom:1px solid #E2E2E2; } .ed-grid > .ed-col:nth-child(2) { border-left:none !important; padding-left:0 !important; } }
+        @media (max-width: 640px) { .ed-grid { grid-template-columns:1fr !important; } .ed-grid > .ed-col { border-left:none !important; padding:12px 0 !important; border-top:1px solid #E2E2E2; } .ed-col { display:grid !important; grid-template-columns:minmax(0,1fr) auto; column-gap:12px; align-items:center; } .ed-col > :nth-child(1) { grid-column:1; } .ed-col > :nth-child(2) { grid-column:1; margin:2px 0 2px !important; font-size:16px !important; } .ed-col > :nth-child(3) { grid-column:2; grid-row:1 / span 3; } .ed-col > :nth-child(3) svg { display:none; } .ed-col > :nth-child(4) { grid-column:1; margin-top:0 !important; } .ed-ft { grid-template-columns:1fr !important; } .ed-strip::-webkit-scrollbar { display:none; } }
+        @media (max-width: 900px) { .ed-mag { grid-template-columns:1fr !important; } }
+        @media (max-width: 640px) { .ed-lead { gap:14px !important; } .ed-leadposter > div { width:84px !important; height:126px !important; } }
+        @media (max-width: 1000px) { .ed-ggrid { grid-template-columns:repeat(2, minmax(0,1fr)) !important; } .ed-ggrid > .ed-gcol:nth-child(odd) { border-left:none !important; padding-left:0 !important; } .ed-ggrid > .ed-gcol:nth-child(n+3) { border-top:1px solid #E2E2E2; } }
+        @media (max-width: 640px) { .ed-ggrid { grid-template-columns:1fr !important; } .ed-ggrid > .ed-gcol { border-left:none !important; padding:14px 0 12px !important; border-top:1px solid #E2E2E2; } }
+        @keyframes pulse { 0%,100% { opacity:1 } 50% { opacity:.35 } }
         button { cursor:pointer; }
         button:hover { filter: brightness(0.92); }
       `}</style>
@@ -7468,47 +8158,31 @@ export default function App() {
       ) : (
       <div id="main-content">
 
-      {/* Hero masthead */}
-      <div style={{
-        background:"#FFFFFF",
-        padding:"20px 32px 18px",
-        borderBottom:`1px solid ${T.border}`,
-        display:"flex", alignItems:"center", justifyContent:"space-between", flexWrap:"wrap", gap:16,
-      }}>
-        <div>
-          <div style={{ display:"flex", alignItems:"baseline", gap:0, marginBottom:6 }}>
-            <span style={{
-              fontFamily:"'Barlow Condensed', sans-serif", fontWeight:800,
-              fontSize:"clamp(38px, 5vw, 64px)", color:T.text,
-              letterSpacing:"-0.03em", lineHeight:0.9,
-            }}>BOXOF</span>
-            <span style={{
-              fontFamily:"'Barlow Condensed', sans-serif", fontWeight:800,
-              fontSize:"clamp(38px, 5vw, 64px)", color:T.accent,
-              letterSpacing:"-0.03em", lineHeight:0.9,
-            }}>FY</span>
+      {activeSection === "Box Office" && ["nyt","wsj","ft","mag","grid"].includes(HOME_HEAD) ? <EditorialLiveModule variant={HOME_HEAD} /> : <>
+      {/* Masthead (21 Nov 2026, PB: compact). The nav already carries the logo,
+          so this is one slim line of context, then the "Live now" rail. */}
+      <div style={{ background:"#FFFFFF", borderBottom:`1px solid ${T.border}` }}>
+        <div className="bx-mast" style={{ maxWidth:1160, margin:"0 auto", padding:"12px max(16px, env(safe-area-inset-right, 0px)) 14px max(16px, env(safe-area-inset-left, 0px))" }}>
+          <div style={{ display:"flex", alignItems:"baseline", justifyContent:"space-between", flexWrap:"wrap", gap:"4px 16px", marginBottom:10 }}>
+            <div style={{ display:"flex", alignItems:"baseline", gap:10, flexWrap:"wrap", minWidth:0 }}>
+              <span style={{ display:"inline-flex", alignItems:"center", gap:6, fontFamily:"'IBM Plex Mono', monospace", fontWeight:700, fontSize:10, letterSpacing:"0.16em", textTransform:"uppercase", color:T.accent }}>
+                <span style={{ width:7, height:7, borderRadius:"50%", background:T.accent, display:"inline-block", animation:"pulse 2s ease-in-out infinite" }} />Live now
+              </span>
+              <span style={{ fontFamily:"'DM Sans', sans-serif", fontSize:12.5, color:T.textMid }}>
+                {activeSection === "Box Office" && "Box Office Intelligence · verified worldwide data · 2020–2026"}
+                {activeSection === "OTT" && "Netflix · Prime Video · JioCinema · Hotstar · SonyLIV"}
+                {activeSection === "TV" && "TRP ratings · Reality · Drama serials · Channel intelligence"}
+                {activeSection === "Weekly" && "Weekly Box Office Commentary · Boxoffy"}
+              </span>
+            </div>
           </div>
-          <p style={{ fontFamily:"'DM Sans', sans-serif", fontSize:13, color:T.textMuted, letterSpacing:"0.12em", textTransform:"uppercase", fontWeight:500 }}>
-            Box Office Intelligence
-          </p>
-          <div style={{ display:"flex", alignItems:"center", gap:12, marginTop:10 }}>
-            <span style={{ fontFamily:"'DM Sans', sans-serif", fontSize:12, color:T.textMid, borderLeft:`2px solid ${T.accent}`, paddingLeft:8, lineHeight:1.5 }}>
-              {activeSection === "Box Office" && "Box Office · Verified worldwide data · 2020–2026"}
-              {activeSection === "OTT" && "Netflix · Prime Video · JioCinema · Hotstar · SonyLIV"}
-              {activeSection === "TV" && "TRP ratings · Reality · Drama serials · Channel intelligence"}
-              {activeSection === "Weekly" && "Weekly Box Office Commentary · Boxoffy"}
-            </span>
-          </div>
+          <HeaderSnapshotCards activeSection={activeSection} />
         </div>
-
-        {/* ── Snapshot Cards ── */}
-        <HeaderSnapshotCards activeSection={activeSection} />
-
-
       </div>
 
       {/* Ramayana live tracker — between the masthead and the weekend cards */}
       {activeSection === "Box Office" && <RamayanaTrackerStrip />}
+      </>}
 
 
       {/* Content */}

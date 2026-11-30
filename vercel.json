@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/boxoffice-weekend-preview-november-20-22-2026.html",
+      "destination": "/ramayana-vs-hunger-games-weekend-preview-november-20-22-2026.html",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
@@ -152,6 +157,34 @@
       "destination": "/king.html"
     },
     {
+      "source": "/avengers-doomsday",
+      "destination": "/avengers-doomsday.html"
+    },
+    {
+      "source": "/yeh-prem-mol-liya",
+      "destination": "/yeh-prem-mol-liya.html"
+    },
+    {
+      "source": "/maatrubhumi",
+      "destination": "/maatrubhumi.html"
+    },
+    {
+      "source": "/film/:slug",
+      "destination": "/api/film?slug=:slug"
+    },
+    {
+      "source": "/films",
+      "destination": "/api/film"
+    },
+    {
+      "source": "/films/:a",
+      "destination": "/api/film?a=:a"
+    },
+    {
+      "source": "/films/:a/:b",
+      "destination": "/api/film?a=:a&b=:b"
+    },
+    {
       "source": "/((?!.*\\.html$|.*\\.xml$|.*\\.txt$|.*\\.json$|.*\\.js$|.*\\.css$|.*\\.png$|.*\\.jpg$|.*\\.ico$|.*\\.svg$|.*\\.webp$|.*\\.woff2?$|.*\\.ttf$).*)",
       "destination": "/index.html"
     }
@@ -200,6 +233,26 @@
           "value": "public, max-age=0, must-revalidate, s-maxage=60, stale-while-revalidate=60"
         }
       ]
+    },
+    {
+      "source": "/sitemap-films.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        }
+      ]
     }
-  ]
+  ],
+  "crons": [
+    {
+      "path": "/api/weekly-brief",
+      "schedule": "0 14 * * 0"
+    }
+  ],
+  "functions": {
+    "api/film.js": {
+      "includeFiles": "{data/film-pages.json,public/data/search-films.json}"
+    }
+  }
 }

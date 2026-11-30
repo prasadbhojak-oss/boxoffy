@@ -67,7 +67,7 @@ if (fs.existsSync(LF)) {
     for (const r of L.filter(r => r.market === mkt && r.metric === metric)) {
       const o = by[r.date], prec = v => (Number(v) % 10000 !== 0 ? 1 : 0);
       const score = r => [r.status === 'final' ? 0 : 1, ['official', 'industry', 'studio'].indexOf(r.source_type), -prec(r.value), -Date.parse(r.recorded_at || 0)];
-      if (!o || score(r).join() < score(o).join() && JSON.stringify(score(r)) !== JSON.stringify(score(o)) && cmp(score(r), score(o)) < 0) by[r.date] = r;
+      if (!o || cmp(score(r), score(o)) < 0) by[r.date] = r;  // numeric compare (22 Nov fix: the string compare let older rows win)
     }
     return by;
   };
@@ -153,4 +153,16 @@ if (fs.existsSync(KF) && fs.existsSync(KJ)) {
     fs.writeFileSync(KF, k2); log.push(`king summary ${a + b}/2 · ${live.length} markets`);
   } catch (e) { log.push('king summary skipped: ' + e.message); }
 }
+/* ── Shared nav + Read next: make sure every static page loads /site-nav.js ── */
+try {
+  const PD = path.join(R, 'public'); let added = 0;
+  for (const f of fs.readdirSync(PD)) {
+    if (!f.endsWith('.html') || /LOCAL-ONLY|admin/i.test(f)) continue;
+    const fp = path.join(PD, f); let h = fs.readFileSync(fp, 'utf8');
+    if (h.includes('/site-nav.js') || !h.includes('</body>')) continue;
+    h = h.replace(/<\/body>(?![\s\S]*<\/body>)/, '<script src="/site-nav.js" defer></script>\n</body>');
+    fs.writeFileSync(fp, h); added++;
+  }
+  log.push('site-nav +' + added);
+} catch (e) { log.push('site-nav skipped: ' + e.message); }
 console.log('BAKE ok: ' + log.join(' · '));

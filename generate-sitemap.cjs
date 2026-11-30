@@ -46,7 +46,7 @@ const EDITORIALS = readJSON(path.join(ROOT, 'src/data/editorials.json')) || [];
 const EXCLUDE = new Set(['boxoffy-admin.html', 'boxoffy-contest-wireframe.html', '404.html']);
 
 /** Pages whose canonical is a clean path (vercel.json rewrite) — list the canonical, not the .html. */
-const CLEAN = { 'ramayana.html': ['/ramayana', 'hourly', '0.95'], 'king.html': ['/king', 'daily', '0.9'] };
+const CLEAN = { 'ramayana.html': ['/ramayana', 'hourly', '0.95'], 'king.html': ['/king', 'daily', '0.9'], 'avengers-doomsday.html': ['/avengers-doomsday', 'hourly', '0.95'] };
 
 function readJSON(p) {
   try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; }
@@ -159,7 +159,7 @@ function classify(file, html) {
 /* ── build ───────────────────────────────────────────────────────────── */
 
 const files = fs.readdirSync(PUBLIC).filter(f => f.endsWith('.html')).sort();
-const counts = {}, skipped = { excluded: [], noindex: [] };
+const counts = {}, skipped = { excluded: [], noindex: [], dup: [] };
 const entries = [];
 
 for (const file of files) {
@@ -167,6 +167,12 @@ for (const file of files) {
 
   const html = fs.readFileSync(path.join(PUBLIC, file), 'utf8');
   if (NOINDEX.test(html)) { skipped.noindex.push(file); continue; }
+  // v5: a page whose canonical points at a different page is a duplicate — list only the canonical one.
+  const cm = html.match(/<link[^>]+rel=["']canonical["'][^>]*href=["']([^"']+)["']/i) || html.match(/<link[^>]+href=["']([^"']+)["'][^>]*rel=["']canonical["']/i);
+  if (cm && !CLEAN[file]) {
+    const target = cm[1].replace(/^https?:\/\/[^/]+\//, '').replace(/[?#].*$/, '');
+    if (target && target !== file && target !== file.replace(/\.html$/, '')) { skipped.dup.push(file); continue; }
+  }
 
   const c = classify(file, html);
   counts[c.kind] = (counts[c.kind] || 0) + 1;
@@ -211,6 +217,7 @@ for (const [k, v] of Object.entries(counts).sort((a, b) => b[1] - a[1])) {
 }
 console.log(`total URLs            ${entries.length + 1}  (incl. homepage)`);
 if (skipped.noindex.length)  console.log(`excluded — noindex    ${skipped.noindex.length}`);
+if (skipped.dup.length)      console.log(`excluded — duplicate  ${skipped.dup.length} (canonical points elsewhere)`);
 if (skipped.excluded.length) console.log(`excluded — always     ${skipped.excluded.join(' ')}`);
 console.log('');
 console.log(`Submit: ${BASE}/sitemap.xml`);

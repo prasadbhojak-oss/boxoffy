@@ -3,3 +3,4 @@ Allow: /
 Disallow: /boxoffy-admin.html
 
 Sitemap: https://www.boxoffy.com/sitemap.xml
+Sitemap: https://www.boxoffy.com/sitemap-films.xml
