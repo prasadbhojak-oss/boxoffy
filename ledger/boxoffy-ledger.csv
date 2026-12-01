@@ -17907,3 +17907,31 @@ ramayana,Ramayana: Part 1,New Zealand,2026-11-30,,26,day,tickets,26,tickets,,"Bo
 ramayana,Ramayana: Part 1,North America,2026-11-30,,26,day,tickets,3355,tickets,,"Boxoffy seat reads, max sold per show across every Monday read on disk",ours,partial,"US 2,703 on 604 Fandango shows + Canada 652 on 109 Cineplex shows, so far at 7:19 PM CT, $15.30 a ticket · ~$51,332 at the usual local price",2026-12-01T01:49Z,claude
 ramayana,Ramayana: Part 1,North America,2026-11-30,,26,day,gross,54000,USD,,"The Numbers actuals (tracker chart, rounded)",official,partial,"Mon Day 26 · so far, our count",2026-12-01T03:49Z,import:ramayana
 ramayana,Ramayana: Part 1,North America,2026-11-30,,26,day,tickets,3535,tickets,,"Boxoffy seat reads, max sold per show across every Monday read on disk",ours,partial,"US 2,850 on 604 Fandango shows + Canada 685 on 109 Cineplex shows, so far at 9:31 PM CT, $15.30 a ticket · ~$54,086 at the usual local price",2026-12-01T03:49Z,claude
+ramayana,Ramayana: Part 1,India,2026-11-30,,26,day,nett,5.45,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+ramayana,Ramayana: Part 1,India,2026-11-30,,,to_date,nett,1038.15,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+ramayana,Ramayana: Part 1,Worldwide,2026-11-30,,,to_date,gross,1870,INR_cr,198800000,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+gunmaaster-g9,Gunmaaster G9,India,2026-11-30,,4,day,nett,2.15,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+gunmaaster-g9,Gunmaaster G9,India,2026-11-30,,,to_date,nett,15.15,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+gunmaaster-g9,Gunmaaster G9,Worldwide,2026-11-30,,,to_date,gross,16.5,INR_cr,1700000,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-11-30,,11,day,nett,2,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-11-30,,,to_date,nett,39.7,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+aakasamlo-oka-tara,Aakasamlo Oka Tara,Worldwide,2026-11-30,,,to_date,gross,61.38,INR_cr,6500000,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-30,,4,day,nett,1.7,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-11-30,,,to_date,nett,16.35,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+yeh-prem-mol-liya,Yeh Prem Mol Liya,Worldwide,2026-11-30,,,to_date,gross,27.8,INR_cr,2900000,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+o-m-operation-mole,O.M Operation Mole,India,2026-11-30,,11,day,nett,1.52,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+o-m-operation-mole,O.M Operation Mole,India,2026-11-30,,,to_date,nett,80.47,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+o-m-operation-mole,O.M Operation Mole,Worldwide,2026-11-30,,,to_date,gross,123.35,INR_cr,13000000,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+hail-mary,Hail Mary,India,2026-11-30,,5,day,nett,1.03,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+hail-mary,Hail Mary,India,2026-11-30,,,to_date,nett,7.18,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+hail-mary,Hail Mary,Worldwide,2026-11-30,,,to_date,gross,7.12,INR_cr,700000,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+bhogi,Bhogi,India,2026-11-30,,4,day,nett,0.92,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+bhogi,Bhogi,India,2026-11-30,,,to_date,nett,5.17,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+bhogi,Bhogi,Worldwide,2026-11-30,,,to_date,gross,5.43,INR_cr,600000,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+ene-repeat,ENE Repeat,India,2026-11-30,,12,day,nett,0.76,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+ene-repeat,ENE Repeat,India,2026-11-30,,,to_date,nett,29.71,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+ene-repeat,ENE Repeat,Worldwide,2026-11-30,,,to_date,gross,53.95,INR_cr,5700000,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+king-of-salangpur,King of Salangpur,India,2026-11-30,,4,day,nett,0.49,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+king-of-salangpur,King of Salangpur,India,2026-11-30,,,to_date,nett,2.28,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T04:49Z,import:board
+avengers-doomsday,Avengers: Doomsday,India,2026-12-17,2026-12-17,,presale,tickets,283680,tickets,,Boxoffy seat count (District),ours,live,"Opening day Thu 17 Dec, District only: 283,680 sold on 1,695 shows at 243 cinemas, 63.6% full, 149 sold out, Rs 21.86 Cr gross; read 30 Nov 10:09 PM CT.",2026-12-01T04:49Z,claude-doomsday-3h
+avengers-doomsday,Avengers: Doomsday,India,2026-12-17,2026-12-17,,presale,tickets,1297000,tickets,,"industry figure, live tracker 9:00 AM IST 1 Dec",industry,live,"4-day opening advance Thu 17 - Sun 20 Dec: Rs 79.04 Cr gross (Rs 70.32 Cr without block), 12.97 lakh tickets (11.53 lakh without), 8,985 shows, 89 cities, 542 housefull, 160 fully sold. Day 1 Rs 30.91 Cr / 4.91 lakh; Day 2 Rs 17.09 Cr / 2.85 lakh; Day 3 Rs 16.69 Cr / 2.73 lakh; Day 4 Rs 14.35 Cr / 2.48 lakh. Read on the page by Claude 30 Nov 10:12 PM CT.",2026-12-01T04:49Z,claude-doomsday-3h
