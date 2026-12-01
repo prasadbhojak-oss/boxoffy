@@ -5306,7 +5306,7 @@ function EdSpark({ pts, w = 72, h = 20, color = ED.red, last = true }) {
 const daysTo = (iso) => { const n = new Date(), [y, m, d] = iso.split("-").map(Number); return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5); };
 const fM = v => "$" + (v >= 100 ? v.toFixed(0) : v.toFixed(1)) + "M";
 function useLiveSummary() {
-  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json");
+  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json"), E = useJSON("/eetha-live.json");
   const out = {};
   // Ramayana (actuals)
   const A = RAMAYANA_TRACKER.actuals;
@@ -5338,6 +5338,11 @@ function useLiveSummary() {
   if (MB && Array.isArray(MB.countries)) {
     const cs = MB.countries; out.mb.t = cs.reduce((a, c) => a + (c.tickets || 0), 0); out.mb.usd = cs.reduce((a, c) => a + (c.usd || 0), 0);
     out.mb.cin = (cs.find(c => c.iso === "US") || {}).cinemas || 0;
+  }
+  // Eetha (30 Nov 2026)
+  out.eetha = { t:0, usd:0, days: daysTo("2026-12-04") };
+  if (E && Array.isArray(E.countries)) {
+    const cs = E.countries; out.eetha.t = cs.reduce((a, c) => a + (c.tickets || 0), 0); out.eetha.usd = cs.reduce((a, c) => a + (c.usd || 0), 0);
   }
   // Doomsday
   out.dd = { big:null, label:"", india:"", ours:null, days: daysTo("2026-12-17") };
@@ -5657,7 +5662,7 @@ function EdModuleGrid({ S }) {
           <Kick color={ED.ink}><LiveDot />Live box office</Kick>
           <span style={{ fontFamily:ED.sans, fontSize:11.5, color:ED.mute }}>Updated {r.asOf} · our seat counts and industry figures</span>
         </div>
-        <div className="ed-ggrid" style={{ display:"grid", gridTemplateColumns:"repeat(5, minmax(0,1fr))", borderBottom:`1px solid ${ED.rule}` }}>
+        <div className="ed-ggrid" style={{ display:"grid", gridTemplateColumns:"repeat(3, minmax(0,1fr))", borderBottom:`1px solid ${ED.rule}` }}>
           {col("/ramayana", RAM_POSTER, "RAMAYANA", "linear-gradient(160deg,#5a2b10,#1b0d05)", `Actuals · day ${r.dayN}`, "Ramayana", r.big,
                <>worldwide · India <b style={{ color:ED.ink }}>{r.india}</b> nett{r.dayChg != null && <>, <span style={{ color: r.dayChg >= 0 ? ED.up : ED.red, fontWeight:600 }}>{r.dayName} {r.dayChg >= 0 ? "▲" : "▼"}{Math.abs(r.dayChg)}%</span></>}</>,
                <MiniBars vals={days.map(d => d.v)} labels={[days.length ? "Day 1" : "", days.length ? (days[days.length - 1].d + " ₹" + days[days.length - 1].v.toFixed(2) + " Cr") : ""]} hi={days.length - 1} />, "India nett by day")}
@@ -5665,14 +5670,17 @@ function EdModuleGrid({ S }) {
                <>{S.dd.label}{S.dd.india ? <>, India <b style={{ color:ED.ink }}>{S.dd.india}</b></> : null}</>,
                dd ? <MiniBars vals={dd.days} labels={["Thu", "Fri", "Sat", "Sun"]} hi={0} fmt={v => (v / 1e6).toFixed(1) + "M"} /> : null,
                dd ? `Our count: ${(dd.t / 1e6).toFixed(1)}M tickets${dd.usd ? " · " + fU(dd.usd) : ""}, opening 4 days` : "Opening days")}
-          {col("/yeh-prem-mol-liya", "/ypml-poster.jpg", "YEH PREM MOL LIYA", "#5b1a2a", (S.ypml.act ? "Actuals · in cinemas" : `Presales · ${S.ypml.days} days to go`), "Yeh Prem Mol Liya", (S.ypml.act || fmtT(S.ypml.t)),
-               <>{S.ypml.act ? S.ypml.actNote : <>tickets sold{S.ypml.usd ? ", ~$" + (S.ypml.usd / 1e3).toFixed(1) + "K" : ""}</>}{S.ypml.chg ? <span style={{ color:ED.up, fontWeight:600 }}> ▲{S.ypml.chg.toLocaleString("en-US")} today</span> : null}</>,
+          {col("/yeh-prem-mol-liya", "/ypml-poster.jpg", "YEH PREM MOL LIYA", "#5b1a2a", (S.ypml.act ? "Actuals · in cinemas" : `Presales · ${S.ypml.days} days to go`), "Yeh Prem Mol Liya", (S.ypml.act || fU(S.ypml.usd) || fmtT(S.ypml.t)),
+               <>{S.ypml.act ? S.ypml.actNote : <>presales so far · {fmtT(S.ypml.t)} tickets sold</>}{S.ypml.chg ? <span style={{ color:ED.up, fontWeight:600 }}> ▲{S.ypml.chg.toLocaleString("en-US")} today</span> : null}</>,
                <MiniArea pts={S.ypml.spark} labels={["first read", "now"]} />, "Tickets sold, today's reads")}
-          {col("/maatrubhumi", null, "MAATRU BHUMI", "#1f3d2a", `Presales · ${S.mb.days} days to go`, "Maatrubhumi", S.mb.t ? fmtT(S.mb.t) : "Live",
-               S.mb.t ? <>tickets sold{S.mb.usd ? ", ~$" + (S.mb.usd / 1e3).toFixed(1) + "K" : ""}</> : "Salman Khan · worldwide Fri 4 Dec · counting starts as bookings open",
+          {col("/maatrubhumi", "/maatrubhumi-poster.jpg", "MAATRU BHUMI", "#1f3d2a", `Presales · ${S.mb.days} days to go`, "Maatrubhumi", S.mb.usd ? fU(S.mb.usd) : S.mb.t ? fmtT(S.mb.t) : "Live",
+               S.mb.t ? <>worldwide presales so far · {fmtT(S.mb.t)} tickets sold</> : "Salman Khan · worldwide Fri 4 Dec · counting starts as bookings open",
                null, "Presales tracker")}
-          {col("/king", "/king-poster.jpg", "KING", "#1F2937", `Presales · ${S.king.days} days to go`, "King", S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
-               S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : `markets listed so far, of ${S.king.mk || 0} we track`,
+          {col("/eetha", "/eetha-poster.jpg", "EETHA", "#4a1d3f", `Presales · ${S.eetha.days} days to go`, "Eetha", S.eetha.usd ? fU(S.eetha.usd) : S.eetha.t ? fmtT(S.eetha.t) : "Live",
+               S.eetha.t ? <>worldwide presales so far · {fmtT(S.eetha.t)} tickets sold</> : "Shraddha Kapoor · worldwide Fri 4 Dec · counting starts as bookings open",
+               null, "Presales tracker")}
+          {col("/king", "/king-poster.jpg", "KING", "#1F2937", `Presales · ${S.king.days} days to go`, "King", S.king.usd ? fU(S.king.usd) : S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
+               S.king.sold ? "presales so far · " + fmtT(S.king.sold) + " tickets sold" : `markets listed so far, of ${S.king.mk || 0} we track`,
                <MiniProgress n={S.king.n} of={Math.min(S.king.mk || 12, 24)} label={`${S.king.n} listed · bookings not open in most markets`} />, "Markets on sale")}
         </div>
         <a href="/india-cinema-state-2026.html" style={{ display:"flex", justifyContent:"space-between", gap:10, textDecoration:"none", padding:"8px 0 0", color:ED.ink }}>
@@ -8143,6 +8151,7 @@ export default function App() {
         @media (max-width: 640px) { .ed-grid { grid-template-columns:1fr !important; } .ed-grid > .ed-col { border-left:none !important; padding:12px 0 !important; border-top:1px solid #E2E2E2; } .ed-col { display:grid !important; grid-template-columns:minmax(0,1fr) auto; column-gap:12px; align-items:center; } .ed-col > :nth-child(1) { grid-column:1; } .ed-col > :nth-child(2) { grid-column:1; margin:2px 0 2px !important; font-size:16px !important; } .ed-col > :nth-child(3) { grid-column:2; grid-row:1 / span 3; } .ed-col > :nth-child(3) svg { display:none; } .ed-col > :nth-child(4) { grid-column:1; margin-top:0 !important; } .ed-ft { grid-template-columns:1fr !important; } .ed-strip::-webkit-scrollbar { display:none; } }
         @media (max-width: 900px) { .ed-mag { grid-template-columns:1fr !important; } }
         @media (max-width: 640px) { .ed-lead { gap:14px !important; } .ed-leadposter > div { width:84px !important; height:126px !important; } }
+        @media (min-width: 1001px) { .ed-ggrid > .ed-gcol:nth-child(3n+1) { border-left:none !important; padding-left:0 !important; } .ed-ggrid > .ed-gcol:nth-child(n+4) { border-top:1px solid #E2E2E2; } }
         @media (max-width: 1000px) { .ed-ggrid { grid-template-columns:repeat(2, minmax(0,1fr)) !important; } .ed-ggrid > .ed-gcol:nth-child(odd) { border-left:none !important; padding-left:0 !important; } .ed-ggrid > .ed-gcol:nth-child(n+3) { border-top:1px solid #E2E2E2; } }
         @media (max-width: 640px) { .ed-ggrid { grid-template-columns:1fr !important; } .ed-ggrid > .ed-gcol { border-left:none !important; padding:14px 0 12px !important; border-top:1px solid #E2E2E2; } }
         @keyframes pulse { 0%,100% { opacity:1 } 50% { opacity:.35 } }

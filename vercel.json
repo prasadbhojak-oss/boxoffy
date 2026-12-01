@@ -169,6 +169,10 @@
       "destination": "/maatrubhumi.html"
     },
     {
+      "source": "/eetha",
+      "destination": "/eetha.html"
+    },
+    {
       "source": "/film/:slug",
       "destination": "/api/film?slug=:slug"
     },
