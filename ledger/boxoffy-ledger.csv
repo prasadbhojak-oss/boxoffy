@@ -18503,3 +18503,56 @@ yeh-prem-mol-liya,Yeh Prem Mol Liya,US,2026-12-01,,5,day,gross,76562,USD,,our se
 yeh-prem-mol-liya,Yeh Prem Mol Liya,Canada,2026-12-01,,5,day,tickets,1000,tickets,,"our seat count (Cineplex), seats taken, read 11:20 CT",ours,estimate,,2026-12-01T17:49Z,claude
 ramayana,Ramayana: Part 1,United States,2026-12-01,,27,day,tickets,4040,tickets,,"Boxoffy Fandango seat reads, max per show, to 11:00 AM CT",ours,partial,"626 shows at 301 cinemas, 6.3% full",2026-12-01T18:49Z,claude
 ramayana,Ramayana: Part 1,Canada,2026-12-01,,27,day,tickets,1636,tickets,,Boxoffy Cineplex seat read 11:19 AM CT,ours,partial,"122 shows, 7.1% full",2026-12-01T18:49Z,claude
+ramayana,Ramayana: Part 1,India,2026-11-24,,21,day,nett,9.5,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T19:44Z,import:board
+ramayana,Ramayana: Part 1,India,2026-11-25,,22,day,nett,9.65,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T19:44Z,import:board
+ramayana,Ramayana: Part 1,India,2026-11-26,,23,day,nett,8.45,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T19:44Z,import:board
+ramayana,Ramayana: Part 1,India,2026-11-27,,24,day,nett,14.65,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T19:44Z,import:board
+ramayana,Ramayana: Part 1,India,2026-11-28,,25,day,nett,17.5,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T19:44Z,import:board
+ramayana,Ramayana: Part 1,India,2026-11-29,,26,day,nett,5.45,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T19:44Z,import:board
+ramayana,Ramayana: Part 1,India,2026-11-30,,27,day,nett,6.75,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T19:44Z,import:board
+ramayana,Ramayana: Part 1,India,2026-11-30,,,to_date,nett,1044.9,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-01T19:44Z,import:board
+ramayana,Ramayana: Part 1,Worldwide,2026-11-30,,,to_date,gross,1878,INR_cr,199700000,Boxoffy India board (industry figure),industry,final,,2026-12-01T19:44Z,import:board
+ramayana,Ramayana: Part 1,India,2026-12-01,2026-11-05,,to_date,nett,1044.9,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-12-01,2026-11-05,,to_date,gross,1247.75,INR_cr,132669000,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,estimate,,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-05,,1,day,nett,64.85,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Thu Day 1,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-06,,2,day,nett,48.05,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Fri Day 2,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-07,,3,day,nett,69.8,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Sat Day 3,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-08,,4,day,nett,56.15,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Sun Diwali,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-09,,5,day,nett,107.5,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Mon Day 5,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-10,,6,day,nett,94.1,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Tue Day 6,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-11,,7,day,nett,70.65,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Wed Day 7,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-12,,8,day,nett,53.5,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Thu Day 8,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-13,,9,day,nett,48.1,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Fri Day 9,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-14,,10,day,nett,72.9,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Sat Day 10,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-15,,11,day,nett,75,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Sun Day 11,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-16,,12,day,nett,32,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Mon Day 12,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-17,,13,day,nett,28.6,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Tue Day 13,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-18,,14,day,nett,23.2,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Wed Day 14,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-19,,15,day,nett,19.35,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Thu Day 15,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-20,,16,day,nett,15.75,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Fri Day 16,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-21,,17,day,nett,27.65,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Sat Day 17,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-22,,18,day,nett,35.6,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Sun Day 18,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-23,,19,day,nett,12.7,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Mon Day 19,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-24,,20,day,nett,17.5,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Tue Day 20,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-25,,21,day,nett,9.5,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Wed Day 21,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-26,,22,day,nett,9.65,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Thu Day 22,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-27,,23,day,nett,8.45,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Fri Day 23,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-28,,24,day,nett,14.65,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Sat Day 24,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-29,,25,day,nett,17.5,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Sun Day 25,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-11-30,,26,day,nett,5.45,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Mon Day 26,2026-12-01T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-12-01,,27,day,nett,6.75,INR_cr,,"Ramayana tracker · to Tue 1 Dec · nett, 27 days final · ₹1,247.75 Cr gross",industry,final,Tue Day 27,2026-12-01T19:44Z,import:ramayana
+avengers-doomsday,Avengers: Doomsday,India,2026-12-17,,1,presale,tickets,288314,tickets,,Boxoffy seat count,ours,partial,"District seat count, opening day Thu 17 Dec: 1,696 shows, 243 cinemas, Rs 22.20 Cr, 64.4% full, 161 sold out; read 1 Dec 13:14 CT",2026-12-01T19:44Z,claude
+avengers-doomsday,,India,2026-12-17,,1,presale,gross,22.2,INR_cr,,Boxoffy seat count,ours,partial,"District seat count, Thu 17 Dec, read 1 Dec 13:14 CT",2026-12-01T19:44Z,claude
+avengers-doomsday,,India,2026-12-17,,1,presale,gross,31.04,INR_cr,,industry figure,industry,live,"Day 1 advance incl. block seats (Rs 28.24 Cr without), 4.95 lakh tickets (4.41 lakh without), 2,634 shows at 309 cinemas in 88 cities; data as of 11:21 PM IST 1 Dec, opened and checked 1 Dec ~13:22 CT. New Day 1 high",2026-12-01T19:44Z,claude
+avengers-doomsday,,India,2026-12-17,,1,presale,tickets,495000,tickets,,industry figure,industry,live,Day 1 advance tickets incl. block (4.41 lakh without); 11:21 PM IST 1 Dec,2026-12-01T19:44Z,claude
+avengers-doomsday,,India,2026-12-20,2026-12-17,,presale,gross,78,INR_cr,,industry figure,industry,live,"4-day live total Rs 78.00 Cr (Rs 69.52 Cr without block), 12.93 lakh tickets, 9,004 shows at 317 cinemas in 89 cities; 11:22 PM IST 1 Dec. Below the Rs 79.04 Cr high of 1 Dec 9:00 AM IST",2026-12-01T19:44Z,claude
+avengers-doomsday,Avengers: Doomsday,Australia,2026-12-18,2026-12-17,,presale,tickets,31057,tickets,,Boxoffy seat count,ours,partial,"Event Cinemas seat count, Thu 17 + Fri 18 Dec: 1,371 sessions, 46 cinemas, 13.34% full (Thu 19,774, Fri 11,283); read 1 Dec 11:07 CT; value ~A$836,750 at assumed prices",2026-12-01T19:44Z,claude
+ramayana,,India,2026-12-01,,27,day,nett,6.75,INR_cr,,Sacnilk,industry,final,"Day 27 final; Hindi 4.75, Malayalam 0.70, Tamil 0.65, Kannada 0.50, Telugu 0.15",2026-12-01T19:44Z,inbox:ramayana-india-20261201-1350
+ramayana,,India,2026-12-01,,27,day,gross,7.9,INR_cr,840000,Sacnilk,industry,final,Day 27 final; usd at 94.05,2026-12-01T19:44Z,inbox:ramayana-india-20261201-1350
+ramayana,,India,2026-12-01,,27,day,tickets,451000,tickets,,Sacnilk,industry,final,4.51 lakh footfalls,2026-12-01T19:44Z,inbox:ramayana-india-20261201-1350
+ramayana,,India,2026-12-01,2026-11-05,,to_date,nett,1044.9,INR_cr,,Sacnilk,industry,final,27 days,2026-12-01T19:44Z,inbox:ramayana-india-20261201-1350
+ramayana,,India,2026-12-01,2026-11-05,,to_date,gross,1247.75,INR_cr,132670000,Sacnilk,industry,final,27 days; usd at 94.05,2026-12-01T19:44Z,inbox:ramayana-india-20261201-1350
+ramayana,,India,2026-12-02,,28,presale,gross,3.41,INR_cr,,Sacnilk,industry,live,"Wed advance so far with block seats (2.22 without), 12:00 AM IST 2 Dec",2026-12-01T19:44Z,inbox:ramayana-india-20261201-1350
+ramayana,,India,2026-12-02,,28,presale,tickets,143000,tickets,,Sacnilk,industry,live,"Wed advance so far, 1.43 lakh",2026-12-01T19:44Z,inbox:ramayana-india-20261201-1350
+ramayana,,India,2026-12-02,,28,presale,shows,8026,count,,Sacnilk,industry,live,"Wed advance, 8% occupancy",2026-12-01T19:44Z,inbox:ramayana-india-20261201-1350
+ramayana,,India,2026-12-03,,29,presale,gross,2.17,INR_cr,,Sacnilk,industry,live,"Thu advance so far with block seats (1.45 without), 5,739 shows",2026-12-01T19:44Z,inbox:ramayana-india-20261201-1350
