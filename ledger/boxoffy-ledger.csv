@@ -18285,3 +18285,49 @@ avengers-doomsday,Avengers: Doomsday,Chile,2026-12-16,2026-12-16,,presale,ticket
 avengers-doomsday,Avengers: Doomsday,Peru,2026-12-16,2026-12-16,,presale,tickets,142173,tickets,,Boxoffy seat count (Grok world read),ours,live,"All dates from 16 Dec, seat-by-seat count on 2,160 shows read: 142,173 sold of 564,238; Grok read 30 Nov 11:45 PM CT (READ/READ_QTY1 rows only). A floor.",2026-12-01T10:24Z,claude-doomsday-3h
 avengers-doomsday,Avengers: Doomsday,Paraguay,2026-12-16,2026-12-16,,presale,tickets,13748,tickets,,Boxoffy seat count (Grok world read),ours,live,"All dates from 16 Dec, seat-by-seat count on 210 shows read: 13,748 sold of 53,544; Grok read 30 Nov 11:45 PM CT (READ/READ_QTY1 rows only). A floor.",2026-12-01T10:24Z,claude-doomsday-3h
 avengers-doomsday,Avengers: Doomsday,Uruguay,2026-12-16,2026-12-16,,presale,tickets,1835,tickets,,Boxoffy seat count (Grok world read),ours,live,"All dates from 16 Dec, seat-by-seat count on 114 shows read: 1,835 sold of 22,905; Grok read 1 Dec 2 AM CT (READ/READ_QTY1 rows only). A floor.",2026-12-01T10:24Z,claude-doomsday-3h
+king,King,United States,2026-12-01,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,the UK,2026-12-01,,,listing,cinemas,21,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,UAE,2026-12-01,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Saudi Arabia,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Qatar,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Kuwait,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Oman,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Bahrain,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Australia,2026-12-01,,,listing,cinemas,12,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-01T11:49Z,import:king
+king,King,Australia,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Australia,2026-12-01,,,presale,tickets,112,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-01T11:49Z,import:king
+king,King,New Zealand,2026-12-01,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-01T11:49Z,import:king
+king,King,Fiji,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Malaysia,2026-12-01,,,listing,cinemas,4,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Nepal,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Sri Lanka,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Germany,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-01T11:49Z,import:king
+king,King,Germany,2026-12-01,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Sweden,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Norway,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-01T11:49Z,import:king
+king,King,Norway,2026-12-01,,,presale,tickets,6,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-01T11:49Z,import:king
+king,King,Denmark,2026-12-01,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-01T11:49Z,import:king
+king,King,Denmark,2026-12-01,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-01T11:49Z,import:king
+king,King,Denmark,2026-12-01,,,presale,tickets,16,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-01T11:49Z,import:king
+king,King,Australia,2026-12-25,2026-12-01,,presale,tickets,9,tickets,146,Boxoffy HOYTS seat read,ours,partial,"HOYTS 1 sessions at 1 cinemas, all read; read 1 Dec 05:34 CT",2026-12-01T11:49Z,claude
+king,King,Australia,2026-12-25,2026-12-01,,listing,shows,1,count,,Boxoffy HOYTS seat read,ours,partial,HOYTS 1 cinemas; Event AU not listed 23-26 Dec,2026-12-01T11:49Z,claude
+king,King,Australia,2026-12-26,2026-12-01,,presale,tickets,75,tickets,1219,Boxoffy HOYTS seat read,ours,partial,"HOYTS 9 sessions at 9 cinemas, all read; read 1 Dec 05:34 CT",2026-12-01T11:49Z,claude
+king,King,Australia,2026-12-26,2026-12-01,,listing,shows,9,count,,Boxoffy HOYTS seat read,ours,partial,HOYTS 9 cinemas; Event AU not listed 23-26 Dec,2026-12-01T11:49Z,claude
+king,King,Australia,2026-12-27,2026-12-01,,presale,tickets,26,tickets,422,Boxoffy HOYTS seat read,ours,partial,"HOYTS 10 sessions at 10 cinemas, all read; read 1 Dec 05:34 CT",2026-12-01T11:49Z,claude
+king,King,Australia,2026-12-27,2026-12-01,,listing,shows,10,count,,Boxoffy HOYTS seat read,ours,partial,HOYTS 10 cinemas; Event AU not listed 23-26 Dec,2026-12-01T11:49Z,claude
+king,King,Australia,2026-12-28,2026-12-01,,presale,tickets,0,tickets,0,Boxoffy HOYTS seat read,ours,partial,"HOYTS 10 sessions at 10 cinemas, all read; read 1 Dec 05:34 CT",2026-12-01T11:49Z,claude
+king,King,Australia,2026-12-28,2026-12-01,,listing,shows,10,count,,Boxoffy HOYTS seat read,ours,partial,HOYTS 10 cinemas; Event AU not listed 23-26 Dec,2026-12-01T11:49Z,claude
+king,King,Australia,2026-12-29,2026-12-01,,presale,tickets,2,tickets,32,Boxoffy HOYTS seat read,ours,partial,"HOYTS 10 sessions at 10 cinemas, all read; read 1 Dec 05:34 CT",2026-12-01T11:49Z,claude
+king,King,Australia,2026-12-29,2026-12-01,,listing,shows,10,count,,Boxoffy HOYTS seat read,ours,partial,HOYTS 10 cinemas; Event AU not listed 23-26 Dec,2026-12-01T11:49Z,claude
+king,King,Australia,2026-12-30,2026-12-01,,presale,tickets,0,tickets,0,Boxoffy HOYTS seat read,ours,partial,"HOYTS 8 sessions at 8 cinemas, all read; read 1 Dec 05:34 CT",2026-12-01T11:49Z,claude
+king,King,Australia,2026-12-30,2026-12-01,,listing,shows,8,count,,Boxoffy HOYTS seat read,ours,partial,HOYTS 8 cinemas; Event AU not listed 23-26 Dec,2026-12-01T11:49Z,claude
+king,King,Germany,2026-12-24,2026-12-01,,presale,tickets,0,tickets,,Boxoffy kinotickets.express seat-map read,ours,partial,"Filmhaus Langerringen Thu 13:00, 0 of 130 seats taken; read 1 Dec 05:25 CT",2026-12-01T11:49Z,claude
+king,King,Germany,2026-12-25,2026-12-01,,presale,tickets,0,tickets,,Boxoffy kinotickets.express seat-map read,ours,partial,"Filmhaus Langerringen Fri 21:00, 0 of 130 seats taken; read 1 Dec 05:25 CT",2026-12-01T11:49Z,claude
+king,King,Germany,2026-12-26,2026-12-01,,presale,tickets,0,tickets,,Boxoffy kinotickets.express seat-map read,ours,partial,"Filmhaus Langerringen Sat 21:00, 0 of 130 seats taken; read 1 Dec 05:25 CT",2026-12-01T11:49Z,claude
+king,King,Germany,2026-12-28,2026-12-01,,presale,tickets,0,tickets,,Boxoffy kinotickets.express seat-map read,ours,partial,"Filmhaus Langerringen Mon 20:00, 0 of 130 seats taken; read 1 Dec 05:25 CT",2026-12-01T11:49Z,claude
+king,King,Germany,2026-12-24,2026-12-01,,listing,shows,2,count,,Boxoffy Filmstarts read,ours,partial,Filmstarts: Langerringen + Wiesbaden Apollo; read 1 Dec 05:36 CT,2026-12-01T11:49Z,claude
+king,King,Germany,2026-12-25,2026-12-01,,listing,shows,1,count,,Boxoffy Filmstarts read,ours,partial,Filmstarts: Langerringen; read 1 Dec 05:36 CT,2026-12-01T11:49Z,claude
+king,King,Germany,2026-12-26,2026-12-01,,listing,shows,1,count,,Boxoffy Filmstarts read,ours,partial,Filmstarts: Langerringen; read 1 Dec 05:36 CT,2026-12-01T11:49Z,claude
+king,King,Germany,2026-12-28,2026-12-01,,listing,shows,1,count,,Boxoffy Filmstarts read,ours,partial,Filmstarts: Langerringen; read 1 Dec 05:36 CT,2026-12-01T11:49Z,claude
+king,King,the UK,2026-12-24,2026-12-01,,listing,shows,0,count,,Boxoffy Cineworld/Piccadilly read,ours,partial,"Cineworld/Showcase (film id 1000039097) no sessions 23-26 Dec; Piccadilly not listed; Vue page behind a bot check (not read); 19 The Light/Reel cinemas list King, booking not open; read 1 Dec 05:20 CT",2026-12-01T11:49Z,claude
+king,King,Italy,2026-12-24,2026-12-01,,listing,shows,0,count,,Boxoffy web check,ours,partial,"Not listed: no MYmovies/ComingSoon.it page for SRK King (MYmovies 'King Marracash' is a different film); The Space Cinema bot check (403), not read; 1 Dec 05:30 CT",2026-12-01T11:49Z,claude
