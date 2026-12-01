@@ -18004,3 +18004,13 @@ yeh-prem-mol-liya,Yeh Prem Mol Liya,Australia,2026-11-30,,4,day,gross,276,USD,,p
 yeh-prem-mol-liya,Yeh Prem Mol Liya,New Zealand,2026-11-29,,3,day,gross,7252,USD,,published daily figure (Bollywood Hungama tables),industry,final,,2026-12-01T05:30Z,claude
 yeh-prem-mol-liya,Yeh Prem Mol Liya,New Zealand,2026-11-30,,4,day,gross,2357,USD,,published daily figure (Bollywood Hungama tables),industry,estimate,,2026-12-01T05:30Z,claude
 yeh-prem-mol-liya,Yeh Prem Mol Liya,Overseas,2026-11-30,,4,day,gross,1,INR_cr,,"industry figure (Sacnilk), all territories",industry,estimate,,2026-12-01T05:30Z,claude
+ramayana,,India,2026-11-30,,26,day,nett,5.45,INR_cr,,industry figure,industry,final,Mon final (was live 11:17 PM IST),2026-12-01T05:44Z,inbox:ramayana-india-20261201-0545
+ramayana,,India,2026-11-30,,26,day,gross,6.5,INR_cr,,industry figure,industry,final,Mon final,2026-12-01T05:44Z,inbox:ramayana-india-20261201-0545
+ramayana,,India,2026-11-30,,26,day,tickets,296000,tickets,,industry figure,industry,final,2.96 lakh footfalls,2026-12-01T05:44Z,inbox:ramayana-india-20261201-0545
+ramayana,,India,2026-12-01,,27,day,nett,0.67,INR_cr,,industry figure,industry,live,"11:03 AM IST, 1,859 shows tracked; Hindi 0.53 Tamil 0.09 Kannada 0.05",2026-12-01T05:44Z,inbox:ramayana-india-20261201-0545
+ramayana,,India,2026-12-01,,27,day,gross,0.79,INR_cr,,industry figure,industry,live,11:03 AM IST,2026-12-01T05:44Z,inbox:ramayana-india-20261201-0545
+ramayana,,India,2026-12-01,,27,day,occupancy,11,pct,,industry figure,industry,live,"1,980 shows tracked today",2026-12-01T05:44Z,inbox:ramayana-india-20261201-0545
+ramayana,,India,2026-12-01,,27,presale,gross,4.14,INR_cr,,industry figure,industry,final,"advance final 6 AM IST, with block seats (3.14 without), 2.14 lakh tickets, 8,185 shows, 12%",2026-12-01T05:44Z,inbox:ramayana-india-20261201-0545
+ramayana,,India,2026-12-02,,28,presale,gross,2.89,INR_cr,,industry figure,industry,live,"advance so far 10 AM IST, with block seats (1.75 without), 1.19 lakh tickets, 7,149 shows, 7%",2026-12-01T05:44Z,inbox:ramayana-india-20261201-0545
+ramayana,,India,2026-12-01,2026-11-05,,to_date,nett,1038.82,INR_cr,,industry figure,industry,live,26 days final + Tue live,2026-12-01T05:44Z,inbox:ramayana-india-20261201-0545
+ramayana,,India,2026-12-01,2026-11-05,,to_date,gross,1240.64,INR_cr,,industry figure,industry,live,26 days final + Tue live,2026-12-01T05:44Z,inbox:ramayana-india-20261201-0545
