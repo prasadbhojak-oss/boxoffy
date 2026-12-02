@@ -18988,3 +18988,35 @@ king,,Germany,2026-12-24,,,presale,shows,2,count,,Boxoffy listing read (Filmstar
 king,,Germany,2026-12-25,,,presale,shows,1,count,,Boxoffy listing read (Filmstarts),ours,partial,all German cinemas listed on Filmstarts; showtimes only,2026-12-02T10:49Z,inbox:coverage-20261202-0210
 king,,Germany,2026-12-26,,,presale,shows,1,count,,Boxoffy listing read (Filmstarts),ours,partial,all German cinemas listed on Filmstarts; showtimes only,2026-12-02T10:49Z,inbox:coverage-20261202-0210
 king,,Australia,2026-12-26,2026-12-23,,period,tickets,92,tickets,,Boxoffy seat count (HOYTS),ours,partial,"HOYTS only, 14/14 sessions, shows on 23-26 Dec; floor, read 2 Dec 02:10-04:20 CT",2026-12-02T10:49Z,inbox:coverage-20261202-0210
+king,King,the UK,2026-12-02,,,listing,cinemas,95,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-02T11:49Z,import:king
+king,King,the UK,2026-12-02,,,listing,cinemas,22,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-02T11:49Z,import:king
+king,King,Australia,2026-12-02,,,listing,cinemas,14,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-02T11:49Z,import:king
+king,King,Australia,2026-12-02,,,presale,tickets,123,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-02T11:49Z,import:king
+king,,Australia,2026-12-24,,,presale,tickets,3,tickets,,Boxoffy seat count,ours,partial,"HOYTS seat maps, sold only; 1 sessions",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-24,,,listing,shows,1,count,,Boxoffy seat count,ours,partial,HOYTS sessions for King (Hindi),2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-25,,,presale,tickets,9,tickets,,Boxoffy seat count,ours,partial,"HOYTS seat maps, sold only; 2 sessions",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-25,,,listing,shows,2,count,,Boxoffy seat count,ours,partial,HOYTS sessions for King (Hindi),2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-26,,,presale,tickets,83,tickets,,Boxoffy seat count,ours,partial,"HOYTS seat maps, sold only; 11 sessions",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-26,,,listing,shows,11,count,,Boxoffy seat count,ours,partial,HOYTS sessions for King (Hindi),2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-27,,,presale,tickets,26,tickets,,Boxoffy seat count,ours,partial,"HOYTS seat maps, sold only; 10 sessions",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-27,,,listing,shows,10,count,,Boxoffy seat count,ours,partial,HOYTS sessions for King (Hindi),2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-28,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,"HOYTS seat maps, sold only; 10 sessions",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-28,,,listing,shows,10,count,,Boxoffy seat count,ours,partial,HOYTS sessions for King (Hindi),2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-29,,,presale,tickets,2,tickets,,Boxoffy seat count,ours,partial,"HOYTS seat maps, sold only; 10 sessions",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-29,,,listing,shows,10,count,,Boxoffy seat count,ours,partial,HOYTS sessions for King (Hindi),2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-30,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,"HOYTS seat maps, sold only; 8 sessions",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-30,,,listing,shows,8,count,,Boxoffy seat count,ours,partial,HOYTS sessions for King (Hindi),2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-24,,,presale,gross,3075,AUD,1999,Boxoffy seat count,ours,partial,"all show dates; 123 tickets x ~A$25 (our estimate), USD at 0.65",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Australia,2026-12-24,,,listing,cinemas,14,count,,Boxoffy seat count,ours,partial,HOYTS cinemas selling King,2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,the UK,2026-12-24,,,listing,shows,159,count,,Boxoffy seat count,ours,partial,Cineworld + Showcase shows read this run (seat figures not published),2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,the UK,2026-12-26,,,listing,shows,161,count,,Boxoffy seat count,ours,partial,Cineworld + Showcase shows read this run (seat figures not published),2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,the UK,2026-12-24,,,listing,cinemas,114,count,,Boxoffy seat count,ours,partial,Cineworld 79 + Showcase 16 + The Light/Reel 19 (listed),2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Germany,2026-12-24,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,"Filmhaus Langerringen seat map, 0 of 130 sold",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Germany,2026-12-24,,,listing,shows,1,count,,Boxoffy seat count,ours,partial,Filmhaus Langerringen,2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Germany,2026-12-25,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,"Filmhaus Langerringen seat map, 0 of 130 sold",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Germany,2026-12-25,,,listing,shows,1,count,,Boxoffy seat count,ours,partial,Filmhaus Langerringen,2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Germany,2026-12-26,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,"Filmhaus Langerringen seat map, 0 of 130 sold",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Germany,2026-12-26,,,listing,shows,1,count,,Boxoffy seat count,ours,partial,Filmhaus Langerringen,2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Germany,2026-12-28,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,"Filmhaus Langerringen seat map, 0 of 130 sold",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Germany,2026-12-28,,,listing,shows,1,count,,Boxoffy seat count,ours,partial,Filmhaus Langerringen,2026-12-02T11:49Z,inbox:king-presales-20261202-0515
+king,,Germany,2026-12-24,,,listing,cinemas,4,count,,Boxoffy seat count,ours,partial,"Langerringen selling; Wiesbaden, Karlsruhe, Duesseldorf listed",2026-12-02T11:49Z,inbox:king-presales-20261202-0515
