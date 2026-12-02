@@ -18824,3 +18824,11 @@ ramayana,Ramayana: Part 1,United States · Iowa/Nebraska,2026-12-01,,27,day,tick
 ramayana,Ramayana: Part 1,United States · Oklahoma,2026-12-01,,27,day,tickets,4,tickets,,"Boxoffy Fandango seat reads, max per show across all reads (Hindi + English listings)",ours,partial,"2 shows read, 204 seats",2026-12-02T06:49Z,claude
 ramayana,Ramayana: Part 1,United States · San Diego,2026-12-01,,27,day,tickets,3,tickets,,"Boxoffy Fandango seat reads, max per show across all reads (Hindi + English listings)",ours,partial,"1 shows read, 255 seats",2026-12-02T06:49Z,claude
 ramayana,Ramayana: Part 1,United States · Alabama/MS,2026-12-01,,27,day,tickets,1,tickets,,"Boxoffy Fandango seat reads, max per show across all reads (Hindi + English listings)",ours,partial,"3 shows read, 245 seats",2026-12-02T06:49Z,claude
+ramayana,Ramayana: Part 1,India,2026-12-02,,28,day,nett,1.48,INR_cr,,"Ramayana tracker · to Wed 2 Dec · 27 days final · ₹1,251.53 Cr gross incl. Wed booked",industry,final,Wed Day 28 live,2026-12-02T09:44Z,import:ramayana
+ramayana,,India,2026-12-02,,28,day,nett,1.48,INR_cr,,industry figure,industry,live,"live estimate by 3:03 PM IST; Hindi 1.07, Tamil 0.24, Kannada 0.17",2026-12-02T09:44Z,inbox:ramayana-india-20261202-0350
+ramayana,,India,2026-12-02,,28,day,gross,1.75,INR_cr,,industry figure,industry,live,live estimate by 3:03 PM IST,2026-12-02T09:44Z,inbox:ramayana-india-20261202-0350
+ramayana,,India,2026-12-02,,28,day,shows,4062,count,,industry figure,industry,live,shows tracked today,2026-12-02T09:44Z,inbox:ramayana-india-20261202-0350
+ramayana,,India,2026-12-02,,28,day,occupancy,11,pct,,industry figure,industry,live,"all shows tracked, 3 PM IST",2026-12-02T09:44Z,inbox:ramayana-india-20261202-0350
+ramayana,,India,2026-12-03,,29,presale,gross,2.55,INR_cr,,industry figure,industry,partial,"advance so far 2 PM IST, with block seats (1.60 without)",2026-12-02T09:44Z,inbox:ramayana-india-20261202-0350
+ramayana,,India,2026-12-03,,29,presale,tickets,110000,tickets,,industry figure,industry,partial,"1.10 lakh with block seats (71,325 without)",2026-12-02T09:44Z,inbox:ramayana-india-20261202-0350
+ramayana,,India,2026-12-03,,29,presale,shows,6807,count,,industry figure,industry,partial,7% full,2026-12-02T09:44Z,inbox:ramayana-india-20261202-0350
