@@ -18596,3 +18596,14 @@ king,King,Germany,2026-12-24,2026-12-01,,listing,shows,2,count,,Boxoffy Filmstar
 king,King,Germany,2026-12-25,2026-12-01,,listing,shows,1,count,,Boxoffy Filmstarts read,ours,partial,Filmstarts: Langerringen; read 1 Dec 16:20 CT,2026-12-01T22:49Z,claude
 king,King,Germany,2026-12-26,2026-12-01,,listing,shows,1,count,,Boxoffy Filmstarts read,ours,partial,Filmstarts: Langerringen; read 1 Dec 16:20 CT,2026-12-01T22:49Z,claude
 king,King,Italy,2026-12-24,2026-12-01,,listing,shows,0,count,,Boxoffy web check,ours,partial,Not listed: no ComingSoon.it/MYmovies page for SRK King; 1 Dec 16:30 CT,2026-12-01T22:49Z,claude
+ramayana,,India,2026-12-02,,28,presale,gross,3.64,INR_cr,,industry figure,industry,partial,"Wed advance with block seats, 5:00 AM IST snapshot, still open (₹2.39 Cr without block)",2026-12-02T00:44Z,inbox:ramayana-india-20261202-0645
+ramayana,,India,2026-12-02,,28,presale,tickets,155000,tickets,,industry figure,industry,partial,Wed advance 1.55 lakh tickets with block seats,2026-12-02T00:44Z,inbox:ramayana-india-20261202-0645
+ramayana,,India,2026-12-02,,28,presale,shows,8155,count,,industry figure,industry,partial,Wed advance shows,2026-12-02T00:44Z,inbox:ramayana-india-20261202-0645
+ramayana,,India,2026-12-02,,28,presale,occupancy,8,pct,,industry figure,industry,partial,Wed advance occupancy with block seats,2026-12-02T00:44Z,inbox:ramayana-india-20261202-0645
+ramayana,,India,2026-12-03,,29,presale,gross,2.13,INR_cr,,industry figure,industry,partial,"Thu advance with block seats, 5:00 AM IST 2 Dec snapshot (₹1.31 Cr without); 93,064 tickets, 5,966 shows, 7%",2026-12-02T00:44Z,inbox:ramayana-india-20261202-0645
+ramayana,,India,2026-12-02,,28,day,gross,3.64,INR_cr,,industry figure,industry,live,Wed live = booked advance (higher than live gross at 6 AM IST); used in worldwide running total at ₹94.05/$,2026-12-02T00:44Z,inbox:ramayana-india-20261202-0645
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-12-01,,5,day,nett,1.9,INR_cr,,"industry figure (Sacnilk), final, updated 10:12 PM IST",industry,final,,2026-12-02T00:44Z,claude
+yeh-prem-mol-liya,Yeh Prem Mol Liya,India,2026-12-01,,5,day,gross,2.18,INR_cr,,"industry figure (Sacnilk), final, updated 10:12 PM IST",industry,final,,2026-12-02T00:44Z,claude
+yeh-prem-mol-liya,Yeh Prem Mol Liya,US,2026-12-01,,5,day,tickets,7156,tickets,,"our seat count (Fandango), highest reading per show across 37 reads, last 17:51 CT, 536 shows, 9 never read",ours,estimate,,2026-12-02T00:44Z,claude
+yeh-prem-mol-liya,Yeh Prem Mol Liya,US,2026-12-01,,5,day,gross,104478,USD,,our seat count x $14.60,ours,estimate,,2026-12-02T00:44Z,claude
+yeh-prem-mol-liya,Yeh Prem Mol Liya,Canada,2026-12-01,,5,day,tickets,1748,tickets,,"our seat count (Cineplex), seats taken per show across 37 reads, 88 shows",ours,estimate,,2026-12-02T00:44Z,claude
