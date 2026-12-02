@@ -19133,3 +19133,13 @@ bhogi,Bhogi,India,2026-12-01,,,day,rank,7,rank,,Boxoffy India board,ours,final,"
 king-of-salangpur,King of Salangpur,India,2026-12-01,,,day,rank,8,rank,,Boxoffy India board,ours,final,"India daily board rank, Tue 1 Dec",2026-12-02T13:49Z,inbox:india-board-20261202-0800
 ene-repeat,ENE Repeat,India,2026-12-01,,,day,rank,9,rank,,Boxoffy India board,ours,final,"India daily board rank, Tue 1 Dec",2026-12-02T13:49Z,inbox:india-board-20261202-0800
 sadhak-bamakhyapa,Sadhak Bamakhyapa,India,2026-12-01,,,day,rank,10,rank,,Boxoffy India board,ours,final,"India daily board rank, Tue 1 Dec",2026-12-02T13:49Z,inbox:india-board-20261202-0800
+ramayana,Ramayana: Part 1,India,2026-12-02,,28,day,nett,3.2,INR_cr,,"Ramayana tracker · to Wed 2 Dec · 27 days final · ₹1,251.53 Cr gross incl. Wed booked",industry,final,Wed Day 28 live,2026-12-02T14:44Z,import:ramayana
+king,King,United States,2026-12-02,,,presale,tickets,121,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-02T14:44Z,import:king
+king,King,the UK,2026-12-02,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-02T14:44Z,import:king
+king,King,the UK,2026-12-02,,,presale,tickets,161,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-02T14:44Z,import:king
+king,King,Oman,2026-12-02,,,listing,cinemas,6,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-02T14:44Z,import:king
+dune-part-three,Dune: Part Three,United States,2026-12-19,,,presale,tickets,294337,tickets,,"Boxoffy Fandango seat reads, max per show",ours,partial,17859 of 19620 shows read,2026-12-02T14:44Z,claude
+ramayana,,India,2026-12-02,,28,day,nett,3.2,INR_cr,,industry figure,industry,live,"live estimate 8:03 PM IST, 6,933 shows, 13% occupancy; Hindi 2.36, Tamil 0.49, Kannada 0.35",2026-12-02T14:44Z,inbox:ramayana-india-20261202-0845
+ramayana,,India,2026-12-02,,28,day,gross,3.78,INR_cr,,industry figure,industry,live,live gross 8:03 PM IST,2026-12-02T14:44Z,inbox:ramayana-india-20261202-0845
+ramayana,,India,2026-12-03,,29,presale,gross,2.9,INR_cr,,industry figure,industry,partial,"advance so far with block seats (1.84 without), 7,386 shows, 1.23 lakh tickets, 7% occupancy, 7 PM IST snapshot",2026-12-02T14:44Z,inbox:ramayana-india-20261202-0845
+ramayana,,India,2026-12-03,,29,presale,tickets,123000,tickets,,industry figure,industry,partial,"advance tickets so far with block seats, 7 PM IST snapshot",2026-12-02T14:44Z,inbox:ramayana-india-20261202-0845
