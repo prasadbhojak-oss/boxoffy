@@ -19226,3 +19226,34 @@ ramayana,Ramayana,US,2026-12-02,,,day,tickets,2503,tickets,,"Boxoffy Fandango se
 ramayana,Ramayana,Canada,2026-12-02,,,day,tickets,293,tickets,,Boxoffy Cineplex seat read 2:24 PM CT summary,ours,partial,"91 shows, 1.68% full, ~$3.8K at CA$18 x 0.72",2026-12-02T21:49Z,claude
 ramayana,Ramayana,US,2026-12-01,,,day,tickets,6400,tickets,,"Boxoffy Fandango seat read, max per show across 47 reads",ours,final,"617 shows, 301 cinemas, 9.9% full, ~$97.9K at $15.30",2026-12-02T21:49Z,claude
 avengers-doomsday,Avengers: Doomsday,Australia,2026-12-17,,,presale,tickets,32308,tickets,,Boxoffy seat count,ours,partial,"Event Cinemas counted seat by seat, Thu 17 + Fri 18 Dec (1,372 sessions, 46 cinemas, 13.90% full; Thu 20,571, Fri 11,737); read 2 Dec 4:12 PM CT world pass; up 82 from 32,226 (2 Dec 10:15 AM CT); Event only, a floor; ~A$867,497 at typical prices (our estimate)",2026-12-02T22:49Z,claude-doomsday-3h
+king,King,United States,2026-12-02,,,listing,cinemas,35,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-02T23:48Z,import:king
+king,King,United States,2026-12-02,,,presale,tickets,382,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-02T23:48Z,import:king
+king,King,the UK,2026-12-02,,,presale,tickets,204,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-02T23:48Z,import:king
+king,King,Australia,2026-12-02,,,presale,tickets,385,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-02T23:48Z,import:king
+king,,Australia,2026-12-26,,,presale,tickets,93,tickets,,Boxoffy seat count,ours,partial,"HOYTS seat maps, sold only; 11 sessions",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,Australia,2026-12-27,,,presale,tickets,27,tickets,,Boxoffy seat count,ours,partial,"HOYTS seat maps, sold only; 11 sessions",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,Australia,2026-12-27,,,listing,shows,11,count,,Boxoffy seat count,ours,partial,HOYTS sessions for King (Hindi),2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,Australia,2026-12-28,,,presale,tickets,2,tickets,,Boxoffy seat count,ours,partial,"HOYTS seat maps, sold only; 11 sessions",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,Australia,2026-12-28,,,listing,shows,11,count,,Boxoffy seat count,ours,partial,HOYTS sessions for King (Hindi),2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,Australia,2026-12-29,,,presale,tickets,2,tickets,,Boxoffy seat count,ours,partial,"HOYTS seat maps, sold only; 11 sessions",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,Australia,2026-12-29,,,listing,shows,11,count,,Boxoffy seat count,ours,partial,HOYTS sessions for King (Hindi),2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,Australia,2026-12-30,,,presale,tickets,6,tickets,,Boxoffy seat count,ours,partial,"HOYTS seat maps, sold only; 9 sessions",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,Australia,2026-12-30,,,listing,shows,9,count,,Boxoffy seat count,ours,partial,HOYTS sessions for King (Hindi),2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,Australia,2026-12-24,,,presale,gross,3550,AUD,2308,Boxoffy seat count,ours,partial,"all show dates; HOYTS 142 sold x ~A$25 (our estimate), USD at 0.65",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-24,,,presale,tickets,46,tickets,,Boxoffy seat count,ours,partial,"Showcase occupancy feed, sold only; 45 shows at 16 cinemas",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-24,,,listing,shows,169,count,,Boxoffy seat count,ours,partial,Showcase 45 + Cineworld 124 shows (Cineworld seats not counted),2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-26,,,presale,tickets,10,tickets,,Boxoffy seat count,ours,partial,"Showcase occupancy feed, sold only; 40 shows at 16 cinemas",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-26,,,listing,shows,164,count,,Boxoffy seat count,ours,partial,Showcase 40 + Cineworld 124 shows (Cineworld seats not counted),2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-27,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,"Showcase occupancy feed, sold only; 40 shows at 16 cinemas",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-27,,,listing,shows,160,count,,Boxoffy seat count,ours,partial,Showcase 40 + Cineworld 120 shows (Cineworld seats not counted),2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-28,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,"Showcase occupancy feed, sold only; 40 shows at 16 cinemas",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-28,,,listing,shows,164,count,,Boxoffy seat count,ours,partial,Showcase 40 + Cineworld 124 shows (Cineworld seats not counted),2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-29,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,"Showcase occupancy feed, sold only; 39 shows at 16 cinemas",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-29,,,listing,shows,158,count,,Boxoffy seat count,ours,partial,Showcase 39 + Cineworld 119 shows (Cineworld seats not counted),2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-30,,,presale,tickets,0,tickets,,Boxoffy seat count,ours,partial,"Showcase occupancy feed, sold only; 40 shows at 16 cinemas",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-30,,,listing,shows,159,count,,Boxoffy seat count,ours,partial,Showcase 40 + Cineworld 119 shows (Cineworld seats not counted),2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-31,,,presale,tickets,4,tickets,,Boxoffy seat count,ours,partial,"Showcase occupancy feed, sold only; 28 shows at 16 cinemas",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-31,,,listing,shows,150,count,,Boxoffy seat count,ours,partial,Showcase 28 + Cineworld 122 shows (Cineworld seats not counted),2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-24,,,presale,gross,660,GBP,838,Boxoffy seat count,ours,partial,"all show dates; Showcase 60 sold x ~GBP11 (our estimate), USD at 1.27",2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,the UK,2026-12-24,,,listing,cinemas,93,count,,Boxoffy seat count,ours,partial,Cineworld 77 + Showcase 16 with shows,2026-12-02T23:48Z,inbox:king-presales-20261202-1715
+king,,Italy,2026-12-24,,,listing,cinemas,0,count,,Boxoffy seat count,ours,partial,not listed on ComingSoon.it or MYmovies,2026-12-02T23:48Z,inbox:king-presales-20261202-1715
