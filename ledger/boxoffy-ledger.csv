@@ -19220,3 +19220,8 @@ ramayana,Ramayana: Part 1,New Zealand,2026-11-12,,8,day,gross,1850,USD,,Ramayana
 king,King,the UK,2026-12-02,,,presale,tickets,172,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-02T20:49Z,import:king
 king,King,Australia,2026-12-02,,,presale,tickets,369,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-02T20:49Z,import:king
 ramayana,Ramayana,Argentina,2026-12-02,,,day,tickets,62,tickets,,Boxoffy Cinemark Hoyts AR seat read,ours,partial,Cinemark only,2026-12-02T20:49Z,claude
+ramayana,Ramayana: Part 1,North America,2026-12-02,2026-11-04,,to_date,gross,31599000,USD,,Ramayana tracker · to Wed 2 Dec · published to Tue 1 Dec + our count since,industry,final,,2026-12-02T21:49Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-12-01,,27,day,gross,115000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Tue Day 27,2026-12-02T21:49Z,import:ramayana
+ramayana,Ramayana,US,2026-12-02,,,day,tickets,2503,tickets,,"Boxoffy Fandango seat read, max-merge of 22 reads (Hindi + English) to 2:22 PM CT",ours,partial,"603 shows, 299 cinemas, 4.0% full, ~$38.3K at $15.30",2026-12-02T21:49Z,claude
+ramayana,Ramayana,Canada,2026-12-02,,,day,tickets,293,tickets,,Boxoffy Cineplex seat read 2:24 PM CT summary,ours,partial,"91 shows, 1.68% full, ~$3.8K at CA$18 x 0.72",2026-12-02T21:49Z,claude
+ramayana,Ramayana,US,2026-12-01,,,day,tickets,6400,tickets,,"Boxoffy Fandango seat read, max per show across 47 reads",ours,final,"617 shows, 301 cinemas, 9.9% full, ~$97.9K at $15.30",2026-12-02T21:49Z,claude
