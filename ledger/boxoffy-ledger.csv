@@ -19857,3 +19857,36 @@ ramayana,Ramayana,Canada,2026-12-04,,,presale,tickets,174,tickets,,"Boxoffy Cine
 avengers-doomsday,Avengers: Doomsday,India,2026-12-03,2026-12-17,,presale,tickets,304440,tickets,,Boxoffy seat count,ours,live,"District only, opening day Thu 17 Dec: 1,737 shows at 245 cinemas, 66.3% full, 196 sold out, Rs 23.45 Cr; read 3 Dec 4:09 PM CT; subset of market",2026-12-03T22:49Z,inbox:doomsday-20261203-1620
 avengers-doomsday,Avengers: Doomsday,Spain,2026-12-03,2026-12-17,,presale,tickets,23219,tickets,,Boxoffy seat count,ours,live,"Ocine only, 430 shows 17-18 Dec, best per show across 3 Dec 11:00 AM / 2:00 PM CT Grok reads; floor",2026-12-03T22:49Z,inbox:doomsday-20261203-1620
 avengers-doomsday,Avengers: Doomsday,the UK,2026-12-03,2026-12-16,,presale,tickets,147135,tickets,,Boxoffy seat count,ours,live,"Showcase only, 3,875 shows 16-31 Dec; +18 from 2:00 PM CT re-read of busiest 80 shows; best per show; floor",2026-12-03T22:49Z,inbox:doomsday-20261203-1620
+king,King,United States,2026-12-04,,,listing,cinemas,38,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-03T23:49Z,import:king
+king,King,United States,2026-12-04,,,presale,tickets,906,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-03T23:49Z,import:king
+king,King,Canada,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,the UK,2026-12-04,,,listing,cinemas,95,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-03T23:49Z,import:king
+king,King,the UK,2026-12-04,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,the UK,2026-12-04,,,presale,tickets,524,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-03T23:49Z,import:king
+king,King,UAE,2026-12-04,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Saudi Arabia,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Qatar,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Kuwait,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Oman,2026-12-04,,,listing,cinemas,6,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-03T23:49Z,import:king
+king,King,Oman,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Bahrain,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Australia,2026-12-04,,,listing,cinemas,21,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-03T23:49Z,import:king
+king,King,Australia,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Australia,2026-12-04,,,presale,tickets,265,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-03T23:49Z,import:king
+king,King,New Zealand,2026-12-04,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-03T23:49Z,import:king
+king,King,New Zealand,2026-12-04,,,presale,tickets,94,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-03T23:49Z,import:king
+king,King,Fiji,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Malaysia,2026-12-04,,,listing,cinemas,4,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Nepal,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Sri Lanka,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Germany,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-03T23:49Z,import:king
+king,King,Germany,2026-12-04,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Netherlands,2026-12-04,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-03T23:49Z,import:king
+king,King,Netherlands,2026-12-04,,,presale,tickets,14,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-03T23:49Z,import:king
+king,King,Ireland,2026-12-04,,,presale,tickets,63,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-03T23:49Z,import:king
+king,King,Sweden,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Norway,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-03T23:49Z,import:king
+king,King,Norway,2026-12-04,,,presale,tickets,19,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-03T23:49Z,import:king
+king,King,Denmark,2026-12-04,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-03T23:49Z,import:king
+king,King,Denmark,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
+king,King,Denmark,2026-12-04,,,presale,tickets,16,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-03T23:49Z,import:king
