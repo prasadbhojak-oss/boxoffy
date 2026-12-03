@@ -19681,3 +19681,12 @@ maatrubhumi,Maatrubhumi,India,2026-12-03,2026-12-04,,presale,tickets,62461,ticke
 maatrubhumi,Maatrubhumi,United States,2026-12-03,2026-12-04,,presale,tickets,3776,tickets,55130,Boxoffy seat count,ours,final,"Final presale count before the 4 Dec release was postponed (3 Dec); tracking ended. Includes 1,220 blocked seats.",2026-12-03T13:54Z,inbox:mb-final-20261203
 maatrubhumi,Maatrubhumi,UK,2026-12-03,2026-12-04,,presale,tickets,22,tickets,,Boxoffy seat count,ours,final,Final presale count before the 4 Dec release was postponed (3 Dec); tracking ended. ,2026-12-03T13:54Z,inbox:mb-final-20261203
 maatrubhumi,Maatrubhumi,Australia,2026-12-03,2026-12-04,,presale,tickets,182,tickets,2603,Boxoffy seat count,ours,final,Final presale count before the 4 Dec release was postponed (3 Dec); tracking ended. ,2026-12-03T13:54Z,inbox:mb-final-20261203
+ramayana,,India,2026-12-03,,29,day,nett,3.28,INR_cr,,industry figure,industry,live,"Day 29 live estimate 8:03 PM IST; Hindi 2.46, Tamil 0.45, Kannada 0.37",2026-12-03T14:44Z,inbox:ramayana-india-20261203-0850
+ramayana,,India,2026-12-03,,29,day,gross,3.87,INR_cr,,industry figure,industry,live,Day 29 live gross 8:03 PM IST,2026-12-03T14:44Z,inbox:ramayana-india-20261203-0850
+ramayana,,India,2026-12-03,,29,day,shows,6842,count,,industry figure,industry,live,"shows tracked today, 12% occupancy",2026-12-03T14:44Z,inbox:ramayana-india-20261203-0850
+ramayana,,India,2026-12-03,,29,day,occupancy,12,pct,,industry figure,industry,live,all shows tracked,2026-12-03T14:44Z,inbox:ramayana-india-20261203-0850
+ramayana,,India,2026-12-03,2026-11-05,,to_date,nett,1053.23,INR_cr,,industry figure,industry,live,28 days final + Day 29 live,2026-12-03T14:44Z,inbox:ramayana-india-20261203-0850
+ramayana,,India,2026-12-03,2026-11-05,,to_date,gross,1257.57,INR_cr,,industry figure,industry,live,28 days final + Day 29 live,2026-12-03T14:44Z,inbox:ramayana-india-20261203-0850
+ramayana,,India,2026-12-04,,30,presale,gross,1.41,INR_cr,,industry figure,industry,partial,"Day 30 advance so far, with block seats (0.89 Cr without), read 7 PM IST 3 Dec",2026-12-03T14:44Z,inbox:ramayana-india-20261203-0850
+ramayana,,India,2026-12-04,,30,presale,tickets,46605,tickets,,industry figure,industry,partial,"Day 30 advance so far (29,285 without block seats)",2026-12-03T14:44Z,inbox:ramayana-india-20261203-0850
+ramayana,,India,2026-12-04,,30,presale,shows,2730,count,,industry figure,industry,partial,"Day 30 advance so far, 8% full",2026-12-03T14:44Z,inbox:ramayana-india-20261203-0850
