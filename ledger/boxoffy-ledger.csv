@@ -19890,3 +19890,39 @@ king,King,Norway,2026-12-04,,,presale,tickets,19,tickets,,Boxoffy listing sweep,
 king,King,Denmark,2026-12-04,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-03T23:49Z,import:king
 king,King,Denmark,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-03T23:49Z,import:king
 king,King,Denmark,2026-12-04,,,presale,tickets,16,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-03T23:49Z,import:king
+king,King,Australia,2026-12-04,,,listing,cinemas,56,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-04T00:44Z,import:king
+king,King,Australia,2026-12-04,,,presale,tickets,610,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-04T00:44Z,import:king
+king,King,Germany,2026-12-04,,,listing,cinemas,4,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-04T00:44Z,import:king
+king,King,Germany,2026-12-04,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-04T00:44Z,import:king
+king,,Australia,2026-12-24,,,presale,tickets,243,tickets,,Boxoffy seat count,ours,partial,HOYTS 243 sold (38 sessions) + Event 0 sold (0 sessions); sold only,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-24,,,listing,shows,38,count,,Boxoffy seat count,ours,partial,HOYTS + Event sessions for King (Hindi),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-25,,,presale,tickets,44,tickets,,Boxoffy seat count,ours,partial,HOYTS 44 sold (39 sessions) + Event 0 sold (0 sessions); sold only,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-25,,,listing,shows,39,count,,Boxoffy seat count,ours,partial,HOYTS + Event sessions for King (Hindi),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-26,,,presale,tickets,175,tickets,,Boxoffy seat count,ours,partial,HOYTS 141 sold (42 sessions) + Event 34 sold (15 sessions); sold only,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-26,,,listing,shows,57,count,,Boxoffy seat count,ours,partial,HOYTS + Event sessions for King (Hindi),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-27,,,presale,tickets,40,tickets,,Boxoffy seat count,ours,partial,HOYTS 40 sold (42 sessions) + Event 0 sold (9 sessions); sold only,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-27,,,listing,shows,51,count,,Boxoffy seat count,ours,partial,HOYTS + Event sessions for King (Hindi),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-28,,,presale,tickets,4,tickets,,Boxoffy seat count,ours,partial,HOYTS 2 sold (42 sessions) + Event 2 sold (8 sessions); sold only,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-28,,,listing,shows,50,count,,Boxoffy seat count,ours,partial,HOYTS + Event sessions for King (Hindi),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-29,,,presale,tickets,20,tickets,,Boxoffy seat count,ours,partial,HOYTS 11 sold (41 sessions) + Event 9 sold (8 sessions); sold only,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-29,,,listing,shows,49,count,,Boxoffy seat count,ours,partial,HOYTS + Event sessions for King (Hindi),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-30,,,presale,tickets,6,tickets,,Boxoffy seat count,ours,partial,HOYTS 6 sold (42 sessions) + Event 0 sold (0 sessions); sold only,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-30,,,listing,shows,42,count,,Boxoffy seat count,ours,partial,HOYTS + Event sessions for King (Hindi),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-24,,,presale,gross,13550,AUD,8808,Boxoffy seat count,ours,partial,"all show dates; 487 HOYTS + 55 Event sold x ~A$25 (our estimate), USD at 0.65",2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Australia,2026-12-24,,,listing,cinemas,55,count,,Boxoffy seat count,ours,partial,HOYTS 40 + Event 15 with sessions,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,the UK,2026-12-24,,,listing,shows,170,count,,Boxoffy seat count,ours,partial,Cineworld 125 + Showcase 45 shows (seats not counted this run),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,the UK,2026-12-25,,,listing,shows,51,count,,Boxoffy seat count,ours,partial,Cineworld 51 + Showcase 0 shows (seats not counted this run),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,the UK,2026-12-26,,,listing,shows,164,count,,Boxoffy seat count,ours,partial,Cineworld 124 + Showcase 40 shows (seats not counted this run),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,the UK,2026-12-27,,,listing,shows,164,count,,Boxoffy seat count,ours,partial,Cineworld 124 + Showcase 40 shows (seats not counted this run),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,the UK,2026-12-28,,,listing,shows,164,count,,Boxoffy seat count,ours,partial,Cineworld 124 + Showcase 40 shows (seats not counted this run),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,the UK,2026-12-29,,,listing,shows,163,count,,Boxoffy seat count,ours,partial,Cineworld 124 + Showcase 39 shows (seats not counted this run),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,the UK,2026-12-30,,,listing,shows,164,count,,Boxoffy seat count,ours,partial,Cineworld 124 + Showcase 40 shows (seats not counted this run),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,the UK,2026-12-31,,,listing,shows,151,count,,Boxoffy seat count,ours,partial,Cineworld 123 + Showcase 28 shows (seats not counted this run),2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,the UK,2026-12-24,,,listing,cinemas,95,count,,Boxoffy seat count,ours,partial,Cineworld 79 + Showcase 16 with shows,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Germany,2026-12-24,,,listing,shows,3,count,,Boxoffy seat count,ours,partial,Filmstarts/Webedia bookable shows,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Germany,2026-12-25,,,listing,shows,3,count,,Boxoffy seat count,ours,partial,Filmstarts/Webedia bookable shows,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Germany,2026-12-26,,,listing,shows,1,count,,Boxoffy seat count,ours,partial,Filmstarts/Webedia bookable shows,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Germany,2026-12-27,,,listing,shows,2,count,,Boxoffy seat count,ours,partial,Filmstarts/Webedia bookable shows,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Germany,2026-12-28,,,listing,shows,1,count,,Boxoffy seat count,ours,partial,Filmstarts/Webedia bookable shows,2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Germany,2026-12-24,,,listing,cinemas,4,count,,Boxoffy seat count,ours,partial,"Kassel, Langerringen, Wiesbaden, Karlsruhe bookable; Duesseldorf listed",2026-12-04T00:44Z,inbox:king-presales-20261203-1802
+king,,Italy,2026-12-24,,,listing,cinemas,0,count,,Boxoffy seat count,ours,partial,"not listed on ComingSoon.it, MYmovies or web search",2026-12-04T00:44Z,inbox:king-presales-20261203-1802
