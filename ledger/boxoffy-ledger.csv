@@ -20377,3 +20377,8 @@ ramayana,Ramayana: Part 1,North America,2026-12-03,,29,day,gross,38000,USD,,"The
 ramayana,Ramayana: Part 1,North America,2026-12-04,2026-11-04,,to_date,gross,31689000,USD,,"Ramayana tracker · to Fri 4 Dec · published to Thu 3 Dec (The Numbers) + Fri so far, our ",industry,final,,2026-12-04T21:59Z,import:ramayana
 ramayana,Ramayana: Part 1,North America,2026-12-04,,30,day,gross,33000,USD,,"The Numbers actuals (tracker chart, rounded)",official,partial,Fri Day 30 so far,2026-12-04T21:59Z,import:ramayana
 ramayana,Ramayana,Argentina,2026-12-04,,,day,tickets,0,tickets,,Boxoffy Cinemark Hoyts AR seat read,ours,partial,Cinemark only; no Ramayana sessions or cinemas listed at 3:24 PM CT (run ended),2026-12-04T21:59Z,claude
+king,King,Canada,2026-12-04,,,presale,tickets,372,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-04T22:59Z,import:king
+king,King,the UK,2026-12-04,,,presale,tickets,9776,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-04T22:59Z,import:king
+king,King,Australia,2026-12-04,,,presale,tickets,941,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-04T22:59Z,import:king
+avengers-doomsday,Avengers: Doomsday,Spain,2026-12-04,2026-12-17,,presale,tickets,24037,tickets,,Boxoffy seat count,ours,live,"Ocine only, 430 shows 17-18 Dec at 27 cinemas; Grok 4 Dec 2:00 PM CT batch, READ rows only; up 588 on last published; floor",2026-12-04T22:59Z,inbox:doomsday-20261204-1630
+avengers-doomsday,Avengers: Doomsday,UK,2026-12-04,2026-12-18,,presale,tickets,147288,tickets,,Boxoffy seat count,ours,live,"Showcase only, 3,875 shows 16-31 Dec at 16 cinemas; Grok 4 Dec 2:00 PM CT re-read of 80 busiest shows, READ rows only; up 104 on last published; floor",2026-12-04T22:59Z,inbox:doomsday-20261204-1630
