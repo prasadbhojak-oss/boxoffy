@@ -20519,3 +20519,8 @@ king,King,Canada,2026-12-05,,,listing,cinemas,28,count,,Boxoffy listing sweep,ou
 king,King,Canada,2026-12-05,,,presale,tickets,720,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-05T03:59Z,import:king
 king,King,the UK,2026-12-05,,,presale,tickets,9896,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-05T03:59Z,import:king
 ramayana,Ramayana,Argentina,2026-12-04,,,day,tickets,0,tickets,,Boxoffy Cinemark Hoyts AR seat read,ours,partial,Cinemark only; no Ramayana cinemas or shows listed (read Fri 4 Dec 9:19 PM CT),2026-12-05T03:59Z,claude
+king,King,United States,2026-12-05,,,listing,cinemas,183,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-05T04:59Z,import:king
+king,King,United States,2026-12-05,,,presale,tickets,2100,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-05T04:59Z,import:king
+king,King,the UK,2026-12-05,,,presale,tickets,9928,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-05T04:59Z,import:king
+avengers-doomsday,Avengers: Doomsday,South Korea,2026-12-05,2026-12-16,,presale,tickets,413111,tickets,,KOBIS real-time reservation chart (kobis.or.kr),official,live,"Query time 2026/12/05 13:11 KST; #1, 51.9% presale share; read directly",2026-12-05T04:59Z,inbox:doomsday-20261204-2230
+avengers-doomsday,Avengers: Doomsday,Switzerland,2026-12-04,2026-12-16,,presale,tickets,12104,tickets,,Boxoffy seat count,ours,live,"471 seat maps read, all dates from 16 Dec; Grok 4 Dec 10:00 PM CT batch, READ rows only; up 59 on last published; floor",2026-12-05T04:59Z,inbox:doomsday-20261204-2230
