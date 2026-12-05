@@ -20513,3 +20513,9 @@ avengers-doomsday,Avengers: Doomsday,Paraguay,2026-12-04,2026-12-16,,presale,tic
 avengers-doomsday,Avengers: Doomsday,Costa Rica,2026-12-04,2026-12-16,,presale,tickets,3171,tickets,,Boxoffy seat count,ours,live,"151 seat maps read, all dates from 16 Dec; Grok 4 Dec 6:00 PM CT batch, READ rows only; up 40 on last published; floor",2026-12-05T01:59Z,inbox:doomsday-20261204-1925
 avengers-doomsday,Avengers: Doomsday,Uruguay,2026-12-04,2026-12-16,,presale,tickets,2409,tickets,,Boxoffy seat count,ours,live,"114 seat maps read, all dates from 16 Dec; Grok 4 Dec 6:00 PM CT batch, READ rows only; up 94 on last published; floor",2026-12-05T01:59Z,inbox:doomsday-20261204-1925
 king,King,United States,2026-12-05,,,listing,cinemas,150,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-05T02:59Z,import:king
+king,King,United States,2026-12-05,,,listing,cinemas,181,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-05T03:59Z,import:king
+king,King,United States,2026-12-05,,,presale,tickets,1959,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-05T03:59Z,import:king
+king,King,Canada,2026-12-05,,,listing,cinemas,28,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-05T03:59Z,import:king
+king,King,Canada,2026-12-05,,,presale,tickets,720,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-05T03:59Z,import:king
+king,King,the UK,2026-12-05,,,presale,tickets,9896,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-05T03:59Z,import:king
+ramayana,Ramayana,Argentina,2026-12-04,,,day,tickets,0,tickets,,Boxoffy Cinemark Hoyts AR seat read,ours,partial,Cinemark only; no Ramayana cinemas or shows listed (read Fri 4 Dec 9:19 PM CT),2026-12-05T03:59Z,claude
