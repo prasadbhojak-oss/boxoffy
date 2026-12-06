@@ -21597,3 +21597,6 @@ ramayana,,India,2026-12-06,2026-11-05,,to_date,nett,1072.45,INR_cr,,industry fig
 ramayana,,India,2026-12-06,2026-11-05,,to_date,gross,1280.45,INR_cr,,industry figure,industry,estimate,32 days,2026-12-06T20:14Z,inbox:ramayana-india-20261206-1350
 ramayana,,India,2026-12-07,,33,presale,gross,1.43,INR_cr,,industry figure,industry,partial,"Mon advance with block seats as of 12:00 AM IST 7 Dec; 0.9137 Cr without; 57,123 tickets; 3,696 shows; 8% full",2026-12-06T20:14Z,inbox:ramayana-india-20261206-1350
 ramayana,,India,2026-12-07,,33,presale,tickets,57123,tickets,,industry figure,industry,partial,Mon advance as of 12:00 AM IST 7 Dec,2026-12-06T20:14Z,inbox:ramayana-india-20261206-1350
+king,King,Canada,2026-12-06,,,presale,tickets,2389,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-06T21:14Z,import:king
+king,King,Japan,2026-12-06,,,presale,tickets,91,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-06T21:14Z,import:king
+ramayana,Ramayana,Argentina,2026-12-06,,,day,tickets,0,tickets,,Boxoffy Cinemark Hoyts AR seat read,ours,partial,Cinemark only; no Ramayana sessions or cinemas listed at Cinemark Hoyts (read 2:19 PM CT),2026-12-06T21:14Z,claude
