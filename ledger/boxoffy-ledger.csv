@@ -21390,3 +21390,18 @@ train,Train,Worldwide,2026-12-05,,,to_date,gross,4.61,INR_cr,500000,Boxoffy Indi
 makkal-kaavalan,Makkal Kaavalan,Worldwide,2026-12-05,,,to_date,gross,3.06,INR_cr,300000,Boxoffy India board (industry figure),industry,final,,2026-12-06T14:39Z,import:board
 aakasamlo-oka-tara,Aakasamlo Oka Tara,Worldwide,2026-12-05,,,to_date,gross,72.57,INR_cr,7600000,Boxoffy India board (industry figure),industry,final,,2026-12-06T14:39Z,import:board
 hail-mary,Hail Mary,Worldwide,2026-12-05,,,to_date,gross,12.64,INR_cr,1300000,Boxoffy India board (industry figure),industry,final,,2026-12-06T14:39Z,import:board
+ramayana,Ramayana: Part 1,India,2026-12-06,2026-11-05,,to_date,nett,1070.55,INR_cr,,Ramayana tracker · to Sun 6 Dec · Sony to 1 Dec + Wed–Sat + Sun live,studio,final,,2026-12-06T15:39Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-12-06,,32,day,nett,6.65,INR_cr,,Ramayana tracker · to Sun 6 Dec · Sony to 1 Dec + Wed–Sat + Sun live,industry,final,Sun Day 32 live,2026-12-06T15:39Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-12-06,2026-11-04,,to_date,gross,31949700,USD,,Ramayana tracker · to Sun 6 Dec · published to Fri 4 Dec + Sat trade + Sun our count,industry,final,,2026-12-06T15:39Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-12-06,,32,day,gross,56200,USD,,"The Numbers actuals (tracker chart, rounded)",official,partial,Sun Day 32 · presales so far,2026-12-06T15:39Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-12-06,2026-11-05,,to_date,gross,6757800,USD,,Ramayana tracker · to Sun 6 Dec · Sony $6.7M to Tue 1 Dec (Deadline) + our count since,studio,final,,2026-12-06T15:39Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-15,,11,day,gross,16310,USD,,Ramayana tracker · to Sun 6 Dec · Sony $6.7M to Tue 1 Dec (Deadline) + our count since,industry,partial,"Sun 6 Dec booked so far · 1,572 tickets, our count",2026-12-06T15:39Z,import:ramayana
+ramayana,,India,2026-12-06,,32,day,nett,6.65,INR_cr,,industry figure,industry,live,"live estimate 8:03 PM IST; Hindi 5.07, Tamil 0.82, Kannada 0.76",2026-12-06T15:39Z,inbox:ramayana-india-20261206-0845
+ramayana,,India,2026-12-06,,32,day,gross,7.85,INR_cr,,industry figure,industry,live,live estimate 8:03 PM IST,2026-12-06T15:39Z,inbox:ramayana-india-20261206-0845
+ramayana,,India,2026-12-06,,32,day,shows,3142,count,,industry figure,industry,live,shows tracked today,2026-12-06T15:39Z,inbox:ramayana-india-20261206-0845
+ramayana,,India,2026-12-06,,32,day,occupancy,48,pct,,industry figure,industry,live,"all shows tracked, 8:03 PM IST",2026-12-06T15:39Z,inbox:ramayana-india-20261206-0845
+ramayana,,India,2026-12-06,2026-11-05,,to_date,nett,1070.55,INR_cr,,industry figure,industry,live,32 days incl. Sun live,2026-12-06T15:39Z,inbox:ramayana-india-20261206-0845
+ramayana,,India,2026-12-06,2026-11-05,,to_date,gross,1278.15,INR_cr,,industry figure,industry,live,32 days incl. Sun live,2026-12-06T15:39Z,inbox:ramayana-india-20261206-0845
+ramayana,,India,2026-12-07,,33,presale,gross,1.37,INR_cr,,industry figure,industry,partial,"advance so far with block seats (0.868 Cr without), 7:00 PM IST 6 Dec",2026-12-06T15:39Z,inbox:ramayana-india-20261206-0845
+ramayana,,India,2026-12-07,,33,presale,tickets,53877,tickets,,industry figure,industry,partial,"with block seats (34,783 without)",2026-12-06T15:39Z,inbox:ramayana-india-20261206-0845
+ramayana,,India,2026-12-07,,33,presale,shows,3308,count,,industry figure,industry,partial,8% full,2026-12-06T15:39Z,inbox:ramayana-india-20261206-0845
