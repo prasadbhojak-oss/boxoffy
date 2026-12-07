@@ -21672,3 +21672,11 @@ king,King,Norway,2026-12-07,,,presale,tickets,31,tickets,,Boxoffy listing sweep,
 king,King,Denmark,2026-12-07,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-07T00:44Z,import:king
 king,King,Denmark,2026-12-07,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-07T00:44Z,import:king
 king,King,Denmark,2026-12-07,,,presale,tickets,20,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-07T00:44Z,import:king
+king,King,United States,2026-12-07,,,presale,tickets,3768,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-07T03:11Z,import:king
+king,King,Canada,2026-12-07,,,presale,tickets,2754,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-07T03:11Z,import:king
+king,King,Bahrain,2026-12-07,,,listing,cinemas,4,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-07T03:11Z,import:king
+king,King,Germany,2026-12-07,,,presale,tickets,6,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-07T03:11Z,import:king
+avengers-doomsday,,Australia,2026-12-17,,,presale,tickets,23223,tickets,,Boxoffy seat count,ours,partial,"Event Cinemas seat count read 6 Dec 7:12 PM CT, 1,379 sessions at 46 cinemas (floor; HOYTS/Village not counted)",2026-12-07T01:48:46Z,claude doomsday presales 6 Dec 7:08 PM CT run
+avengers-doomsday,,Australia,2026-12-18,,,presale,tickets,13387,tickets,,Boxoffy seat count,ours,partial,"Event Cinemas seat count read 6 Dec 7:12 PM CT, 1,379 sessions at 46 cinemas (floor; HOYTS/Village not counted)",2026-12-07T01:48:46Z,claude doomsday presales 6 Dec 7:08 PM CT run
+avengers-doomsday,,India,2026-12-17,,,presale,tickets,484635,tickets,,Boxoffy seat count (District),ours,partial,"District seat count, opening day Thu 17 Dec, 5,119 shows at 641 cinemas in 116 cities, gross Rs 30.64 Cr, read 6 Dec 7:12 PM CT",2026-12-07T01:48:46Z,claude doomsday presales 6 Dec 7:08 PM CT run
+avengers-doomsday,,the US,2026-12-17,,,presale,tickets,1788188,tickets,,Boxoffy seat count,ours,partial,"Thu 17 Dec read finished 6 Dec ~7:45 PM CT: 26,223 of 34,254 showtimes read (76.6%; 7,978 seat maps failed), 2,503 sites, 48.8% full; below the 3 Dec full read 1,807,826 which stays the headline",2026-12-07T01:48:46Z,claude doomsday presales 6 Dec 7:08 PM CT run
