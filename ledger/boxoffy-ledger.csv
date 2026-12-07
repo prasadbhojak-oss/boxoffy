@@ -21820,3 +21820,11 @@ king,King,United States,2026-12-07,,,presale,tickets,4493,tickets,,Boxoffy listi
 king,King,Oman,2026-12-07,,,presale,tickets,302,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-07T08:14Z,import:king
 king,King,Bahrain,2026-12-07,,,presale,tickets,6,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-07T08:14Z,import:king
 avengers-doomsday,,India,2026-12-17,,,presale,tickets,489861,tickets,,Boxoffy seat count (District),ours,partial,"District seat count, opening day Thu 17 Dec, 5,149 shows at 644 cinemas in 119 cities, gross Rs 30.98 Cr, 40.8% full, 269 sold out, read 7 Dec 1:10 AM CT",2026-12-07T07:22:00Z,claude doomsday presales 7 Dec 1:10 AM CT run
+ramayana,Ramayana: Part 1,India,2026-12-07,,33,day,nett,0.73,INR_cr,,Ramayana tracker · to Sun 6 Dec + Mon so far · Sony to 1 Dec + industry figure,industry,final,Mon Day 33 live,2026-12-07T09:44Z,import:ramayana
+ramayana,,India,2026-12-07,,33,day,nett,0.73,INR_cr,,industry figure,industry,live,"Day 33 live estimate 3:03 PM IST; Hindi 0.55, Kannada 0.09, Tamil 0.09",2026-12-07T09:44Z,inbox:ramayana-india-20261207-0345
+ramayana,,India,2026-12-07,,33,day,gross,0.86,INR_cr,,industry figure,industry,live,Day 33 live estimate 3:03 PM IST,2026-12-07T09:44Z,inbox:ramayana-india-20261207-0345
+ramayana,,India,2026-12-07,,33,day,shows,1699,count,,industry figure,industry,live,"shows tracked for live estimate, 3:03 PM IST",2026-12-07T09:44Z,inbox:ramayana-india-20261207-0345
+ramayana,,India,2026-12-07,,33,day,occupancy,12,pct,,industry figure,industry,live,"occupancy today, all shows tracked (1,909), 3:03 PM IST",2026-12-07T09:44Z,inbox:ramayana-india-20261207-0345
+ramayana,,India,2026-12-08,,34,presale,gross,1.34,INR_cr,,industry figure,industry,partial,"Day 34 advance, with block seats (0.9562 without), open, 2:00 PM IST",2026-12-07T09:44Z,inbox:ramayana-india-20261207-0345
+ramayana,,India,2026-12-08,,34,presale,tickets,65675,tickets,,industry figure,industry,partial,"Day 34 advance tickets with block seats (46,411 without)",2026-12-07T09:44Z,inbox:ramayana-india-20261207-0345
+ramayana,,India,2026-12-08,,34,presale,shows,3387,count,,industry figure,industry,partial,"Day 34 advance shows, occupancy 10%",2026-12-07T09:44Z,inbox:ramayana-india-20261207-0345
