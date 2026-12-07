@@ -22161,3 +22161,16 @@ ramayana,,India,2026-12-07,2026-11-05,,to_date,gross,1283.36,INR_cr,,industry fi
 ramayana,,India,2026-12-08,,34,presale,gross,1.56,INR_cr,,industry figure,industry,partial,"Tue advance with block seats, 8 Dec 12:00 AM IST snapshot; 1.15 Cr without; open",2026-12-07T19:44Z,inbox:ramayana-india-20261207-1342
 ramayana,,India,2026-12-08,,34,presale,tickets,77092,tickets,,industry figure,industry,partial,"Tue advance tickets with block seats; 3,757 shows; 10% occupancy",2026-12-07T19:44Z,inbox:ramayana-india-20261207-1342
 ramayana,,India,2026-12-09,,35,presale,gross,1.2,INR_cr,,industry figure,industry,partial,Wed advance with block seats; open,2026-12-07T19:44Z,inbox:ramayana-india-20261207-1342
+ramayana,Ramayana: Part 1,Worldwide,2026-12-06,,,to_date,gross,1931,INR_cr,205400000,Boxoffy India board (industry figure),industry,final,,2026-12-07T20:14Z,import:board
+ramayana,Ramayana: Part 1,the UK,2026-12-06,2026-11-05,,to_date,gross,6940000,USD,,"Ramayana tracker · to Sun 6 Dec · UK & Ireland, published weekend + our count Mon",industry,final,,2026-12-07T20:14Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-05,,1,day,gross,2840000,USD,,"Ramayana tracker · to Sun 6 Dec · UK & Ireland, published weekend + our count Mon",industry,final,Wk 1 5–8 Nov · £2.2M official,2026-12-07T20:14Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-06,,2,day,gross,2580000,USD,,"Ramayana tracker · to Sun 6 Dec · UK & Ireland, published weekend + our count Mon",industry,final,Wk 2 9–15 Nov · official,2026-12-07T20:14Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-07,,3,day,gross,770000,USD,,"Ramayana tracker · to Sun 6 Dec · UK & Ireland, published weekend + our count Mon",industry,final,Wk 3 16–22 Nov · official,2026-12-07T20:14Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-08,,4,day,gross,476400,USD,,"Ramayana tracker · to Sun 6 Dec · UK & Ireland, published weekend + our count Mon",studio,final,Wk 4 23–29 Nov · Sony total to 1 Dec less other weeks,2026-12-07T20:14Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-09,,5,day,gross,58500,USD,,"Ramayana tracker · to Sun 6 Dec · UK & Ireland, published weekend + our count Mon",industry,final,"Wk 5 30 Nov–3 Dec · Mon–Thu 5,613 tickets, our count",2026-12-07T20:14Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-10,,6,day,gross,184250,USD,,"Ramayana tracker · to Sun 6 Dec · UK & Ireland, published weekend + our count Mon",industry,final,Wknd 4–6 Dec · £146K published (Screen Daily),2026-12-07T20:14Z,import:ramayana
+ramayana,Ramayana: Part 1,the UK,2026-11-16,,12,day,gross,5910,USD,,"Ramayana tracker · to Sun 6 Dec · UK & Ireland, published weekend + our count Mon",industry,partial,"Mon 7 Dec so far · 570 tickets, our count",2026-12-07T20:14Z,import:ramayana
+king,King,United States,2026-12-07,,,presale,tickets,4840,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-07T20:14Z,import:king
+king,King,Canada,2026-12-07,,,presale,tickets,3067,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-07T20:14Z,import:king
+king,King,Oman,2026-12-07,,,presale,tickets,415,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-07T20:14Z,import:king
+king,King,Japan,2026-12-07,,,presale,tickets,102,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-07T20:14Z,import:king
