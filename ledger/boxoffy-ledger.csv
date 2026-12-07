@@ -22092,3 +22092,13 @@ train,Train,India,2026-12-06,,3,day,rank,7,rank,,Boxoffy India board,ours,final,
 makkal-kaavalan,Makkal Kaavalan,India,2026-12-06,,3,day,rank,8,rank,,Boxoffy India board,ours,final,"rank on homepage India board, by day nett",2026-12-07T14:14Z,inbox:india-board-20261207-0750
 aakasamlo-oka-tara,Aakasamlo Oka Tara,India,2026-12-06,,17,day,rank,9,rank,,Boxoffy India board,ours,final,"rank on homepage India board, by day nett",2026-12-07T14:14Z,inbox:india-board-20261207-0750
 sadhak-bamakhyapa,Sadhak Bamakhyapa,India,2026-12-06,,17,day,rank,10,rank,,Boxoffy India board,ours,final,"rank on homepage India board, by day nett",2026-12-07T14:14Z,inbox:india-board-20261207-0750
+ramayana,Ramayana: Part 1,India,2026-12-07,,33,day,nett,1.57,INR_cr,,Ramayana tracker · to Sun 6 Dec + Mon so far · Sony to 1 Dec + industry figure,industry,final,Mon Day 33 live,2026-12-07T14:44Z,import:ramayana
+ramayana,,India,2026-12-07,,33,day,nett,1.57,INR_cr,,industry figure,industry,live,"live estimate 8:03 PM IST; Hindi 1.17, Tamil 0.22, Kannada 0.18",2026-12-07T14:44Z,inbox:ramayana-india-20261207-0845
+ramayana,,India,2026-12-07,,33,day,gross,1.85,INR_cr,,industry figure,industry,live,live estimate 8:03 PM IST,2026-12-07T14:44Z,inbox:ramayana-india-20261207-0845
+ramayana,,India,2026-12-07,,33,day,shows,3237,count,,industry figure,industry,live,"shows tracked today; 2,795 in live estimate",2026-12-07T14:44Z,inbox:ramayana-india-20261207-0845
+ramayana,,India,2026-12-07,,33,day,occupancy,15,pct,,industry figure,industry,live,"all shows tracked, 8:03 PM IST",2026-12-07T14:44Z,inbox:ramayana-india-20261207-0845
+ramayana,,India,2026-12-08,,34,presale,gross,1.52,INR_cr,,industry figure,industry,partial,advance with block seats as of 7 Dec 7 PM IST; 1.12 Cr without,2026-12-07T14:44Z,inbox:ramayana-india-20261207-0845
+ramayana,,India,2026-12-08,,34,presale,tickets,74869,tickets,,industry figure,industry,partial,"3,590 shows, 10% occupancy",2026-12-07T14:44Z,inbox:ramayana-india-20261207-0845
+ramayana,,India,2026-12-09,,35,presale,gross,1.17,INR_cr,,industry figure,industry,partial,advance with block seats as of 7 Dec 7 PM IST,2026-12-07T14:44Z,inbox:ramayana-india-20261207-0845
+ramayana,,India,2026-12-07,2026-11-05,,to_date,nett,1074.02,INR_cr,,industry figure,industry,live,33 days incl. Mon live,2026-12-07T14:44Z,inbox:ramayana-india-20261207-0845
+ramayana,,India,2026-12-07,2026-11-05,,to_date,gross,1282.3,INR_cr,,industry figure,industry,live,33 days incl. Mon live,2026-12-07T14:44Z,inbox:ramayana-india-20261207-0845
