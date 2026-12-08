@@ -22808,3 +22808,15 @@ king-of-salangpur,King of Salangpur,India,2026-12-07,,,to_date,nett,5.66,INR_cr,
 gunmaaster-g9,Gunmaaster G9,India,2026-12-07,,11,day,nett,0.24,INR_cr,,Sacnilk day-wise (industry figure),industry,final,"Day 11, Mon 7 Dec; off top 10",2026-12-08T14:29Z,inbox:india-board-20261208-0800
 gunmaaster-g9,Gunmaaster G9,India,2026-12-07,2026-12-04,,week,nett,1.59,INR_cr,,Sacnilk day-wise (industry figure),industry,partial,week 2 so far Days 8-11,2026-12-08T14:29Z,inbox:india-board-20261208-0800
 gunmaaster-g9,Gunmaaster G9,India,2026-12-07,,,to_date,nett,22.34,INR_cr,,Sacnilk day-wise (industry figure),industry,final,"India nett to Mon 7 Dec, 11 days",2026-12-08T14:29Z,inbox:india-board-20261208-0800
+ramayana,Ramayana: Part 1,Worldwide,2026-12-07,,,to_date,gross,1939,INR_cr,205700000,Boxoffy India board (industry figure),industry,final,,2026-12-08T14:54Z,import:board
+ramayana,Ramayana: Part 1,India,2026-12-07,2026-11-05,,to_date,nett,1302.46,INR_cr,,Ramayana tracker · Industry figure to Mon 7 Dec · Sony actuals to Sun 6 Dec · Tue live,studio,final,,2026-12-08T14:54Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-12-08,,34,day,nett,2.35,INR_cr,,Ramayana tracker · Industry figure to Mon 7 Dec · Sony actuals to Sun 6 Dec · Tue live,industry,final,Tue Day 34 live,2026-12-08T14:54Z,import:ramayana
+ramayana,,India,2026-12-08,,34,day,nett,2.35,INR_cr,,industry figure,industry,live,"live estimate 8:03 PM IST; Hindi 1.96, Kannada 0.20, Tamil 0.19",2026-12-08T14:54Z,inbox:ramayana-india-20261208-0845
+ramayana,,India,2026-12-08,,34,day,gross,2.77,INR_cr,,industry figure,industry,live,live estimate 8:03 PM IST,2026-12-08T14:54Z,inbox:ramayana-india-20261208-0845
+ramayana,,India,2026-12-08,,34,day,shows,3256,count,,industry figure,industry,live,"shows tracked today, 8:03 PM IST",2026-12-08T14:54Z,inbox:ramayana-india-20261208-0845
+ramayana,,India,2026-12-08,,34,day,occupancy,23,pct,,industry figure,industry,live,"all shows tracked, 8:03 PM IST",2026-12-08T14:54Z,inbox:ramayana-india-20261208-0845
+ramayana,,India,2026-12-08,2026-11-05,,to_date,nett,1077.25,INR_cr,,industry figure,industry,live,34 days incl. Tue live,2026-12-08T14:54Z,inbox:ramayana-india-20261208-0845
+ramayana,,India,2026-12-08,2026-11-05,,to_date,gross,1286.13,INR_cr,,industry figure,industry,live,34 days incl. Tue live,2026-12-08T14:54Z,inbox:ramayana-india-20261208-0845
+ramayana,,India,2026-12-09,,35,presale,gross,1.44,INR_cr,,industry figure,industry,partial,"advance with block seats (Rs 90.52 lakh without), 7:00 PM IST snapshot, open",2026-12-08T14:54Z,inbox:ramayana-india-20261208-0845
+ramayana,,India,2026-12-09,,35,presale,tickets,55856,tickets,,industry figure,industry,partial,"with block seats (35,162 without), 3,571 shows, 8% full",2026-12-08T14:54Z,inbox:ramayana-india-20261208-0845
+ramayana,,India,2026-12-10,,36,presale,gross,0.5949,INR_cr,,industry figure,industry,partial,"advance with block seats, 2,005 shows, 27,551 tickets, open",2026-12-08T14:54Z,inbox:ramayana-india-20261208-0845
