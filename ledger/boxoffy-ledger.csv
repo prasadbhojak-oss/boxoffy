@@ -22876,3 +22876,25 @@ ramayana,Ramayana: Part 1,North America,2026-12-08,2026-11-04,,to_date,gross,320
 ramayana,Ramayana: Part 1,North America,2026-12-07,,33,day,gross,24000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Mon Day 33 · The Numbers,2026-12-08T22:29Z,import:ramayana
 king,King,the UK,2026-12-08,,,presale,tickets,19474,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-08T22:29Z,import:king
 king,King,Japan,2026-12-08,,,presale,tickets,129,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-08T22:29Z,import:king
+king,King,the UK,2026-12-08,,,listing,cinemas,142,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-08T23:29Z,import:king
+king,King,the UK,2026-12-08,,,presale,tickets,20171,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-08T23:29Z,import:king
+king,King,Germany,2026-12-08,,,listing,cinemas,18,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-08T23:29Z,import:king
+king,,the UK,2026-12-24,,,presale,tickets,3015,tickets,,Boxoffy seat count,ours,partial,"Cineworld + Showcase seats taken incl. blocked seats, read 4:16-4:50 PM CT 8 Dec; Vue/Odeon not re-read",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,the UK,2026-12-25,,,presale,tickets,532,tickets,,Boxoffy seat count,ours,partial,"Cineworld + Showcase seats taken incl. blocked seats, read 4:16-4:50 PM CT 8 Dec; Vue/Odeon not re-read",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,the UK,2026-12-26,,,presale,tickets,1846,tickets,,Boxoffy seat count,ours,partial,"Cineworld + Showcase seats taken incl. blocked seats, read 4:16-4:50 PM CT 8 Dec; Vue/Odeon not re-read",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,the UK,2026-12-27,,,presale,tickets,1684,tickets,,Boxoffy seat count,ours,partial,"Cineworld + Showcase seats taken incl. blocked seats, read 4:16-4:50 PM CT 8 Dec; Vue/Odeon not re-read",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,the UK,2026-12-28,,,presale,tickets,1672,tickets,,Boxoffy seat count,ours,partial,"Cineworld + Showcase seats taken incl. blocked seats, read 4:16-4:50 PM CT 8 Dec; Vue/Odeon not re-read",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,the UK,2026-12-29,,,presale,tickets,1571,tickets,,Boxoffy seat count,ours,partial,"Cineworld + Showcase seats taken incl. blocked seats, read 4:16-4:50 PM CT 8 Dec; Vue/Odeon not re-read",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,the UK,2026-12-30,,,presale,tickets,1525,tickets,,Boxoffy seat count,ours,partial,"Cineworld + Showcase seats taken incl. blocked seats, read 4:16-4:50 PM CT 8 Dec; Vue/Odeon not re-read",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,the UK,2026-12-31,,,presale,tickets,1578,tickets,,Boxoffy seat count,ours,partial,"Cineworld + Showcase seats taken incl. blocked seats, read 4:16-4:50 PM CT 8 Dec; Vue/Odeon not re-read",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,Australia,2026-12-26,,,presale,tickets,87,tickets,,Boxoffy seat count,ours,partial,"Event Cinemas only, sold seats, read 4:54 PM CT 8 Dec; HOYTS refused (403)",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,Australia,2026-12-27,,,presale,tickets,7,tickets,,Boxoffy seat count,ours,partial,"Event Cinemas only, sold seats, read 4:54 PM CT 8 Dec; HOYTS refused (403)",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,Australia,2026-12-28,,,presale,tickets,1,tickets,,Boxoffy seat count,ours,partial,"Event Cinemas only, sold seats, read 4:54 PM CT 8 Dec; HOYTS refused (403)",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,Australia,2026-12-29,,,presale,tickets,26,tickets,,Boxoffy seat count,ours,partial,"Event Cinemas only, sold seats, read 4:54 PM CT 8 Dec; HOYTS refused (403)",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,the UK,2026-12-08,,,listing,shows,1878,count,,Boxoffy listings read,ours,partial,"tracker total; Cineworld 900 + Showcase 272 read today, Piccadilly 5",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,the UK,2026-12-08,,,listing,cinemas,239,count,,Boxoffy listings read,ours,partial,,2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,Australia,2026-12-08,,,listing,shows,375,count,,Boxoffy listings read,ours,partial,unchanged; HOYTS not re-read,2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,Australia,2026-12-08,,,listing,cinemas,64,count,,Boxoffy listings read,ours,partial,,2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,Germany,2026-12-08,,,listing,shows,28,count,,Boxoffy listings read,ours,partial,"Filmstarts 4:49 PM CT 8 Dec, 24-30 Dec",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,Germany,2026-12-08,,,listing,cinemas,18,count,,Boxoffy listings read,ours,partial,"Filmstarts, 16 cities",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
+king,,Italy,2026-12-08,,,listing,shows,0,count,,Boxoffy listings read,ours,partial,"not listed on MYmovies or ComingSoon.it, 8 Dec 4:25 PM CT",2026-12-08T23:29Z,inbox:king-presales-20261208-1700
