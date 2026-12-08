@@ -22462,3 +22462,14 @@ ramayana,Ramayana: Part 1,India,2026-12-06,,32,day,nett,8.55,INR_cr,,Ramayana tr
 ramayana,Ramayana: Part 1,India,2026-12-07,,33,day,nett,2.45,INR_cr,,Ramayana tracker · Industry figure to Mon 7 Dec · Sony actuals to Sun 6 Dec + Mon day fig,industry,final,Mon Day 33 live,2026-12-08T03:22Z,import:ramayana
 king,King,Australia,2026-12-08,,,presale,tickets,3717,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-08T03:22Z,import:king
 king,King,Netherlands,2026-12-08,,,presale,tickets,53,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-08T03:22Z,import:king
+king,King,United States,2026-12-08,,,presale,tickets,5250,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-08T04:29Z,import:king
+king,King,Canada,2026-12-08,,,presale,tickets,3475,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-08T04:29Z,import:king
+king,King,the UK,2026-12-08,,,listing,cinemas,140,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-08T04:29Z,import:king
+king,King,the UK,2026-12-08,,,presale,tickets,12429,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-08T04:29Z,import:king
+king,King,UAE,2026-12-08,,,listing,cinemas,6,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-08T04:29Z,import:king
+king,King,New Zealand,2026-12-08,,,presale,tickets,682,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-08T04:29Z,import:king
+king,King,South Africa,2026-12-08,,,listing,cinemas,5,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-08T04:29Z,import:king
+king,King,Ireland,2026-12-08,,,presale,tickets,153,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-08T04:29Z,import:king
+avengers-doomsday,Avengers: Doomsday,South Korea,2026-12-16,,,presale,tickets,676051,tickets,,KOBIS real-time reservation chart (read directly),official,partial,"As of 1:09 PM KST Tue 8 Dec (10:09 PM CT Mon 7 Dec): 676,051 pre-sold, 62.8% share, #1; Dune: Part Three 262,598 (24.4%). Up 4,026 on the 11:21 AM KST read.",2026-12-08T04:18:00Z,claude doomsday 3-hourly 10 PM CT run
+avengers-doomsday,Avengers: Doomsday,India,2026-12-17,,,presale,tickets,519529,tickets,,Boxoffy District seat count (district_sweep.py),ours,partial,"Thu 17 Dec, read 7 Dec 10:11 PM CT: 5,332 shows at 664 cinemas, 290 sold out, 41.8% full; up 1,808 on the 7:09 PM CT read. District only.",2026-12-08T04:18:00Z,claude doomsday 3-hourly 10 PM CT run
+ramayana,Ramayana,Argentina,2026-12-07,,,day,tickets,0,tickets,,Boxoffy Cinemark Hoyts AR seat read,ours,partial,Cinemark only; no Ramayana shows listed at Cinemark Hoyts AR (re-checked 9:27 PM CT),2026-12-08T04:29Z,claude
