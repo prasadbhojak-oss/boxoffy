@@ -173,6 +173,10 @@
       "destination": "/eetha.html"
     },
     {
+      "source": "/dune",
+      "destination": "/dune.html"
+    },
+    {
       "source": "/film/:slug",
       "destination": "/api/film?slug=:slug"
     },
@@ -187,6 +191,10 @@
     {
       "source": "/films/:a/:b",
       "destination": "/api/film?a=:a&b=:b"
+    },
+    {
+      "source": "/mcp",
+      "destination": "/api/mcp"
     },
     {
       "source": "/((?!.*\\.html$|.*\\.xml$|.*\\.txt$|.*\\.json$|.*\\.js$|.*\\.css$|.*\\.png$|.*\\.jpg$|.*\\.ico$|.*\\.svg$|.*\\.webp$|.*\\.woff2?$|.*\\.ttf$).*)",
@@ -257,6 +265,10 @@
   "functions": {
     "api/film.js": {
       "includeFiles": "{data/film-pages.json,public/data/search-films.json}"
+    },
+    "api/mcp.js": {
+      "includeFiles": "{data/mcp-films.json,public/ramayana-live-data.json}",
+      "memory": 1024
     }
   }
 }

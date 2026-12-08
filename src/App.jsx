@@ -2573,18 +2573,18 @@ const INDIA_DAILY = {
   ],
 };
 const INDIA_WEEKLY = {
-  range: "Fri 27 Nov – Thu 3 Dec 2026 · running, to Sun 29",
+  range: "Fri 4 Dec – Thu 10 Dec 2026 · running, to Mon 7",
   rows: [
-    { title:"Ramayana: Part 1", lang:"Hindi + 4 dubs", wk:4, week:40.6, total:1032.7, note:"Day 25; fourth weekend ₹40.60 Cr, Sunday up 19%" },
-    { title:"Yeh Prem Mol Liya", lang:"Hindi", wk:1, week:14.65, total:14.65, note:"Opened Fri 27 Nov; ₹14.65 Cr opening weekend", tag:"NEW" },
-    { title:"Gunmaaster G9", lang:"Hindi", wk:1, week:13.0, total:13.0, note:"Opened Fri 27 Nov; Sunday up 15%", tag:"NEW" },
-    { title:"Aakasamlo Oka Tara", lang:"Telugu + Malayalam, Tamil", wk:2, week:12.75, total:37.8, note:"Day 10; second weekend ₹12.75 Cr vs ₹13.10 Cr first" },
-    { title:"O.M Operation Mole", lang:"Tamil + dubs", wk:2, week:9.65, total:78.95, note:"Day 10" },
-    { title:"Hail Mary", lang:"Malayalam", wk:1, week:5.4, total:6.15, note:"Day 4; opened Thu 26 Nov", tag:"NEW" },
-    { title:"ENE Repeat", lang:"Telugu", wk:2, week:4.4, total:28.95, note:"Day 11" },
-    { title:"Bhogi", lang:"Telugu", wk:1, week:4.25, total:4.25, note:"Opened Fri 27 Nov; day 2 revised to ₹1.20 Cr", tag:"NEW" },
-    { title:"Cosmic Samson", lang:"Malayalam", wk:1, week:2.66, total:2.66, note:"Opened Fri 27 Nov", tag:"NEW" },
-    { title:"Sadhak Bamakhyapa", lang:"Bengali", wk:2, week:2.1, total:4.14, note:"Day 10; Sunday up 51%" },
+    { title:"Eetha", lang:"Hindi", wk:1, week:34.75, est:false, total:34.75, note:"Opened Fri 4 Dec; Monday ₹6.00 Cr, down 54% from Sunday", tag:"NEW" },
+    { title:"Vrushakarma", lang:"Telugu + Tamil, Hindi, Malayalam", wk:1, week:31.0, est:false, total:31.0, note:"Opened Fri 4 Dec; Monday down 62%", tag:"NEW" },
+    { title:"Maatrubhumi", lang:"Hindi", wk:1, week:24.0, est:false, total:24.0, note:"Opened Fri 4 Dec; Monday down 68%", tag:"NEW" },
+    { title:"Ramayana: Part 1", lang:"Hindi + 4 dubs", wk:5, week:20.65, est:false, total:1074.9, note:"Days 30–33; fifth week" },
+    { title:"Mayan - Beyond The Shadows", lang:"Malayalam", wk:1, week:18.0, est:false, total:18.0, note:"Opened Thu 3 Dec; week 1 is Days 1–8", tag:"NEW" },
+    { title:"Alias Rukmini", lang:"Telugu", wk:1, week:9.2, est:false, total:9.2, note:"Opened Fri 4 Dec", tag:"NEW" },
+    { title:"Train", lang:"Tamil", wk:1, week:7.16, est:false, total:7.16, note:"Opened Fri 4 Dec", tag:"NEW" },
+    { title:"Makkal Kaavalan", lang:"Tamil", wk:1, week:5.75, est:false, total:5.75, note:"Opened Fri 4 Dec", tag:"NEW" },
+    { title:"Aakasamlo Oka Tara", lang:"Telugu + Malayalam, Tamil", wk:3, week:4.62, est:false, total:49.4, note:"Days 15–18" },
+    { title:"Hail Mary", lang:"Malayalam", wk:2, week:2.82, est:false, total:12.28, note:"Days 9–12" },
   ],
 };
 function IndiaWeeklyTop10() { return null; }
@@ -2615,20 +2615,20 @@ function IndiaWeeklyTop10_old() {
    page /india-box-office.html, which AI search and crawlers can read.
    All India figures nett, to the date in INDIA_BOARD.date. ~ = estimate. */
 const INDIA_BOARD = {
-  date: "Sun 29 Nov 2026",
-  week: "Fri 27 - Sun 29 Nov",
-  trendDays: ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
+  date: "Mon 7 Dec 2026",
+  week: "Fri 4 Dec - Mon 7 Dec",
+  trendDays: ["Tue","Wed","Thu","Fri","Sat","Sun","Mon"],
   rows: [
-  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 25, "nett": 17.5, "prev": 14.65, "trend": [12.7, 17.5, 9.5, 9.65, 8.45, 14.65, 17.5], "week": 40.6, "total": 1032.7, "ww": "₹1,841.35 Cr", "wwUsd": "$193.8M", "wwNote": "to Sun 29 Nov, industry figure"},
-  {"title": "Yeh Prem Mol Liya", "lang": "Hindi", "day": 3, "nett": 5.65, "prev": 5.25, "trend": [3.75, 5.25, 5.65], "week": 14.65, "total": 14.65, "ww": "₹27.80 Cr", "wwUsd": "$2.9M", "tag": "NEW"},
-  {"title": "Aakasamlo Oka Tara", "lang": "Telugu + Malayalam, Tamil", "day": 10, "nett": 5.3, "prev": 4.65, "trend": [3.3, 3.25, 2.7, 2.7, 2.8, 4.65, 5.3], "week": 12.75, "total": 37.8, "ww": "₹61.38 Cr", "wwUsd": "$6.5M"},
-  {"title": "Gunmaaster G9", "lang": "Hindi", "day": 3, "nett": 5.0, "prev": 4.35, "trend": [3.65, 4.35, 5.0], "week": 13.0, "total": 13.0, "ww": "₹16.50 Cr", "wwUsd": "$1.7M", "tag": "NEW"},
-  {"title": "O.M Operation Mole", "lang": "Tamil + dubs", "day": 10, "nett": 3.85, "prev": 3.33, "trend": [6.3, 5.4, 4.1, 3.75, 2.47, 3.33, 3.85], "week": 9.65, "total": 78.95, "ww": "₹123.35 Cr", "wwUsd": "$13.0M"},
-  {"title": "Hail Mary", "lang": "Malayalam", "day": 4, "nett": 2.3, "prev": 1.9, "trend": [0.75, 1.2, 1.9, 2.3], "week": 5.4, "total": 6.15, "ww": "₹7.12 Cr", "wwUsd": "$0.7M", "tag": "NEW"},
-  {"title": "ENE Repeat", "lang": "Telugu", "day": 11, "nett": 1.63, "prev": 1.67, "trend": [2.0, 1.8, 1.35, 1.4, 1.1, 1.67, 1.63], "week": 4.4, "total": 28.95, "ww": "₹53.95 Cr", "wwUsd": "$5.7M"},
-  {"title": "Bhogi", "lang": "Telugu", "day": 3, "nett": 1.15, "prev": 1.2, "trend": [1.9, 1.2, 1.15], "week": 4.25, "total": 4.25, "ww": "₹5.43 Cr", "wwUsd": "$0.6M", "tag": "NEW"},
-  {"title": "King of Salangpur", "lang": "Gujarati", "day": 3, "nett": 1.1, "prev": 0.49, "trend": [0.2, 0.49, 1.1], "week": 1.79, "total": 1.79, "tag": "NEW"},
-  {"title": "Sadhak Bamakhyapa", "lang": "Bengali", "day": 10, "nett": 1.06, "prev": 0.7, "trend": [0.21, 0.4, 0.34, 0.43, 0.34, 0.7, 1.06], "week": 2.1, "total": 4.14, "ww": "₹4.63 Cr", "wwUsd": "$0.5M"}
+  {"title": "Eetha", "lang": "Hindi", "day": 4, "nett": 6.0, "prev": 13.0, "trend": [6.0, 9.75, 13.0, 6.0], "week": 34.75, "total": 34.75, "ww": "₹47.58 Cr", "wwUsd": "$5.0M", "wwNote": "Worldwide gross after 4 days: India ₹41.58 Cr + overseas ₹6.00 Cr (industry figure)", "est": false, "tag": "NEW"},
+  {"title": "Vrushakarma", "lang": "Telugu + Tamil, Hindi, Malayalam", "day": 4, "nett": 3.65, "prev": 9.65, "trend": [8.85, 8.85, 9.65, 3.65], "week": 31.0, "total": 31.0, "ww": "₹46.95 Cr", "wwUsd": "$4.9M", "wwNote": "Worldwide gross after 4 days: India ₹36.00 Cr + overseas ₹10.95 Cr (industry figure)", "est": false, "tag": "NEW"},
+  {"title": "Mayan - Beyond The Shadows", "lang": "Malayalam", "day": 5, "nett": 2.65, "prev": 5.0, "trend": [3.0, 3.05, 4.3, 5.0, 2.65], "week": 18.0, "total": 18.0, "ww": "₹40.95 Cr", "wwUsd": "$4.3M", "wwNote": "Worldwide gross after 5 days: India ₹21.00 Cr + overseas ₹19.95 Cr (industry figure)", "est": false, "tag": "NEW"},
+  {"title": "Maatrubhumi", "lang": "Hindi", "day": 4, "nett": 2.5, "prev": 7.75, "trend": [6.75, 7.0, 7.75, 2.5], "week": 24.0, "total": 24.0, "ww": "₹37.83 Cr", "wwUsd": "$4.0M", "wwNote": "Worldwide gross after 4 days: India ₹28.48 Cr + overseas ₹9.35 Cr (industry figure)", "est": false, "tag": "NEW"},
+  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 33, "nett": 2.45, "prev": 8.55, "trend": [6.75, 4.95, 4.4, 3.2, 6.45, 8.55, 2.45], "week": 20.65, "total": 1074.9, "ww": "₹1,939 Cr", "wwUsd": "$205.7M", "wwNote": "running total, same as our live tracker", "est": false},
+  {"title": "Alias Rukmini", "lang": "Telugu", "day": 4, "nett": 1.25, "prev": 2.5, "trend": [3.1, 2.35, 2.5, 1.25], "week": 9.2, "total": 9.2, "ww": "₹14.17 Cr", "wwUsd": "$1.5M", "wwNote": "Worldwide gross after 4 days: India ₹10.67 Cr + overseas ₹3.50 Cr (industry figure)", "est": false, "tag": "NEW"},
+  {"title": "Makkal Kaavalan", "lang": "Tamil", "day": 4, "nett": 0.95, "prev": 2.2, "trend": [0.9, 1.7, 2.2, 0.95], "week": 5.75, "total": 5.75, "ww": "₹6.62 Cr", "wwUsd": "$0.7M", "wwNote": "India gross to Mon 7 Dec; overseas not reported", "est": false, "tag": "NEW"},
+  {"title": "Train", "lang": "Tamil", "day": 4, "nett": 0.86, "prev": 2.15, "trend": [1.95, 2.2, 2.15, 0.86], "week": 7.16, "total": 7.16, "ww": "₹8.32 Cr", "wwUsd": "$0.9M", "wwNote": "India gross to Mon 7 Dec; overseas not reported", "est": false, "tag": "NEW"},
+  {"title": "Aakasamlo Oka Tara", "lang": "Telugu + Malayalam, Tamil", "day": 18, "nett": 0.48, "prev": 1.86, "trend": [1.95, 1.7, 1.4, 0.78, 1.5, 1.86, 0.48], "week": 4.62, "total": 49.4, "ww": "₹76.97 Cr", "wwUsd": "$8.1M", "wwNote": "worldwide to Sun 6 Dec (industry figure)", "est": false},
+  {"title": "Sadhak Bamakhyapa", "lang": "Bengali", "day": 18, "nett": 0.41, "prev": 1.07, "trend": [0.54, 0.52, 0.54, 0.43, 0.73, 1.07, 0.41], "week": 2.64, "total": 8.88, "ww": "₹9.95 Cr", "wwUsd": "$1.0M", "wwNote": "India gross to Mon 7 Dec; overseas not reported", "est": false}
 ],
 };
 
@@ -2695,7 +2695,11 @@ function IndiaBoardRow({ r, i, d, isMobile, cr, pct, num, GRID }) {
 
 function IndiaDailyTop10() {
   const isMobile = useIsMobile();
-  const d = INDIA_BOARD, all = d.rows.reduce((a,r)=>a+r.nett,0);
+  // Ramayana worldwide follows the live tracker headline so the chart and the tracker never disagree (PB, 30 Nov).
+  const RL = useJSON("/ramayana-live-data.json");
+  const d = (RL && RL.hero && RL.hero.big) ? { ...INDIA_BOARD, rows: INDIA_BOARD.rows.map(r => /^Ramayana/.test(r.title)
+      ? { ...r, ww: RL.hero.inr || r.ww, wwUsd: RL.hero.big, wwNote: "running total, same as our live tracker" } : r) } : INDIA_BOARD;
+  const all = d.rows.reduce((a,r)=>a+r.nett,0);
   const cr = v => v >= 1 ? `₹${v.toLocaleString("en-IN",{minimumFractionDigits:2,maximumFractionDigits:2})} Cr` : `₹${Math.round(v*100)} L`;
   const pct = r => r.prev ? Math.round((r.nett - r.prev) / r.prev * 100) : null;
   const head = { fontFamily:"'IBM Plex Mono',monospace", fontSize:9, fontWeight:700, color:T.textMuted, letterSpacing:"0.08em", textTransform:"uppercase" };
@@ -4801,10 +4805,10 @@ function WeekendLeadHero() {
         <div style={{ flex:1, minWidth:0, display:"flex", flexDirection:"column", justifyContent:"center" }}>
           <span style={{ alignSelf:"flex-start", background:"#C8201A", color:"#FFFFFF", fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:9, letterSpacing:"0.12em", padding:"2px 7px", borderRadius:2, marginBottom:7 }}>LIVE · RAMAYANA · RUNNING TOTAL</span>
           <div style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:"clamp(15px, 1.7vw, 17px)", color:"#FFFFFF", lineHeight:1.15, letterSpacing:"-0.01em" }}>
-            RAMAYANA: $200.8M (₹1,889 CR) WORLDWIDE SO FAR.
+            RAMAYANA: $205.7M (₹1,939 CR) WORLDWIDE SO FAR.
           </div>
           <div style={{ fontFamily:"'DM Sans', sans-serif", fontSize:10.5, color:"#9CA3AF", marginTop:5, lineHeight:1.4 }}>
-            India ₹1,032.70 Cr nett, 25 days final. North America ~$31.4M.
+            India ₹1,077.25 Cr nett, 34 days. North America ~$32.0M.
           </div>
           <span style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:700, fontSize:11, color:"#E5C882", letterSpacing:"0.06em", marginTop:8 }}>OPEN THE LIVE TRACKER →</span>
         </div>
@@ -4832,7 +4836,9 @@ function KingLiveHero({ variant }) {
   let big = "Live", label = "presales tracker", big2 = "";
   if (d) {
     const cs = d.countries;
-    const tix = cs.reduce((a, c) => a + (c.tickets || 0), 0);
+    // 4 Dec 2026 (PB): headline = tickets SOLD and their $; blocked seats only in brackets
+    const tix = cs.reduce((a, c) => a + Math.max(0, (c.tickets || 0) - (c.blocked || 0)), 0);
+    const blkAll = cs.reduce((a, c) => a + (c.blocked || 0), 0);
     const st = c => c.tickets > 0 ? "counted" : (c.status || (c.shows ? "selling" : "waiting"));
     const sell = cs.filter(c => st(c) === "selling" || st(c) === "counted");
     const listed = cs.filter(c => st(c) === "listed");
@@ -4840,13 +4846,13 @@ function KingLiveHero({ variant }) {
     sell.forEach(c => (c.cities || []).forEach(x => (x.cin || []).forEach(k => { if ((k.st || "selling") === "selling") cin++; })));
     const days = Math.ceil((new Date((d.release || "2026-12-24") + "T00:00:00+05:30") - Date.now()) / 864e5);
     // 28 Nov 2026 (PB): lead with the $ total, tickets second
-    const usd = cs.reduce((a, c) => a + (c.usd || 0), 0);
+    const usd = cs.reduce((a, c) => a + (c.tickets > 0 ? (c.usd || 0) * Math.max(0, c.tickets - (c.blocked || 0)) / c.tickets : 0), 0);
     const m$ = v => v >= 1e6 ? "$" + (v / 1e6).toFixed(2) + "M" : v >= 1e4 ? "$" + (v / 1e3).toFixed(1) + "K" : "$" + Math.round(v).toLocaleString("en-US");
     big = usd > 0 ? "~" + m$(usd) : tix > 0 ? tix.toLocaleString("en-US") : String(sell.length + listed.length);
     label = usd > 0 ? "presales so far (est.)" : tix > 0 ? "tickets sold" : "markets listed";
-    big2 = tix > 0 ? tix.toLocaleString("en-US") + " tickets" + (days > 0 ? " · " + days + " days to go" : "") : days > 0 ? days + " days to go" : "";
+    big2 = tix > 0 ? tix.toLocaleString("en-US") + " tickets sold" + (blkAll ? " (+" + blkAll.toLocaleString("en-US") + " blocked seats)" : "") + (days > 0 ? " · " + days + " days to go" : "") : days > 0 ? days + " days to go" : "";
     head = tix > 0
-      ? `KING: ${usd > 0 ? "~" + m$(usd) + " IN PRESALES · " : ""}${tix.toLocaleString("en-US")} TICKETS IN ${sell.length} ${sell.length === 1 ? "COUNTRY" : "COUNTRIES"}.`
+      ? `KING: ${usd > 0 ? "~" + m$(usd) + " IN PRESALES · " : ""}${tix.toLocaleString("en-US")} TICKETS SOLD IN ${sell.length} ${sell.length === 1 ? "COUNTRY" : "COUNTRIES"}.`
       : sell.length
         ? `KING: NOW SELLING IN ${sell.map(c => c.name.toUpperCase()).join(", ")}.`
         : "KING: PRESALES TRACKER IS LIVE.";
@@ -4870,20 +4876,26 @@ function MaatrubhumiLiveHero({ variant }) {
       .then(j => { if (on && j && Array.isArray(j.countries)) setD(j); }).catch(() => {});
     return () => { on = false; };
   }, []);
-  let head = "MAATRUBHUMI: WORLDWIDE PRESALES TRACKER IS LIVE.", sub = "Salman Khan · worldwide release Fri 4 Dec.";
-  let big = "Live", label = "presales tracker", big2 = "";
+  let head = "MAATRUBHUMI: BOX OFFICE ACTUALS ARE LIVE.", sub = "Salman Khan · released Fri 4 Dec.";
+  let big = "Live", label = "actuals tracker", big2 = "";
   if (d) {
     const cs = d.countries, tix = cs.reduce((a, c) => a + (c.tickets || 0), 0), usd = cs.reduce((a, c) => a + (c.usd || 0), 0);
     const US = cs.find(c => c.iso === "US") || {};
     const mk = cs.filter(c => (c.tickets || 0) > 0 || (c.shows || 0) > 0).length;
     const days = Math.ceil((new Date((d.release || "2026-12-04") + "T00:00:00-06:00") - Date.now()) / 864e5);
-    if (tix) {
-      big = tix.toLocaleString("en-US"); label = "tickets sold"; big2 = usd ? "~$" + (usd / 1e3).toFixed(1) + "K" : "";
-      head = `MAATRUBHUMI: ${tix.toLocaleString("en-US")} TICKETS SOLD${usd ? " · ~$" + (usd / 1e3).toFixed(1) + "K" : ""}.`;
+    const IN = cs.find(c => c.iso === "IN") || {};
+    const D1 = d.indiaDay1 && d.indiaDay1.nett ? d.indiaDay1 : null;
+    if (D1 || IN.gross) {
+      const cr = D1 ? D1.nett : IN.gross / 1e7;
+      big = "₹" + cr.toFixed(2) + " Cr"; label = "India Day 1 nett" + (D1 && D1.est ? " (est.)" : ""); big2 = D1 && D1.na ? D1.na : "";
+      head = `MAATRUBHUMI: ₹${cr.toFixed(2)} CR INDIA DAY 1${D1 && D1.est ? " (EST.)" : ""}${D1 && D1.na ? " · " + D1.na.toUpperCase() : ""}.`;
+    } else if (tix) {
+      big = tix.toLocaleString("en-US"); label = "tickets"; big2 = usd ? "~$" + (usd / 1e3).toFixed(1) + "K" : "";
+      head = `MAATRUBHUMI: ${tix.toLocaleString("en-US")} TICKETS${usd ? " · ~$" + (usd / 1e3).toFixed(1) + "K" : ""}.`;
     }
-    sub = `${US.cinemas ? US.cinemas.toLocaleString("en-US") + " cinemas in North America · " : ""}${mk} ${mk === 1 ? "market" : "markets"} so far${days > 0 ? " · " + days + (days === 1 ? " day" : " days") + " to release" : ""}.`;
+    sub = `Released Fri 4 Dec · Day 1 actuals · ${mk} ${mk === 1 ? "market" : "markets"}${US.cinemas ? " · " + US.cinemas.toLocaleString("en-US") + " cinemas in North America" : ""}.`;
   }
-  return <LiveCard variant={variant} href="/maatrubhumi" accent="#15803D" chip="LIVE · MAATRUBHUMI" title="Maatrubhumi" short="Maatrubhumi" tag="Presales" big={big} label={label} big2={big2}
+  return <LiveCard variant={variant} href="/maatrubhumi" accent="#15803D" chip="LIVE · MAATRUBHUMI" title="Maatrubhumi" short="Maatrubhumi" tag="Actuals" big={big} label={label} big2={big2}
     head={head.replace(/^MAATRUBHUMI: /, "").replace(/\.$/, "")} sub={sub}
     posterText={<>MAATRU<br/>BHUMI</>} posterBg="linear-gradient(160deg,#1f3d2a,#0b1a10)" />;
 }
@@ -5268,11 +5280,11 @@ const RAMAYANA_TRACKER = {
   // 5 NOV 21:40 CT: the homepage strip is now RAMAYANA ACTUALS - a compact
   // running total (previews + Day 1). Presale fields above stay as the record.
   actuals: {
-    asOf: "30 Nov · 1:50 PM CT",
-    ww: "$198.8M", wwInr: "₹1,870 Cr · Sony to 29 Nov + Mon running total",
-    india: "₹1,038.15 Cr", indiaNote: "nett · 25 days final + Mon live (₹1,240 Cr gross)",
-    na: "$31.39M", naNote: "to Sun 29 Nov · highest-grossing Indian film ever in N. America",
-    overseas: "~$35.0M", overseasNote: "outside India & N. America · to Sun 29 Nov · scaled to Sony",
+    asOf: "8 Dec · 8:50 AM CT",
+    ww: "$205.7M", wwInr: "₹1,939 Cr · Sony to 1 Dec + Wed-Tue running total",
+    india: "₹1,077.25 Cr", indiaNote: "nett incl. Tue live ₹2.35 Cr · Wed advance ₹1.44 Cr gross",
+    na: "$31.74M", naNote: "to Fri 4 Dec · biggest Indian film ever in N. America",
+    overseas: "~$35.1M", overseasNote: "outside India & N. America · to Sun 6 Dec · Sony base + our count",
   },
 };
 
@@ -5306,7 +5318,7 @@ function EdSpark({ pts, w = 72, h = 20, color = ED.red, last = true }) {
 const daysTo = (iso) => { const n = new Date(), [y, m, d] = iso.split("-").map(Number); return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5); };
 const fM = v => "$" + (v >= 100 ? v.toFixed(0) : v.toFixed(1)) + "M";
 function useLiveSummary() {
-  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json"), E = useJSON("/eetha-live.json");
+  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json"), E = useJSON("/eetha-live.json"), DU = useJSON("/dune-live.json");
   const out = {};
   // Ramayana (actuals)
   const A = RAMAYANA_TRACKER.actuals;
@@ -5338,11 +5350,15 @@ function useLiveSummary() {
   if (MB && Array.isArray(MB.countries)) {
     const cs = MB.countries; out.mb.t = cs.reduce((a, c) => a + (c.tickets || 0), 0); out.mb.usd = cs.reduce((a, c) => a + (c.usd || 0), 0);
     out.mb.cin = (cs.find(c => c.iso === "US") || {}).cinemas || 0;
+    out.mb.run = MB.actuals && MB.actuals.indiaRun; out.mb.inr = out.mb.run ? out.mb.run.nett * 1e7 : MB.indiaDay1 && MB.indiaDay1.nett ? MB.indiaDay1.nett * 1e7 : (cs.find(c => c.iso === "IN") || {}).gross || 0;
+    out.mb.est = !!(MB.indiaDay1 && MB.indiaDay1.est);
   }
   // Eetha (30 Nov 2026)
   out.eetha = { t:0, usd:0, days: daysTo("2026-12-04") };
   if (E && Array.isArray(E.countries)) {
     const cs = E.countries; out.eetha.t = cs.reduce((a, c) => a + (c.tickets || 0), 0); out.eetha.usd = cs.reduce((a, c) => a + (c.usd || 0), 0);
+    out.eetha.run = E.actuals && E.actuals.indiaRun; out.eetha.inr = out.eetha.run ? out.eetha.run.nett * 1e7 : E.indiaDay1 && E.indiaDay1.nett ? E.indiaDay1.nett * 1e7 : (cs.find(c => c.iso === "IN") || {}).gross || 0;
+    out.eetha.est = !!(E.indiaDay1 && E.indiaDay1.est);
   }
   // Doomsday
   out.dd = { big:null, label:"", india:"", ours:null, days: daysTo("2026-12-17") };
@@ -5353,11 +5369,14 @@ function useLiveSummary() {
     out.dd.india = IN && IN.pub ? (typeof IN.pub === "string" ? IN.pub.replace(/ advance.*$/, "").replace(/\+$/, "") : (IN.gross ? "₹" + (IN.gross / 1e7).toFixed(2) + " Cr" : "")) : "";
     if (D.traj) out.dd.ours = { t: D.traj.t, usd: D.traj.usd, days: D.traj.days.map(x => x.t) };
   }
+  // Dune: Part Three (1 Dec 2026): Insider screenings 14 Dec + main release 17 Dec, one tracker
+  out.dune = { usd:0, t:0, days: daysTo("2026-12-17") };
+  if (DU && DU.worldPub) { out.dune.usd = DU.worldPub.usd || 0; out.dune.t = DU.worldPub.tickets || 0; }
   // King
   out.king = { n:0, sold:0, days: daysTo("2026-12-24") };
   if (K && Array.isArray(K.countries)) {
     const st = c => c.tickets > 0 ? "counted" : (c.status || (c.shows ? "selling" : "waiting"));
-    out.king.n = K.countries.filter(c => ["selling","counted","listed"].includes(st(c))).length; out.king.sold = K.countries.reduce((a, c) => a + (c.tickets || 0), 0); out.king.usd = K.countries.reduce((a, c) => a + (c.usd || 0), 0);
+    out.king.n = K.countries.filter(c => ["selling","counted","listed"].includes(st(c))).length; out.king.sold = K.countries.reduce((a, c) => a + Math.max(0, (c.tickets || 0) - (c.blocked || 0)), 0); out.king.usd = K.countries.reduce((a, c) => a + (c.tickets > 0 ? (c.usd || 0) * Math.max(0, c.tickets - (c.blocked || 0)) / c.tickets : 0), 0);
     out.king.mk = K.countries.length;
   }
   return out;
@@ -5449,7 +5468,8 @@ function EdModuleWSJ({ S }) {
         {q("/ramayana", "Ramayana · India nett", r.india, r.day ? `▲₹${r.day.toFixed(2)} Cr ${r.dayName || ""}` : "", true, <EdSpark pts={r.spark} w={56} h={18} />)}
         {q("/avengers-doomsday", "Doomsday · presales", S.dd.big || "—", S.dd.india ? "India " + S.dd.india : "", null, null)}
         {q("/yeh-prem-mol-liya", (S.ypml.act ? "Yeh Prem Mol Liya · actuals" : "Yeh Prem Mol Liya · presales"), (S.ypml.act || fmtT(S.ypml.t)), (!S.ypml.act && S.ypml.usd ? fU(S.ypml.usd) + (S.ypml.chg ? " · " : "") : "") + (S.ypml.chg ? "▲" + S.ypml.chg.toLocaleString("en-US") + " today" : ""), true, <EdSpark pts={S.ypml.spark} w={56} h={18} color={ED.up} />)}
-        {q("/maatrubhumi", "Maatrubhumi · presales", S.mb.t ? fmtT(S.mb.t) : "Live", (S.mb.usd ? fU(S.mb.usd) + " · " : "") + S.mb.days + " days to go", null, null)}
+        {q("/maatrubhumi", "Maatrubhumi · actuals", S.mb.inr ? "₹" + (S.mb.inr / 1e7).toFixed(2) + " Cr" : (S.mb.t ? fmtT(S.mb.t) : "Live"), (S.mb.run ? "India nett, " + S.mb.run.day + " days" : "India Day 1 nett") + (S.mb.est ? " (est.)" : ""), null, null)}
+        {q("/eetha", "Eetha · actuals", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : (S.eetha.t ? fmtT(S.eetha.t) : "Live"), (S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett") + (S.eetha.est ? " (est.)" : ""), null, null)}
         {q("/king", "King · presales", S.king.sold ? fmtT(S.king.sold) : S.king.n + " mkts", (S.king.usd ? fU(S.king.usd) + " · " : "") + S.king.days + " days to go", null, null)}
       </div>
       <a href="/india-cinema-state-2026.html" style={{ display:"block", textDecoration:"none", padding:"7px 0 0", fontFamily:ED.serif, fontSize:14, color:ED.ink }}>
@@ -5487,7 +5507,8 @@ function EdModuleFT({ S }) {
           <div style={{ marginTop:4 }}>
             {row("/avengers-doomsday", "Avengers: Doomsday", S.dd.big || "—", `${S.dd.label}${S.dd.india ? " · India " + S.dd.india : ""} · ${S.dd.days} days to go`)}
             {row("/yeh-prem-mol-liya", "Yeh Prem Mol Liya", (S.ypml.act || fmtT(S.ypml.t)), (S.ypml.act ? S.ypml.actNote : `tickets sold${S.ypml.usd ? ", ~$" + (S.ypml.usd / 1e3).toFixed(1) + "K" : ""} · ${S.ypml.days} days to previews`))}
-            {row("/maatrubhumi", "Maatrubhumi", S.mb.t ? fmtT(S.mb.t) : "Live", `${S.mb.t ? "tickets sold" + (S.mb.usd ? ", " + fU(S.mb.usd) : "") + " · " : "presales tracker · "}${S.mb.days} days to release`)}
+            {row("/maatrubhumi", "Maatrubhumi", S.mb.inr ? "₹" + (S.mb.inr / 1e7).toFixed(2) + " Cr" : (S.mb.t ? fmtT(S.mb.t) : "Live"), `${S.mb.run ? "India nett, " + S.mb.run.day + " days" : "India Day 1 nett"}${S.mb.est ? " (est.)" : ""} · released Fri 4 Dec`)}
+            {row("/eetha", "Eetha", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : (S.eetha.t ? fmtT(S.eetha.t) : "Live"), `${S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett"}${S.eetha.est ? " (est.)" : ""} · released Fri 4 Dec`)}
             {row("/king", "King", S.king.sold ? fmtT(S.king.sold) : S.king.n + " markets", `${S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : "listed so far"} · ${S.king.days} days to go`)}
             <a href="/india-cinema-state-2026.html" style={{ display:"block", textDecoration:"none", padding:"9px 0 0", borderTop:`1px solid ${ED.rule}`, fontFamily:ED.serif, fontStyle:"italic", fontSize:14.5, color:ED.ink }}>Read: The State of Indian Cinema 2026 →</a>
           </div>
@@ -5662,7 +5683,7 @@ function EdModuleGrid({ S }) {
           <Kick color={ED.ink}><LiveDot />Live box office</Kick>
           <span style={{ fontFamily:ED.sans, fontSize:11.5, color:ED.mute }}>Updated {r.asOf} · our seat counts and industry figures</span>
         </div>
-        <div className="ed-ggrid" style={{ display:"grid", gridTemplateColumns:"repeat(3, minmax(0,1fr))", borderBottom:`1px solid ${ED.rule}` }}>
+        <div className="ed-ggrid" style={{ display:"grid", gridTemplateColumns:"repeat(4, minmax(0,1fr))", borderBottom:`1px solid ${ED.rule}` }}>
           {col("/ramayana", RAM_POSTER, "RAMAYANA", "linear-gradient(160deg,#5a2b10,#1b0d05)", `Actuals · day ${r.dayN}`, "Ramayana", r.big,
                <>worldwide · India <b style={{ color:ED.ink }}>{r.india}</b> nett{r.dayChg != null && <>, <span style={{ color: r.dayChg >= 0 ? ED.up : ED.red, fontWeight:600 }}>{r.dayName} {r.dayChg >= 0 ? "▲" : "▼"}{Math.abs(r.dayChg)}%</span></>}</>,
                <MiniBars vals={days.map(d => d.v)} labels={[days.length ? "Day 1" : "", days.length ? (days[days.length - 1].d + " ₹" + days[days.length - 1].v.toFixed(2) + " Cr") : ""]} hi={days.length - 1} />, "India nett by day")}
@@ -5670,15 +5691,18 @@ function EdModuleGrid({ S }) {
                <>{S.dd.label}{S.dd.india ? <>, India <b style={{ color:ED.ink }}>{S.dd.india}</b></> : null}</>,
                dd ? <MiniBars vals={dd.days} labels={["Thu", "Fri", "Sat", "Sun"]} hi={0} fmt={v => (v / 1e6).toFixed(1) + "M"} /> : null,
                dd ? `Our count: ${(dd.t / 1e6).toFixed(1)}M tickets${dd.usd ? " · " + fU(dd.usd) : ""}, opening 4 days` : "Opening days")}
+          {col("/dune", "/dune-poster.jpg", "DUNE", "#3a2a12", `Presales · ${S.dune.days} days to go`, "Dune: Part Three", S.dune.usd ? fU(S.dune.usd) : "Live",
+               <>worldwide presales so far · {fmtT(S.dune.t)} tickets · Insider 14 Dec + release 17 Dec</>,
+               null, "Presales tracker")}
           {col("/yeh-prem-mol-liya", "/ypml-poster.jpg", "YEH PREM MOL LIYA", "#5b1a2a", (S.ypml.act ? "Actuals · in cinemas" : `Presales · ${S.ypml.days} days to go`), "Yeh Prem Mol Liya", (S.ypml.act || fU(S.ypml.usd) || fmtT(S.ypml.t)),
                <>{S.ypml.act ? S.ypml.actNote : <>presales so far · {fmtT(S.ypml.t)} tickets sold</>}{S.ypml.chg ? <span style={{ color:ED.up, fontWeight:600 }}> ▲{S.ypml.chg.toLocaleString("en-US")} today</span> : null}</>,
                <MiniArea pts={S.ypml.spark} labels={["first read", "now"]} />, "Tickets sold, today's reads")}
-          {col("/maatrubhumi", "/maatrubhumi-poster.jpg", "MAATRU BHUMI", "#1f3d2a", `Presales · ${S.mb.days} days to go`, "Maatrubhumi", S.mb.usd ? fU(S.mb.usd) : S.mb.t ? fmtT(S.mb.t) : "Live",
-               S.mb.t ? <>worldwide presales so far · {fmtT(S.mb.t)} tickets sold</> : "Salman Khan · worldwide Fri 4 Dec · counting starts as bookings open",
-               null, "Presales tracker")}
-          {col("/eetha", "/eetha-poster.jpg", "EETHA", "#4a1d3f", `Presales · ${S.eetha.days} days to go`, "Eetha", S.eetha.usd ? fU(S.eetha.usd) : S.eetha.t ? fmtT(S.eetha.t) : "Live",
-               S.eetha.t ? <>worldwide presales so far · {fmtT(S.eetha.t)} tickets sold</> : "Shraddha Kapoor · worldwide Fri 4 Dec · counting starts as bookings open",
-               null, "Presales tracker")}
+          {col("/maatrubhumi", "/maatrubhumi-poster.jpg", "MAATRU BHUMI", "#1f3d2a", (S.mb.run ? "Actuals · Day " + S.mb.run.day : "Actuals · Day 1"), "Maatrubhumi", S.mb.inr ? "₹" + (S.mb.inr / 1e7).toFixed(2) + " Cr" : S.mb.usd ? fU(S.mb.usd) : "Live",
+               <>{S.mb.run ? "India nett, " + S.mb.run.day + " days" : "India Day 1 nett"}{S.mb.est ? " (est.)" : ""} · Salman Khan · released Fri 4 Dec</>,
+               null, "Actuals tracker")}
+          {col("/eetha", "/eetha-poster.jpg", "EETHA", "#4a1d3f", (S.eetha.run ? "Actuals · Day " + S.eetha.run.day : "Actuals · Day 1"), "Eetha", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : S.eetha.usd ? fU(S.eetha.usd) : "Live",
+               <>{S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett"}{S.eetha.est ? " (est.)" : ""} · Shraddha Kapoor · released Fri 4 Dec</>,
+               null, "Actuals tracker")}
           {col("/king", "/king-poster.jpg", "KING", "#1F2937", `Presales · ${S.king.days} days to go`, "King", S.king.usd ? fU(S.king.usd) : S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
                S.king.sold ? "presales so far · " + fmtT(S.king.sold) + " tickets sold" : `markets listed so far, of ${S.king.mk || 0} we track`,
                <MiniProgress n={S.king.n} of={Math.min(S.king.mk || 12, 24)} label={`${S.king.n} listed · bookings not open in most markets`} />, "Markets on sale")}
@@ -8151,7 +8175,7 @@ export default function App() {
         @media (max-width: 640px) { .ed-grid { grid-template-columns:1fr !important; } .ed-grid > .ed-col { border-left:none !important; padding:12px 0 !important; border-top:1px solid #E2E2E2; } .ed-col { display:grid !important; grid-template-columns:minmax(0,1fr) auto; column-gap:12px; align-items:center; } .ed-col > :nth-child(1) { grid-column:1; } .ed-col > :nth-child(2) { grid-column:1; margin:2px 0 2px !important; font-size:16px !important; } .ed-col > :nth-child(3) { grid-column:2; grid-row:1 / span 3; } .ed-col > :nth-child(3) svg { display:none; } .ed-col > :nth-child(4) { grid-column:1; margin-top:0 !important; } .ed-ft { grid-template-columns:1fr !important; } .ed-strip::-webkit-scrollbar { display:none; } }
         @media (max-width: 900px) { .ed-mag { grid-template-columns:1fr !important; } }
         @media (max-width: 640px) { .ed-lead { gap:14px !important; } .ed-leadposter > div { width:84px !important; height:126px !important; } }
-        @media (min-width: 1001px) { .ed-ggrid > .ed-gcol:nth-child(3n+1) { border-left:none !important; padding-left:0 !important; } .ed-ggrid > .ed-gcol:nth-child(n+4) { border-top:1px solid #E2E2E2; } }
+        @media (min-width: 1001px) { .ed-ggrid > .ed-gcol:nth-child(4n+1) { border-left:none !important; padding-left:0 !important; } .ed-ggrid > .ed-gcol:nth-child(n+5) { border-top:1px solid #E2E2E2; } }
         @media (max-width: 1000px) { .ed-ggrid { grid-template-columns:repeat(2, minmax(0,1fr)) !important; } .ed-ggrid > .ed-gcol:nth-child(odd) { border-left:none !important; padding-left:0 !important; } .ed-ggrid > .ed-gcol:nth-child(n+3) { border-top:1px solid #E2E2E2; } }
         @media (max-width: 640px) { .ed-ggrid { grid-template-columns:1fr !important; } .ed-ggrid > .ed-gcol { border-left:none !important; padding:14px 0 12px !important; border-top:1px solid #E2E2E2; } }
         @keyframes pulse { 0%,100% { opacity:1 } 50% { opacity:.35 } }
