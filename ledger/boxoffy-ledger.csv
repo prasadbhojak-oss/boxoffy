@@ -22943,3 +22943,11 @@ king,King,Norway,2026-12-09,,,presale,tickets,31,tickets,,Boxoffy listing sweep,
 king,King,Denmark,2026-12-09,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-09T00:29Z,import:king
 king,King,Denmark,2026-12-09,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-09T00:29Z,import:king
 king,King,Denmark,2026-12-09,,,presale,tickets,20,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-09T00:29Z,import:king
+ramayana,Ramayana: Part 1,India,2026-12-08,,34,day,nett,3.1,INR_cr,,Ramayana tracker · Industry figure to Tue 8 Dec · Sony actuals to Sun 6 Dec,industry,final,Tue Day 34,2026-12-09T00:44Z,import:ramayana
+king,King,the UK,2026-12-09,,,presale,tickets,21416,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-09T00:44Z,import:king
+ramayana,,India,2026-12-09,,35,presale,gross,1.61,INR_cr,,industry figure,industry,live,"Wed Day 35 advance with block seats, read 9 Dec 5:00 AM IST; Rs 99.76 lakh without block seats",2026-12-09T00:44Z,inbox:ramayana-india-20261208-1845
+ramayana,,India,2026-12-09,,35,presale,tickets,63327,tickets,,industry figure,industry,live,"Wed Day 35 advance tickets with block seats, 9 Dec 5:00 AM IST",2026-12-09T00:44Z,inbox:ramayana-india-20261208-1845
+ramayana,,India,2026-12-09,,35,presale,shows,3902,count,,industry figure,industry,live,"Wed Day 35 advance shows, 8% full, 9 Dec 5:00 AM IST",2026-12-09T00:44Z,inbox:ramayana-india-20261208-1845
+ramayana,,India,2026-12-08,,34,day,nett,3.1,INR_cr,,industry figure,industry,final,"Tue Day 34 day post now in day-wise table; gross 3.60 Cr, 2.02 lakh tickets",2026-12-09T00:44Z,inbox:ramayana-india-20261208-1845
+ramayana,,India,2026-12-08,,34,day,gross,3.6,INR_cr,,industry figure,industry,final,Tue Day 34 day post in day-wise table,2026-12-09T00:44Z,inbox:ramayana-india-20261208-1845
+ramayana,,India,2026-12-10,,36,presale,gross,0.9697,INR_cr,,industry figure,industry,live,"Thu Day 36 advance with block seats Rs 96.97 lakh (55.39 lakh without), 2,775 shows, 9 Dec 5:00 AM IST",2026-12-09T00:44Z,inbox:ramayana-india-20261208-1845
