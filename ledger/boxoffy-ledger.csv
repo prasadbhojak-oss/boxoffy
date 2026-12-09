@@ -23203,3 +23203,6 @@ king,King,Japan,2026-12-09,,,presale,tickets,164,tickets,,Boxoffy listing sweep,
 ramayana,Ramayana: Part 1,North America,2026-12-09,2026-11-04,,to_date,gross,32090000,USD,,Ramayana tracker · to Wed 9 Dec · The Numbers to Mon 7 Dec + our count Tue–Wed,industry,final,,2026-12-09T16:09Z,import:ramayana
 ramayana,Ramayana: Part 1,North America,2026-12-08,,34,day,gross,21000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Tue Day 34 · our count,2026-12-09T16:09Z,import:ramayana
 ramayana,Ramayana: Part 1,North America,2026-12-09,,35,day,gross,12000,USD,,"The Numbers actuals (tracker chart, rounded)",official,partial,Wed Day 35 · our count so far,2026-12-09T16:09Z,import:ramayana
+king,King,Canada,2026-12-09,,,presale,tickets,4056,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-09T16:24Z,import:king
+ramayana,,Canada,2026-12-09,,35,day,tickets,113,tickets,,Boxoffy seat count,ours,partial,"Cineplex 49 shows read 9:50 AM CT, recovered-capacity floor (understates); Landmark not counted",2026-12-09T16:24Z,inbox:ramayana-ca-20261209-1035
+ramayana,,Canada,2026-12-09,,35,day,gross,1452,USD,,Boxoffy seat count,ours,estimate,113 tickets x C$17.84 banded ATP x 0.72,2026-12-09T16:24Z,inbox:ramayana-ca-20261209-1035
