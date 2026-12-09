@@ -23345,3 +23345,8 @@ king,King,the UK,2026-12-09,,,presale,tickets,18211,tickets,,Boxoffy listing swe
 king,King,Japan,2026-12-09,,,presale,tickets,110,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-09T20:39Z,import:king
 king,King,Germany,2026-12-09,,,listing,cinemas,17,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-09T20:39Z,import:king
 ramayana,Ramayana,Argentina,2026-12-09,,,day,tickets,0,tickets,,Boxoffy Cinemark Hoyts AR seat read,ours,partial,Cinemark only; no Ramayana sessions or cinemas listed at 2:29 PM CT,2026-12-09T20:39Z,claude
+ramayana,Ramayana: Part 1,North America,2026-12-09,2026-11-04,,to_date,gross,32130000,USD,,Ramayana tracker · to Wed 9 Dec · The Numbers to Tue 8 Dec + our count Wed,industry,final,,2026-12-09T21:39Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-12-08,,34,day,gross,52000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Tue Day 34 · The Numbers,2026-12-09T21:39Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-12-09,,35,day,gross,20000,USD,,"The Numbers actuals (tracker chart, rounded)",official,partial,Wed Day 35 · our count so far,2026-12-09T21:39Z,import:ramayana
+king,King,United States,2026-12-09,,,presale,tickets,8056,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-09T21:39Z,import:king
+king,King,Canada,2026-12-09,,,presale,tickets,4162,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-09T21:39Z,import:king
