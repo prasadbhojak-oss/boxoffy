@@ -23339,3 +23339,9 @@ ramayana,,India,2026-12-09,,35,day,tickets,114000,tickets,,industry figure,indus
 ramayana,,India,2026-12-09,2026-11-05,,to_date,nett,1080.2,INR_cr,,industry figure,industry,estimate,35 days,2026-12-09T19:44Z,inbox:ramayana-india-20261209-1345
 ramayana,,India,2026-12-09,2026-11-05,,to_date,gross,1289.58,INR_cr,,industry figure,industry,estimate,35 days; 4.58 crore footfalls,2026-12-09T19:44Z,inbox:ramayana-india-20261209-1345
 ramayana,,India,2026-12-10,,36,presale,gross,1.33,INR_cr,,industry figure,industry,partial,"Day 36 advance as of 12:00 AM IST 10 Dec, with block seats (0.8032 Cr without); 3,664 shows; 53,425 tickets; 7% occ",2026-12-09T19:44Z,inbox:ramayana-india-20261209-1345
+king,King,United States,2026-12-09,,,presale,tickets,8290,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-09T20:39Z,import:king
+king,King,the UK,2026-12-09,,,listing,cinemas,141,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-09T20:39Z,import:king
+king,King,the UK,2026-12-09,,,presale,tickets,18211,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-09T20:39Z,import:king
+king,King,Japan,2026-12-09,,,presale,tickets,110,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-09T20:39Z,import:king
+king,King,Germany,2026-12-09,,,listing,cinemas,17,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-09T20:39Z,import:king
+ramayana,Ramayana,Argentina,2026-12-09,,,day,tickets,0,tickets,,Boxoffy Cinemark Hoyts AR seat read,ours,partial,Cinemark only; no Ramayana sessions or cinemas listed at 2:29 PM CT,2026-12-09T20:39Z,claude
