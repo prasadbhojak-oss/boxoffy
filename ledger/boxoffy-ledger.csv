@@ -23834,3 +23834,12 @@ king,King,United States,2026-12-10,,,presale,tickets,9385,tickets,,Boxoffy listi
 king,King,the UK,2026-12-10,,,listing,cinemas,173,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-10T14:09Z,import:king
 king,King,the UK,2026-12-10,,,presale,tickets,23448,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-10T14:09Z,import:king
 king,King,Qatar,2026-12-10,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-10T14:09Z,import:king
+king,King,Canada,2026-12-10,,,presale,tickets,4564,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-10T14:44Z,import:king
+ramayana,,India,2026-12-10,,36,day,nett,1.42,INR_cr,,industry figure,industry,live,"live 8:03 PM IST, 2,786 shows tracked of 3,187, 13% occupancy; Hindi 1.11, Kannada 0.16, Tamil 0.15",2026-12-10T14:44Z,inbox:ramayana-india-20261210-0850
+ramayana,,India,2026-12-10,,36,day,gross,1.68,INR_cr,,industry figure,industry,live,live 8:03 PM IST,2026-12-10T14:44Z,inbox:ramayana-india-20261210-0850
+ramayana,,India,2026-12-10,,36,day,shows,3187,count,,industry figure,industry,live,shows tracked today,2026-12-10T14:44Z,inbox:ramayana-india-20261210-0850
+ramayana,,India,2026-12-10,,36,day,occupancy,13,pct,,industry figure,industry,live,"all shows tracked, 8:03 PM IST",2026-12-10T14:44Z,inbox:ramayana-india-20261210-0850
+ramayana,,India,2026-12-11,,37,presale,gross,1.25,INR_cr,,industry figure,industry,partial,"advance with block seats, 7 PM IST 10 Dec; 0.7666 Cr without; 2,551 shows; 40,713 tickets",2026-12-10T14:44Z,inbox:ramayana-india-20261210-0850
+ramayana,,India,2026-12-11,,37,presale,tickets,40713,tickets,,industry figure,industry,partial,"advance with block seats, 7 PM IST 10 Dec",2026-12-10T14:44Z,inbox:ramayana-india-20261210-0850
+ramayana,,India,2026-12-10,2026-11-05,,to_date,nett,1081.62,INR_cr,,industry figure,industry,live,36 days incl Day 36 live,2026-12-10T14:44Z,inbox:ramayana-india-20261210-0850
+ramayana,,India,2026-12-10,2026-11-05,,to_date,gross,1291.26,INR_cr,,industry figure,industry,live,36 days incl Day 36 live,2026-12-10T14:44Z,inbox:ramayana-india-20261210-0850
