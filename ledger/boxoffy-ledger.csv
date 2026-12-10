@@ -23579,3 +23579,10 @@ ramayana,,Canada,2026-12-08,,,day,tickets,470,tickets,3046,Boxoffy seat count,ou
 ramayana,,Canada,2026-12-09,,,presale,tickets,62,tickets,804,Boxoffy seat count,ours,partial,"Cineplex presales 7 Dec 9:38 PM CT, 49 shows, 0.7% full",2026-12-08T20:45:00Z,claude ramayana postprep 8 Dec 3:25 PM run
 ramayana,,Malaysia,2026-12-08,,,day,tickets,94,tickets,330,Grok read 0713CT,ours,partial,49 shows read at 7:13 AM CT,2026-12-08T20:45:00Z,claude ramayana postprep 8 Dec 3:25 PM run
 ramayana,,North America,2026-12-07,,,day,gross,24287,USD,24287,The Numbers daily (Sony),studio,final,"Mon 7 Dec domestic $24,287; running total $32,056,331; our count 1,119 tickets ~$16.7K was 31% low",2026-12-08T21:40:00Z,claude ramayana postprep 8 Dec 3:25 PM run (2)
+king,King,United States,2026-12-10,,,listing,cinemas,442,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-10T10:09Z,import:king
+king,King,United States,2026-12-10,,,presale,tickets,9318,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-10T10:09Z,import:king
+king,King,Canada,2026-12-10,,,presale,tickets,4508,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-10T10:09Z,import:king
+ramayana,,India,2026-12-10,,36,day,nett,0.67,INR_cr,,industry figure,industry,live,"live 3:03 PM IST, 1,678 shows tracked; Hindi 0.52, Kannada 0.08, Tamil 0.07",2026-12-10T10:09Z,inbox:ramayana-india-20261210-0345
+ramayana,,India,2026-12-10,,36,day,gross,0.79,INR_cr,,industry figure,industry,live,live 3:03 PM IST,2026-12-10T10:09Z,inbox:ramayana-india-20261210-0345
+ramayana,,India,2026-12-10,,36,day,occupancy,11,pct,,industry figure,industry,live,"1,856 shows tracked today, 3:03 PM IST",2026-12-10T10:09Z,inbox:ramayana-india-20261210-0345
+ramayana,,India,2026-12-11,,37,presale,gross,1.03,INR_cr,,industry figure,industry,partial,"advance with block seats, open, 2:00 PM IST 10 Dec; 59.44 lakh without block; 32,859 tickets, 2,148 shows, 8%",2026-12-10T10:09Z,inbox:ramayana-india-20261210-0345
