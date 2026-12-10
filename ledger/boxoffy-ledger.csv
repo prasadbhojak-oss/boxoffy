@@ -23830,3 +23830,7 @@ gunmaaster-g9,Gunmaaster G9,India,2026-12-09,,13,day,nett,0.2,INR_cr,,Sacnilk da
 gunmaaster-g9,Gunmaaster G9,India,2026-12-09,,13,to_date,nett,22.82,INR_cr,,Sacnilk day-wise (industry figure),industry,final,India nett after 13 days,2026-12-10T13:49Z,inbox:india-board-20261210-0740
 gunmaaster-g9,Gunmaaster G9,India,2026-12-09,,13,to_date,gross,25.33,INR_cr,,Sacnilk day-wise (industry figure),industry,final,India gross after 13 days,2026-12-10T13:49Z,inbox:india-board-20261210-0740
 king-of-salangpur,King of Salangpur,India,2026-12-09,2026-12-04,,week,nett,2.87,INR_cr,,Sacnilk day-wise (industry figure),industry,final,"Fri-Thu week so far, to Wed 9 Dec",2026-12-10T13:49Z,inbox:india-board-20261210-0740
+king,King,United States,2026-12-10,,,presale,tickets,9385,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-10T14:09Z,import:king
+king,King,the UK,2026-12-10,,,listing,cinemas,173,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-10T14:09Z,import:king
+king,King,the UK,2026-12-10,,,presale,tickets,23448,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-10T14:09Z,import:king
+king,King,Qatar,2026-12-10,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-10T14:09Z,import:king
