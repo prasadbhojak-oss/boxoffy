@@ -24283,3 +24283,19 @@ king,King,Germany,2026-12-11,,0,presale,tickets,5,tickets,,Boxoffy seat count,ou
 king,King,Germany,2026-12-11,,0,presale,gross,92,USD,92,Boxoffy seat count,ours,live,t-13 snapshot (13 days before 24 Dec release),2026-12-11T22:19Z,cowork:king-t13
 king,King,Germany,2026-12-11,,0,presale,shows,35,count,,Boxoffy seat count,ours,live,t-13 snapshot (13 days before 24 Dec release),2026-12-11T22:19Z,cowork:king-t13
 king,King,Germany,2026-12-11,,0,presale,cinemas,25,count,,Boxoffy seat count,ours,live,t-13 snapshot (13 days before 24 Dec release),2026-12-11T22:19Z,cowork:king-t13
+king,King,Germany,2026-12-11,,,listing,cinemas,35,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-11T23:19Z,import:king
+king,King,Germany,2026-12-11,,,presale,tickets,566,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-11T23:19Z,import:king
+avengers-doomsday,,India,2026-12-17,,1,presale,tickets,693460,tickets,,Boxoffy seat count,ours,live,"District only, Thu 17 Dec show date, read 11 Dec 4:14 PM CT; subset of the market",2026-12-11T23:19Z,inbox:doomsday-20261211-1650
+avengers-doomsday,,India,2026-12-17,,1,presale,gross,39.97,INR_cr,,Boxoffy seat count,ours,live,"District only, Thu 17 Dec show date, read 11 Dec 4:14 PM CT; subset of the market",2026-12-11T23:19Z,inbox:doomsday-20261211-1650
+avengers-doomsday,,India,2026-12-17,,1,presale,shows,6564,count,,Boxoffy seat count,ours,live,"District only, Thu 17 Dec show date, read 11 Dec 4:14 PM CT; subset of the market",2026-12-11T23:19Z,inbox:doomsday-20261211-1650
+avengers-doomsday,,India,2026-12-17,,1,presale,cinemas,789,count,,Boxoffy seat count,ours,live,"District only, Thu 17 Dec show date, read 11 Dec 4:14 PM CT; subset of the market",2026-12-11T23:19Z,inbox:doomsday-20261211-1650
+avengers-doomsday,,India,2026-12-17,,1,presale,occupancy,43,pct,,Boxoffy seat count,ours,live,"District only, Thu 17 Dec show date, read 11 Dec 4:14 PM CT; subset of the market",2026-12-11T23:19Z,inbox:doomsday-20261211-1650
+king,King,Worldwide,2026-12-11,,0,presale,tickets,43555,tickets,,Boxoffy seat count,ours,live,t-13 snapshot (13 days before 24 Dec release),2026-12-11T23:19Z,cowork:king-t13
+king,King,Worldwide,2026-12-11,,0,presale,gross,625475,USD,625475,Boxoffy seat count,ours,live,t-13 snapshot (13 days before 24 Dec release),2026-12-11T23:19Z,cowork:king-t13
+king,King,Worldwide,2026-12-11,,0,presale,shows,8404,count,,Boxoffy seat count,ours,live,t-13 snapshot (13 days before 24 Dec release),2026-12-11T23:19Z,cowork:king-t13
+king,King,Worldwide,2026-12-11,,0,presale,cinemas,862,count,,Boxoffy seat count,ours,live,t-13 snapshot (13 days before 24 Dec release),2026-12-11T23:19Z,cowork:king-t13
+king,King,Germany,2026-12-11,,0,presale,tickets,455,tickets,,Boxoffy seat count,ours,estimate,t-13 snapshot (13 days before 24 Dec release),2026-12-11T23:19Z,cowork:king-t13
+king,King,Germany,2026-12-11,,0,presale,gross,6976,USD,6976,Boxoffy seat count,ours,estimate,t-13 snapshot (13 days before 24 Dec release),2026-12-11T23:19Z,cowork:king-t13
+king,King,Germany,2026-12-11,,0,presale,shows,39,count,,Boxoffy seat count,ours,estimate,t-13 snapshot (13 days before 24 Dec release),2026-12-11T23:19Z,cowork:king-t13
+king,King,Germany,2026-12-11,,0,presale,cinemas,35,count,,Boxoffy seat count,ours,estimate,t-13 snapshot (13 days before 24 Dec release),2026-12-11T23:19Z,cowork:king-t13
+king,King,Germany,2026-12-11,,0,presale,occupancy,5.9,pct,,Boxoffy seat count,ours,estimate,t-13 snapshot (13 days before 24 Dec release),2026-12-11T23:19Z,cowork:king-t13
