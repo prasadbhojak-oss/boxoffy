@@ -2573,18 +2573,18 @@ const INDIA_DAILY = {
   ],
 };
 const INDIA_WEEKLY = {
-  range: "Fri 4 Dec – Thu 10 Dec 2026 · running, to Mon 7",
+  range: "Fri 11 Dec – Thu 17 Dec 2026 · running, to Fri 11",
   rows: [
-    { title:"Eetha", lang:"Hindi", wk:1, week:34.75, est:false, total:34.75, note:"Opened Fri 4 Dec; Monday ₹6.00 Cr, down 54% from Sunday", tag:"NEW" },
-    { title:"Vrushakarma", lang:"Telugu + Tamil, Hindi, Malayalam", wk:1, week:31.0, est:false, total:31.0, note:"Opened Fri 4 Dec; Monday down 62%", tag:"NEW" },
-    { title:"Maatrubhumi", lang:"Hindi", wk:1, week:24.0, est:false, total:24.0, note:"Opened Fri 4 Dec; Monday down 68%", tag:"NEW" },
-    { title:"Ramayana: Part 1", lang:"Hindi + 4 dubs", wk:5, week:20.65, est:false, total:1074.9, note:"Days 30–33; fifth week" },
-    { title:"Mayan - Beyond The Shadows", lang:"Malayalam", wk:1, week:18.0, est:false, total:18.0, note:"Opened Thu 3 Dec; week 1 is Days 1–8", tag:"NEW" },
-    { title:"Alias Rukmini", lang:"Telugu", wk:1, week:9.2, est:false, total:9.2, note:"Opened Fri 4 Dec", tag:"NEW" },
-    { title:"Train", lang:"Tamil", wk:1, week:7.16, est:false, total:7.16, note:"Opened Fri 4 Dec", tag:"NEW" },
-    { title:"Makkal Kaavalan", lang:"Tamil", wk:1, week:5.75, est:false, total:5.75, note:"Opened Fri 4 Dec", tag:"NEW" },
-    { title:"Aakasamlo Oka Tara", lang:"Telugu + Malayalam, Tamil", wk:3, week:4.62, est:false, total:49.4, note:"Days 15–18" },
-    { title:"Hail Mary", lang:"Malayalam", wk:2, week:2.82, est:false, total:12.28, note:"Days 9–12" },
+    { title:"Eetha", lang:"Hindi", wk:2, week:6.75, est:false, total:60.5, note:"Week 1 ₹53.75 Cr; Friday ₹6.75 Cr, up on Thursday" },
+    { title:"Ramayana: Part 1", lang:"Hindi + 4 dubs", wk:6, week:2.05, est:false, total:1084.2, note:"Day 37; week 5 closed at ₹27.90 Cr" },
+    { title:"Vrushakarma", lang:"Telugu + Tamil, Hindi, Malayalam", wk:2, week:1.7, est:false, total:41.75, note:"Week 1 ₹40.05 Cr" },
+    { title:"Mayan - Beyond The Shadows", lang:"Malayalam", wk:2, week:1.65, est:false, total:25.2, note:"Week 1 (Days 1–8) ₹23.55 Cr; Day 9 up on Thursday" },
+    { title:"Idupu Kayitham", lang:"Telugu", wk:1, week:1.6, est:false, total:1.6, note:"Opened Fri 11 Dec", tag:"NEW" },
+    { title:"Mr Bhaarath", lang:"Tamil + Telugu", wk:1, week:0.9, est:false, total:0.9, note:"Opened Fri 11 Dec", tag:"NEW" },
+    { title:"Maatrubhumi", lang:"Hindi", wk:2, week:0.8, est:false, total:30.65, note:"Week 1 ₹29.85 Cr; Friday halved" },
+    { title:"Makkal Kaavalan", lang:"Tamil", wk:2, week:0.73, est:false, total:9.45, note:"Week 1 ₹8.72 Cr" },
+    { title:"Alias Rukmini", lang:"Telugu", wk:2, week:0.35, est:false, total:12.77, note:"Week 1 ₹12.42 Cr" },
+    { title:"Train", lang:"Tamil", wk:2, week:0.3, est:true, total:9.7, note:"Week 1 ₹9.40 Cr; Friday an early count" },
   ],
 };
 function IndiaWeeklyTop10() { return null; }
@@ -2615,20 +2615,20 @@ function IndiaWeeklyTop10_old() {
    page /india-box-office.html, which AI search and crawlers can read.
    All India figures nett, to the date in INDIA_BOARD.date. ~ = estimate. */
 const INDIA_BOARD = {
-  date: "Mon 7 Dec 2026",
-  week: "Fri 4 Dec - Mon 7 Dec",
-  trendDays: ["Tue","Wed","Thu","Fri","Sat","Sun","Mon"],
+  date: "Fri 11 Dec 2026",
+  week: "Fri 11 Dec - Fri 11 Dec",
+  trendDays: ["Sat","Sun","Mon","Tue","Wed","Thu","Fri"],
   rows: [
-  {"title": "Eetha", "lang": "Hindi", "day": 4, "nett": 6.0, "prev": 13.0, "trend": [6.0, 9.75, 13.0, 6.0], "week": 34.75, "total": 34.75, "ww": "₹47.58 Cr", "wwUsd": "$5.0M", "wwNote": "Worldwide gross after 4 days: India ₹41.58 Cr + overseas ₹6.00 Cr (industry figure)", "est": false, "tag": "NEW"},
-  {"title": "Vrushakarma", "lang": "Telugu + Tamil, Hindi, Malayalam", "day": 4, "nett": 3.65, "prev": 9.65, "trend": [8.85, 8.85, 9.65, 3.65], "week": 31.0, "total": 31.0, "ww": "₹46.95 Cr", "wwUsd": "$4.9M", "wwNote": "Worldwide gross after 4 days: India ₹36.00 Cr + overseas ₹10.95 Cr (industry figure)", "est": false, "tag": "NEW"},
-  {"title": "Mayan - Beyond The Shadows", "lang": "Malayalam", "day": 5, "nett": 2.65, "prev": 5.0, "trend": [3.0, 3.05, 4.3, 5.0, 2.65], "week": 18.0, "total": 18.0, "ww": "₹40.95 Cr", "wwUsd": "$4.3M", "wwNote": "Worldwide gross after 5 days: India ₹21.00 Cr + overseas ₹19.95 Cr (industry figure)", "est": false, "tag": "NEW"},
-  {"title": "Maatrubhumi", "lang": "Hindi", "day": 4, "nett": 2.5, "prev": 7.75, "trend": [6.75, 7.0, 7.75, 2.5], "week": 24.0, "total": 24.0, "ww": "₹37.83 Cr", "wwUsd": "$4.0M", "wwNote": "Worldwide gross after 4 days: India ₹28.48 Cr + overseas ₹9.35 Cr (industry figure)", "est": false, "tag": "NEW"},
-  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 33, "nett": 2.45, "prev": 8.55, "trend": [6.75, 4.95, 4.4, 3.2, 6.45, 8.55, 2.45], "week": 20.65, "total": 1074.9, "ww": "₹1,939 Cr", "wwUsd": "$205.7M", "wwNote": "running total, same as our live tracker", "est": false},
-  {"title": "Alias Rukmini", "lang": "Telugu", "day": 4, "nett": 1.25, "prev": 2.5, "trend": [3.1, 2.35, 2.5, 1.25], "week": 9.2, "total": 9.2, "ww": "₹14.17 Cr", "wwUsd": "$1.5M", "wwNote": "Worldwide gross after 4 days: India ₹10.67 Cr + overseas ₹3.50 Cr (industry figure)", "est": false, "tag": "NEW"},
-  {"title": "Makkal Kaavalan", "lang": "Tamil", "day": 4, "nett": 0.95, "prev": 2.2, "trend": [0.9, 1.7, 2.2, 0.95], "week": 5.75, "total": 5.75, "ww": "₹6.62 Cr", "wwUsd": "$0.7M", "wwNote": "India gross to Mon 7 Dec; overseas not reported", "est": false, "tag": "NEW"},
-  {"title": "Train", "lang": "Tamil", "day": 4, "nett": 0.86, "prev": 2.15, "trend": [1.95, 2.2, 2.15, 0.86], "week": 7.16, "total": 7.16, "ww": "₹8.32 Cr", "wwUsd": "$0.9M", "wwNote": "India gross to Mon 7 Dec; overseas not reported", "est": false, "tag": "NEW"},
-  {"title": "Aakasamlo Oka Tara", "lang": "Telugu + Malayalam, Tamil", "day": 18, "nett": 0.48, "prev": 1.86, "trend": [1.95, 1.7, 1.4, 0.78, 1.5, 1.86, 0.48], "week": 4.62, "total": 49.4, "ww": "₹76.97 Cr", "wwUsd": "$8.1M", "wwNote": "worldwide to Sun 6 Dec (industry figure)", "est": false},
-  {"title": "Sadhak Bamakhyapa", "lang": "Bengali", "day": 18, "nett": 0.41, "prev": 1.07, "trend": [0.54, 0.52, 0.54, 0.43, 0.73, 1.07, 0.41], "week": 2.64, "total": 8.88, "ww": "₹9.95 Cr", "wwUsd": "$1.0M", "wwNote": "India gross to Mon 7 Dec; overseas not reported", "est": false}
+  {"title": "Eetha", "lang": "Hindi", "day": 8, "nett": 6.75, "prev": 5.5, "trend": [9.75, 13.0, 6.0, 7.25, 6.25, 5.5, 6.75], "week": 6.75, "total": 60.5, "ww": "₹81.04 Cr", "wwUsd": "$8.5M", "wwNote": "Worldwide gross after 8 days: India ₹72.04 Cr + overseas ₹9.00 Cr (industry figure)", "est": false},
+  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 37, "nett": 2.05, "prev": 1.95, "trend": [6.45, 8.55, 2.45, 3.1, 2.2, 1.95, 2.05], "week": 2.05, "total": 1084.2, "ww": "₹1,953 Cr", "wwUsd": "$207.2M", "wwNote": "running total, same as our live tracker", "est": false},
+  {"title": "Vrushakarma", "lang": "Telugu + Tamil, Hindi, Malayalam", "day": 8, "nett": 1.7, "prev": 2.3, "trend": [9.1, 9.85, 3.65, 3.4, 2.65, 2.3, 1.7], "week": 1.7, "total": 41.75, "ww": "₹60.60 Cr", "wwUsd": "$6.4M", "wwNote": "Worldwide gross after 8 days: India ₹48.45 Cr + overseas ₹12.15 Cr (industry figure)", "est": false},
+  {"title": "Mayan - Beyond The Shadows", "lang": "Malayalam", "day": 9, "nett": 1.65, "prev": 1.45, "trend": [4.3, 5.0, 2.65, 2.35, 1.75, 1.45, 1.65], "week": 1.65, "total": 25.2, "ww": "₹52.07 Cr", "wwUsd": "$5.5M", "wwNote": "Worldwide gross after 9 days: India ₹29.37 Cr + overseas ₹22.70 Cr (industry figure)", "est": false},
+  {"title": "Idupu Kayitham", "lang": "Telugu", "day": 1, "nett": 1.6, "trend": [1.6], "week": 1.6, "total": 1.6, "ww": "₹1.86 Cr", "wwUsd": "$0.2M", "wwNote": "India gross, opening day; overseas not reported", "est": false, "tag": "NEW"},
+  {"title": "Mr Bhaarath", "lang": "Tamil + Telugu", "day": 1, "nett": 0.9, "trend": [0.9], "week": 0.9, "total": 0.9, "ww": "₹1.06 Cr", "wwUsd": "$0.1M", "wwNote": "India gross, opening day; overseas not reported", "est": false, "tag": "NEW"},
+  {"title": "Maatrubhumi", "lang": "Hindi", "day": 8, "nett": 0.8, "prev": 1.6, "trend": [7.0, 7.75, 2.5, 2.5, 1.75, 1.6, 0.8], "week": 0.8, "total": 30.65, "ww": "₹47.60 Cr", "wwUsd": "$5.0M", "wwNote": "Worldwide gross after 8 days: India ₹36.25 Cr + overseas ₹11.35 Cr (industry figure)", "est": false},
+  {"title": "Makkal Kaavalan", "lang": "Tamil", "day": 8, "nett": 0.73, "prev": 0.85, "trend": [1.7, 2.2, 0.95, 1.15, 0.97, 0.85, 0.73], "week": 0.73, "total": 9.45, "ww": "₹10.85 Cr", "wwUsd": "$1.1M", "wwNote": "India gross to Fri 11 Dec; overseas not reported", "est": false},
+  {"title": "Alias Rukmini", "lang": "Telugu", "day": 8, "nett": 0.35, "prev": 0.95, "trend": [2.35, 2.5, 1.25, 1.2, 1.07, 0.95, 0.35], "week": 0.35, "total": 12.77, "ww": "₹18.44 Cr", "wwUsd": "$1.9M", "wwNote": "Worldwide gross after 7 days: India ₹14.39 Cr + overseas ₹4.05 Cr (industry figure); Day 8 not yet added", "est": false},
+  {"title": "Train", "lang": "Tamil", "day": 8, "nett": 0.3, "prev": 0.67, "trend": [2.2, 2.15, 0.86, 0.83, 0.74, 0.67, 0.3], "week": 0.3, "total": 9.7, "ww": "₹11.21 Cr", "wwUsd": "$1.2M", "wwNote": "India gross to Fri 11 Dec; overseas not reported. Friday figure is an early count and may be revised", "est": true}
 ],
 };
 
@@ -4805,10 +4805,10 @@ function WeekendLeadHero() {
         <div style={{ flex:1, minWidth:0, display:"flex", flexDirection:"column", justifyContent:"center" }}>
           <span style={{ alignSelf:"flex-start", background:"#C8201A", color:"#FFFFFF", fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:9, letterSpacing:"0.12em", padding:"2px 7px", borderRadius:2, marginBottom:7 }}>LIVE · RAMAYANA · RUNNING TOTAL</span>
           <div style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:900, fontSize:"clamp(15px, 1.7vw, 17px)", color:"#FFFFFF", lineHeight:1.15, letterSpacing:"-0.01em" }}>
-            RAMAYANA: $205.7M (₹1,939 CR) WORLDWIDE SO FAR.
+            RAMAYANA: $206.1M (₹1,943 CR) WORLDWIDE SO FAR.
           </div>
           <div style={{ fontFamily:"'DM Sans', sans-serif", fontSize:10.5, color:"#9CA3AF", marginTop:5, lineHeight:1.4 }}>
-            India ₹1,077.25 Cr nett, 34 days. North America ~$32.0M.
+            India ₹1,080 Cr nett, 35 days. North America ~$32.1M.
           </div>
           <span style={{ fontFamily:"'Barlow Condensed', sans-serif", fontWeight:700, fontSize:11, color:"#E5C882", letterSpacing:"0.06em", marginTop:8 }}>OPEN THE LIVE TRACKER →</span>
         </div>
@@ -5280,10 +5280,10 @@ const RAMAYANA_TRACKER = {
   // 5 NOV 21:40 CT: the homepage strip is now RAMAYANA ACTUALS - a compact
   // running total (previews + Day 1). Presale fields above stay as the record.
   actuals: {
-    asOf: "8 Dec · 8:50 AM CT",
-    ww: "$205.7M", wwInr: "₹1,939 Cr · Sony to 1 Dec + Wed-Tue running total",
-    india: "₹1,077.25 Cr", indiaNote: "nett incl. Tue live ₹2.35 Cr · Wed advance ₹1.44 Cr gross",
-    na: "$31.74M", naNote: "to Fri 4 Dec · biggest Indian film ever in N. America",
+    asOf: "12 Dec · 2:15 PM CT",
+    ww: "$207.2M", wwInr: "₹1,953 Cr · Sony to 1 Dec + 2–12 Dec running total",
+    india: "₹1,088.55 Cr", indiaNote: "nett to Sat 12 Dec (industry day figure) · Sun adv. ₹2.11 Cr gross",
+    na: "$32.17M", naNote: "to Sat 12 Dec · biggest Indian film ever in N. America",
     overseas: "~$35.1M", overseasNote: "outside India & N. America · to Sun 6 Dec · Sony base + our count",
   },
 };

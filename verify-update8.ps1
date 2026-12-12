@@ -566,7 +566,7 @@ Need $page 'Coming soon'         'plain wording for uncounted markets'
 
 Write-Host ''
 Write-Host '=== 2. the worldwide rename and the three-country maps'
-Need $page '<h1>Ramayana Presales' 'page renamed'
+Need $page '<h1>Ramayana Box Office Collection' 'page renamed'
 Need $page 'Rest of world'       'worldwide ticket split'
 Need $page 'const MKT='          'three-country map registry'
 Need $page 'function worldMaps'  'country map thumbnails'
