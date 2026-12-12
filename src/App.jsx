@@ -8327,7 +8327,7 @@ export default function App() {
 
             {/* Copyright strip */}
             <div style={{ display:"flex", alignItems:"center", justifyContent:"space-between", flexWrap:"wrap", gap:8, color:T.textMuted, lineHeight:1.8 }}>
-              <span style={{ fontSize:11 }}>© 2026 Boxoffy.com · Box Office Intelligence · Box office data from industry tracking sources · Updated 12 Nov 2026 · All figures in ₹ Crores</span>
+              <span style={{ fontSize:11 }}>© 2026 Boxoffy.com · Box Office Intelligence · Box office data from industry tracking sources · Updated 12 Dec 2026 · All figures in ₹ Crores</span>
               <a
                 href="mailto:info@boxoffy.com"
                 onMouseEnter={e => e.target.style.color=T.accent}
