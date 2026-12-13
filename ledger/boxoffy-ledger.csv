@@ -25057,3 +25057,13 @@ yeh-prem-mol-liya,Yeh Prem Mol Liya,Worldwide,2026-12-12,,,to_date,gross,42.02,I
 arivu,Arivu,India,2026-12-12,,2,day,nett,0.36,INR_cr,,Sacnilk day-wise (industry figure),industry,final,Sat 12 Dec; outside top 10,2026-12-13T13:49Z,inbox:india-board-20261213-0745
 arivu,Arivu,India,2026-12-12,,2,to_date,nett,0.6,INR_cr,,Sacnilk day-wise (industry figure),industry,final,,2026-12-13T13:49Z,inbox:india-board-20261213-0745
 arivu,Arivu,Worldwide,2026-12-12,,,to_date,gross,0.68,INR_cr,71579,Sacnilk day-wise (industry figure),industry,final,,2026-12-13T13:49Z,inbox:india-board-20261213-0745
+ramayana,Ramayana: Part 1,Worldwide,2026-12-12,,,to_date,gross,1953,INR_cr,207700000,Boxoffy India board (industry figure),industry,final,,2026-12-13T14:44Z,import:board
+ramayana,Ramayana: Part 1,India,2026-12-13,2026-11-05,,to_date,nett,1323.68,INR_cr,,Ramayana tracker · Industry figure to Sun 13 Dec (live) · Sony actuals to Sun 6 Dec,studio,final,,2026-12-13T14:44Z,import:ramayana
+ramayana,,India,2026-12-13,,39,day,nett,4.19,INR_cr,,industry figure,industry,live,"live estimate 8:03 PM IST, 2,422 shows tracked; Hindi 3.31, Kannada 0.46, Tamil 0.42",2026-12-13T14:44Z,inbox:ramayana-india-20261213-0845
+ramayana,,India,2026-12-13,,39,day,gross,4.94,INR_cr,,industry figure,industry,live,live estimate 8:03 PM IST,2026-12-13T14:44Z,inbox:ramayana-india-20261213-0845
+ramayana,,India,2026-12-13,,39,day,shows,2761,count,,industry figure,industry,live,shows tracked today,2026-12-13T14:44Z,inbox:ramayana-india-20261213-0845
+ramayana,,India,2026-12-13,,39,day,occupancy,32,pct,,industry figure,industry,live,"all shows tracked, 8:03 PM IST",2026-12-13T14:44Z,inbox:ramayana-india-20261213-0845
+ramayana,,India,2026-12-14,,40,presale,gross,0.882,INR_cr,,industry figure,industry,partial,"advance so far 7 PM IST, with block seats (Rs 48.36 L without); 33,491 tickets; 2,581 shows; 6%",2026-12-13T14:44Z,inbox:ramayana-india-20261213-0845
+ramayana,,India,2026-12-14,,40,presale,tickets,33491,tickets,,industry figure,industry,partial,"advance so far, with block seats",2026-12-13T14:44Z,inbox:ramayana-india-20261213-0845
+ramayana,,India,2026-12-13,2026-11-05,,to_date,nett,1092.74,INR_cr,,industry figure,industry,live,39 days incl. Sun live estimate,2026-12-13T14:44Z,inbox:ramayana-india-20261213-0845
+ramayana,,India,2026-12-13,2026-11-05,,to_date,gross,1304.44,INR_cr,,industry figure,industry,live,39 days incl. Sun live estimate,2026-12-13T14:44Z,inbox:ramayana-india-20261213-0845
