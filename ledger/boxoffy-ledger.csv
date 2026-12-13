@@ -24764,3 +24764,14 @@ king,King,Germany,2026-12-13,,,listing,cinemas,23,count,,Boxoffy listing sweep,o
 king,King,Germany,2026-12-13,,,presale,tickets,761,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-13T05:34Z,import:king
 king,King,Sweden,2026-12-13,,,listing,cinemas,7,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-13T05:34Z,import:king
 king,King,Sweden,2026-12-13,,,presale,tickets,227,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-13T05:34Z,import:king
+ramayana,,India,2026-12-13,,39,day,nett,0.73,INR_cr,,industry figure,industry,live,"live estimate 11:03 AM IST, 717 shows tracked; Hindi 0.57, Kannada 0.08, Tamil 0.08",2026-12-13T05:44Z,inbox:ramayana-india-20261212-2345
+ramayana,,India,2026-12-13,,39,day,gross,0.86,INR_cr,,industry figure,industry,live,live estimate 11:03 AM IST,2026-12-13T05:44Z,inbox:ramayana-india-20261212-2345
+ramayana,,India,2026-12-13,,39,day,shows,783,count,,industry figure,industry,live,shows tracked today,2026-12-13T05:44Z,inbox:ramayana-india-20261212-2345
+ramayana,,India,2026-12-13,,39,day,occupancy,19,pct,,industry figure,industry,live,"all shows tracked, 11:03 AM IST",2026-12-13T05:44Z,inbox:ramayana-india-20261212-2345
+ramayana,,India,2026-12-13,,39,presale,gross,2.18,INR_cr,,industry figure,industry,final,"advance final 6 AM IST, with block seats (1.53 Cr without); 65,709 tickets; 3,306 shows; 10%",2026-12-13T05:44Z,inbox:ramayana-india-20261212-2345
+ramayana,,India,2026-12-13,,39,presale,tickets,65709,tickets,,industry figure,industry,final,"advance final, with block seats",2026-12-13T05:44Z,inbox:ramayana-india-20261212-2345
+ramayana,,India,2026-12-14,,40,presale,gross,0.6954,INR_cr,,industry figure,industry,partial,"advance so far 10 AM IST, with block seats (Rs 37.03 L without); 26,263 tickets; 1,935 shows; 7%",2026-12-13T05:44Z,inbox:ramayana-india-20261212-2345
+ramayana,,India,2026-12-14,,40,presale,tickets,26263,tickets,,industry figure,industry,partial,"advance so far, with block seats",2026-12-13T05:44Z,inbox:ramayana-india-20261212-2345
+ramayana,,India,2026-12-12,,38,day,nett,4.35,INR_cr,,industry figure,industry,final,posted day figure; 1.86 lakh footfalls,2026-12-13T05:44Z,inbox:ramayana-india-20261212-2345
+ramayana,,India,2026-12-12,,38,day,gross,5.2,INR_cr,,industry figure,industry,final,posted day figure,2026-12-13T05:44Z,inbox:ramayana-india-20261212-2345
+ramayana,,India,2026-12-13,2026-11-05,,to_date,nett,1089.28,INR_cr,,industry figure,industry,live,39 days incl. Sun live estimate,2026-12-13T05:44Z,inbox:ramayana-india-20261212-2345
