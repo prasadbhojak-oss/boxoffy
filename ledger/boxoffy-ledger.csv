@@ -25746,3 +25746,15 @@ king,King,UAE,2026-12-14,,,presale,tickets,3885,tickets,,Boxoffy listing sweep,o
 king,King,Saudi Arabia,2026-12-14,,,presale,tickets,1144,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-14T16:09Z,import:king
 king,King,Qatar,2026-12-14,,,presale,tickets,697,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-14T16:09Z,import:king
 avengers-doomsday,,Worldwide,2026-12-14,2026-12-16,,presale,gross,532894311,USD,532894311,Boxoffy running total,ours,estimate,"Running total 14 Dec 10:30 AM CT: $532.89M / 47,464,261 tickets (South Korea KOBIS 1:11 AM KST 15 Dec + India industry figure 9:03 PM IST 14 Dec + prior); not an approved worldwide figure",2026-12-14T17:09Z,inbox:doomsday-20261214-1030
+ramayana,Ramayana: Part 1,India,2026-12-13,2026-11-05,,to_date,nett,1326.62,INR_cr,,Ramayana tracker · Industry figure to Sun 13 Dec (final) + Mon live · Sony to 6 Dec,studio,final,,2026-12-14T20:09Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-12-14,,40,day,nett,1.5,INR_cr,,Ramayana tracker · Industry figure to Sun 13 Dec (final) + Mon live · Sony to 6 Dec,industry,final,Mon Day 40 · live,2026-12-14T20:09Z,import:ramayana
+avengers-doomsday,,Worldwide,2026-12-14,2026-12-16,,presale,gross,532927796,USD,532927796,Boxoffy running total,ours,estimate,"Running total 14 Dec 1:20 PM CT: $532.93M / 47,469,442 tickets (South Korea KOBIS 4:12 AM KST 15 Dec + India industry figure 12:00 AM IST 15 Dec + prior); not an approved worldwide figure",2026-12-14T20:09Z,inbox:doomsday-20261214-1320
+ramayana,,India,2026-12-14,,40,day,nett,1.5,INR_cr,,industry figure,industry,live,day-end live; Hindi 1.10 Kan 0.14 Mal 0.15 Tam 0.10 Tel 0.01,2026-12-14T20:09Z,inbox:ramayana-india-20261214-1345
+ramayana,,India,2026-12-14,,40,day,gross,1.78,INR_cr,,industry figure,industry,live,day-end live,2026-12-14T20:09Z,inbox:ramayana-india-20261214-1345
+ramayana,,India,2026-12-14,,40,day,tickets,77216,tickets,,industry figure,industry,live,footfalls,2026-12-14T20:09Z,inbox:ramayana-india-20261214-1345
+ramayana,,India,2026-12-14,,40,day,shows,2951,count,,industry figure,industry,live,shows tracked; 8% occupancy,2026-12-14T20:09Z,inbox:ramayana-india-20261214-1345
+ramayana,,India,2026-12-14,,40,day,occupancy,8,pct,,industry figure,industry,live,all shows tracked,2026-12-14T20:09Z,inbox:ramayana-india-20261214-1345
+ramayana,,India,2026-12-14,2026-11-05,,to_date,nett,1095.15,INR_cr,,industry figure,industry,live,40 days incl Mon live,2026-12-14T20:09Z,inbox:ramayana-india-20261214-1345
+ramayana,,India,2026-12-14,2026-11-05,,to_date,gross,1307.38,INR_cr,,industry figure,industry,live,40 days incl Mon live,2026-12-14T20:09Z,inbox:ramayana-india-20261214-1345
+ramayana,,India,2026-12-15,,41,presale,gross,0.9523,INR_cr,,industry figure,industry,partial,"Tue advance with block seats, 15 Dec 00:00 IST; 2,985 shows, 46,003 tickets",2026-12-14T20:09Z,inbox:ramayana-india-20261214-1345
+ramayana,,India,2026-12-15,,41,presale,tickets,46003,tickets,,industry figure,industry,partial,Tue advance,2026-12-14T20:09Z,inbox:ramayana-india-20261214-1345
