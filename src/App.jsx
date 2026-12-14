@@ -5703,15 +5703,13 @@ function EdModuleGrid({ S }) {
           {col("/king", "/king-poster.jpg", "KING", "#1F2937", `Presales · ${S.king.days} days to go`, "King", S.king.usd ? fU(S.king.usd) : S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
                S.king.sold ? "presales so far · " + fmtT(S.king.sold) + " tickets sold" : `markets listed so far, of ${S.king.mk || 0} we track`,
                <MiniProgress n={S.king.n} of={Math.min(S.king.mk || 12, 24)} label={`${S.king.n} listed · bookings not open in most markets`} />, "Markets on sale")}
+          <a href="/ai-in-hollywood-and-bollywood.html" className="ed-gcol" style={{ textDecoration:"none", display:"flex", flexDirection:"column", justifyContent:"center", padding:"14px 18px 12px", borderLeft:`1px solid ${ED.rule}`, minWidth:0, background:"linear-gradient(160deg,#1c1127 0%,#120b1e 100%)" }}>
+            <span style={{ fontFamily:ED.sans, fontSize:9.5, fontWeight:800, letterSpacing:"0.16em", textTransform:"uppercase", color:"#E8A06B" }}>Sunday Read</span>
+            <span style={{ fontFamily:ED.serif, fontWeight:700, fontSize:19, lineHeight:1.15, color:"#FFFFFF", margin:"7px 0 7px" }}>Lights, Camera, Algorithm</span>
+            <span style={{ fontFamily:ED.sans, fontSize:11.5, color:"#C9C2D6", lineHeight:1.4 }}>How AI quietly took a seat in Hollywood and Bollywood.</span>
+            <span style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, color:"#E8A06B", marginTop:12 }}>26 min read →</span>
+          </a>
         </div>
-        <a href="/ai-in-hollywood-and-bollywood.html" style={{ display:"flex", alignItems:"center", gap:16, textDecoration:"none", margin:"12px 0 4px", padding:"13px 18px", borderRadius:10, flexWrap:"wrap", background:"linear-gradient(100deg,#140b16 0%,#241427 58%,#171130 100%)", border:`1px solid ${ED.rule}` }}>
-          <span style={{ fontFamily:ED.sans, fontSize:10, fontWeight:800, letterSpacing:"0.18em", textTransform:"uppercase", color:"#E8A06B", flexShrink:0 }}>Sunday Read</span>
-          <span style={{ minWidth:0, flex:1 }}>
-            <span style={{ display:"block", fontFamily:ED.serif, fontWeight:700, fontSize:20, lineHeight:1.12, color:"#FFFFFF" }}>Lights, Camera, Algorithm</span>
-            <span style={{ display:"block", fontFamily:ED.sans, fontSize:12.5, color:"#C9C2D6", marginTop:3, lineHeight:1.4 }}>How AI quietly took a seat in Hollywood and Bollywood — the tools, the money, and the fight over who gets credited.</span>
-          </span>
-          <span style={{ fontFamily:ED.sans, fontSize:12, fontWeight:700, color:"#E8A06B", whiteSpace:"nowrap", flexShrink:0 }}>26 min read →</span>
-        </a>
         <a href="/india-cinema-state-2026.html" style={{ display:"flex", justifyContent:"space-between", gap:10, textDecoration:"none", padding:"8px 0 0", color:ED.ink }}>
           <span style={{ fontFamily:ED.serif, fontSize:14.5 }}><span style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", color:ED.red, marginRight:8 }}>ANALYSIS</span>The State of Indian Cinema 2026: record revenue, fewer seats</span>
           <span style={{ fontFamily:ED.sans, fontSize:12, color:ED.mute, whiteSpace:"nowrap" }}>12 min →</span>
