@@ -2620,7 +2620,7 @@ const INDIA_BOARD = {
   trendDays: ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],
   rows: [
   {"title": "Eetha", "lang": "Hindi", "day": 9, "nett": 12, "prev": 6.75, "trend": [13, 6, 7.25, 6.25, 5.5, 6.75, 12], "week": 18.75, "total": 72.5, "ww": "₹96.84 Cr", "wwUsd": "$10.2M", "wwNote": "Worldwide gross after 9 days: India ₹86.34 Cr + overseas ₹10.50 Cr (industry figure)", "est": false},
-  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 38, "nett": 4.35, "prev": 2.05, "trend": [8.55, 2.45, 3.1, 2.2, 1.95, 2.05, 4.35], "week": 6.4, "total": 1088.55, "ww": "₹1,953 Cr", "wwUsd": "$207.7M", "wwNote": "running total, same as our live tracker", "est": false},
+  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 39, "nett": 5.1, "prev": 4.35, "trend": [2.45, 3.1, 2.2, 1.95, 2.05, 4.35, 5.1], "week": 11.5, "total": 1093.65, "ww": "₹1,955 Cr", "wwUsd": "$207.8M", "wwNote": "running total, same as our live tracker", "est": false},
   {"title": "Idupu Kayitham", "lang": "Telugu", "day": 2, "nett": 3.65, "prev": 1.85, "trend": [1.85, 3.65], "week": 5.5, "total": 5.5, "ww": "₹8.56 Cr", "wwUsd": "$0.9M", "wwNote": "Worldwide gross after 2 days: India ₹6.36 Cr + overseas ₹2.20 Cr (industry figure)", "est": false, "tag": "NEW"},
   {"title": "Vrushakarma", "lang": "Telugu + Tamil, Hindi, Malayalam", "day": 9, "nett": 2.7, "prev": 1.7, "trend": [9.85, 3.65, 3.4, 2.65, 2.3, 1.7, 2.7], "week": 4.4, "total": 44.45, "ww": "₹64.25 Cr", "wwUsd": "$6.8M", "wwNote": "Worldwide gross after 9 days: India ₹51.60 Cr + overseas ₹12.65 Cr (industry figure)", "est": false},
   {"title": "Mayan - Beyond The Shadows", "lang": "Malayalam", "day": 10, "nett": 2.4, "prev": 1.65, "trend": [5, 2.65, 2.35, 1.75, 1.45, 1.65, 2.4], "week": 4.05, "total": 27.6, "ww": "₹56.87 Cr", "wwUsd": "$6.0M", "wwNote": "Worldwide gross after 10 days: India ₹32.17 Cr + overseas ₹24.70 Cr (industry figure)", "est": false},
@@ -5280,10 +5280,10 @@ const RAMAYANA_TRACKER = {
   // 5 NOV 21:40 CT: the homepage strip is now RAMAYANA ACTUALS - a compact
   // running total (previews + Day 1). Presale fields above stay as the record.
   actuals: {
-    asOf: "13 Dec · 8:45 AM CT",
-    ww: "$207.7M", wwInr: "₹1,953 Cr · Sony to 1 Dec + 2–13 Dec running total",
-    india: "₹1,092.74 Cr", indiaNote: "nett to Sun 13 Dec (Sun live) · Mon adv. ₹88.20 L gross",
-    na: "$32.17M", naNote: "to Sat 12 Dec · biggest Indian film ever in N. America",
+    asOf: "13 Dec · 2:25 PM CT",
+    ww: "$207.8M", wwInr: "₹1,955 Cr · Sony to 1 Dec + 2–13 Dec running total",
+    india: "₹1,093.65 Cr", indiaNote: "nett to Sun 13 Dec (final) · Mon adv. ₹98.15 L gross",
+    na: "$32.18M", naNote: "to Sun 13 Dec · biggest Indian film ever in N. America",
     overseas: "~$35.1M", overseasNote: "outside India & N. America · to Sun 6 Dec · Sony base + our count",
   },
 };
@@ -5697,9 +5697,6 @@ function EdModuleGrid({ S }) {
           {col("/yeh-prem-mol-liya", "/ypml-poster.jpg", "YEH PREM MOL LIYA", "#5b1a2a", (S.ypml.act ? "Actuals · in cinemas" : `Presales · ${S.ypml.days} days to go`), "Yeh Prem Mol Liya", (S.ypml.act || fU(S.ypml.usd) || fmtT(S.ypml.t)),
                <>{S.ypml.act ? S.ypml.actNote : <>presales so far · {fmtT(S.ypml.t)} tickets sold</>}{S.ypml.chg ? <span style={{ color:ED.up, fontWeight:600 }}> ▲{S.ypml.chg.toLocaleString("en-US")} today</span> : null}</>,
                <MiniArea pts={S.ypml.spark} labels={["first read", "now"]} />, "Tickets sold, today's reads")}
-          {col("/maatrubhumi", "/maatrubhumi-poster.jpg", "MAATRU BHUMI", "#1f3d2a", (S.mb.run ? "Actuals · Day " + S.mb.run.day : "Actuals · Day 1"), "Maatrubhumi", S.mb.inr ? "₹" + (S.mb.inr / 1e7).toFixed(2) + " Cr" : S.mb.usd ? fU(S.mb.usd) : "Live",
-               <>{S.mb.run ? "India nett, " + S.mb.run.day + " days" : "India Day 1 nett"}{S.mb.est ? " (est.)" : ""} · Salman Khan · released Fri 4 Dec</>,
-               null, "Actuals tracker")}
           {col("/eetha", "/eetha-poster.jpg", "EETHA", "#4a1d3f", (S.eetha.run ? "Actuals · Day " + S.eetha.run.day : "Actuals · Day 1"), "Eetha", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : S.eetha.usd ? fU(S.eetha.usd) : "Live",
                <>{S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett"}{S.eetha.est ? " (est.)" : ""} · Shraddha Kapoor · released Fri 4 Dec</>,
                null, "Actuals tracker")}
@@ -5707,6 +5704,14 @@ function EdModuleGrid({ S }) {
                S.king.sold ? "presales so far · " + fmtT(S.king.sold) + " tickets sold" : `markets listed so far, of ${S.king.mk || 0} we track`,
                <MiniProgress n={S.king.n} of={Math.min(S.king.mk || 12, 24)} label={`${S.king.n} listed · bookings not open in most markets`} />, "Markets on sale")}
         </div>
+        <a href="/ai-in-hollywood-and-bollywood.html" style={{ display:"flex", alignItems:"center", gap:16, textDecoration:"none", margin:"12px 0 4px", padding:"13px 18px", borderRadius:10, flexWrap:"wrap", background:"linear-gradient(100deg,#140b16 0%,#241427 58%,#171130 100%)", border:`1px solid ${ED.rule}` }}>
+          <span style={{ fontFamily:ED.sans, fontSize:10, fontWeight:800, letterSpacing:"0.18em", textTransform:"uppercase", color:"#E8A06B", flexShrink:0 }}>Sunday Read</span>
+          <span style={{ minWidth:0, flex:1 }}>
+            <span style={{ display:"block", fontFamily:ED.serif, fontWeight:700, fontSize:20, lineHeight:1.12, color:"#FFFFFF" }}>Lights, Camera, Algorithm</span>
+            <span style={{ display:"block", fontFamily:ED.sans, fontSize:12.5, color:"#C9C2D6", marginTop:3, lineHeight:1.4 }}>How AI quietly took a seat in Hollywood and Bollywood — the tools, the money, and the fight over who gets credited.</span>
+          </span>
+          <span style={{ fontFamily:ED.sans, fontSize:12, fontWeight:700, color:"#E8A06B", whiteSpace:"nowrap", flexShrink:0 }}>26 min read →</span>
+        </a>
         <a href="/india-cinema-state-2026.html" style={{ display:"flex", justifyContent:"space-between", gap:10, textDecoration:"none", padding:"8px 0 0", color:ED.ink }}>
           <span style={{ fontFamily:ED.serif, fontSize:14.5 }}><span style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", color:ED.red, marginRight:8 }}>ANALYSIS</span>The State of Indian Cinema 2026: record revenue, fewer seats</span>
           <span style={{ fontFamily:ED.sans, fontSize:12, color:ED.mute, whiteSpace:"nowrap" }}>12 min →</span>
