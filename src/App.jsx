@@ -2573,18 +2573,18 @@ const INDIA_DAILY = {
   ],
 };
 const INDIA_WEEKLY = {
-  range: "Fri 11 Dec – Thu 17 Dec 2026 · running, to Sat 12",
+  range: "Fri 11 Dec – Thu 17 Dec 2026 · running, to Sun 13",
   rows: [
-    { title:"Eetha", lang:"Hindi", wk:2, week:18.75, est:false, total:72.5, note:"Week 1 ₹53.75 Cr; Saturday ₹12.00 Cr, up 78%" },
-    { title:"Ramayana: Part 1", lang:"Hindi + 4 dubs", wk:6, week:6.4, est:false, total:1088.55, note:"Day 38; week 5 closed at ₹27.90 Cr" },
-    { title:"Idupu Kayitham", lang:"Telugu", wk:1, week:5.5, est:false, total:5.5, note:"Opened Fri 11 Dec; Saturday nearly doubled", tag:"NEW" },
-    { title:"Vrushakarma", lang:"Telugu + Tamil, Hindi, Malayalam", wk:2, week:4.4, est:false, total:44.45, note:"Week 1 ₹40.05 Cr" },
-    { title:"Mayan - Beyond The Shadows", lang:"Malayalam", wk:2, week:4.05, est:false, total:27.6, note:"Week 1 (Days 1–8) ₹23.55 Cr" },
-    { title:"Mr Bhaarath", lang:"Tamil + Telugu", wk:1, week:2.25, est:false, total:2.25, note:"Opened Fri 11 Dec", tag:"NEW" },
-    { title:"Maatrubhumi", lang:"Hindi", wk:2, week:2.15, est:false, total:32.0, note:"Week 1 ₹29.85 Cr" },
-    { title:"Makkal Kaavalan", lang:"Tamil", wk:2, week:1.92, est:false, total:10.64, note:"Week 1 ₹8.72 Cr" },
-    { title:"Alias Rukmini", lang:"Telugu", wk:2, week:0.79, est:false, total:13.21, note:"Week 1 ₹12.42 Cr" },
-    { title:"Train", lang:"Tamil", wk:2, week:0.71, est:false, total:10.11, note:"Week 1 ₹9.40 Cr" },
+    { title:"Eetha", lang:"Hindi", wk:2, week:32.5, est:false, total:86.25, note:"Week 1 ₹53.75 Cr; Sunday ₹13.75 Cr, crosses ₹85 Cr" },
+    { title:"Ramayana: Part 1", lang:"Hindi + 4 dubs", wk:6, week:11.5, est:false, total:1093.65, note:"Day 39; week 5 closed at ₹27.90 Cr" },
+    { title:"Idupu Kayitham", lang:"Telugu", wk:1, week:9.85, est:false, total:9.85, note:"Opened Fri 11 Dec; ₹9.85 Cr opening weekend", tag:"NEW" },
+    { title:"Vrushakarma", lang:"Telugu + Tamil, Hindi, Malayalam", wk:2, week:7.15, est:false, total:47.2, note:"Week 1 ₹40.05 Cr" },
+    { title:"Mayan - Beyond The Shadows", lang:"Malayalam", wk:2, week:6.3, est:false, total:29.85, note:"Week 1 (Days 1–8) ₹23.55 Cr" },
+    { title:"Mr Bhaarath", lang:"Tamil + Telugu", wk:1, week:3.84, est:false, total:3.84, note:"Opened Fri 11 Dec; ₹3.84 Cr opening weekend", tag:"NEW" },
+    { title:"Maatrubhumi", lang:"Hindi", wk:2, week:3.55, est:false, total:33.4, note:"Week 1 ₹29.85 Cr" },
+    { title:"Makkal Kaavalan", lang:"Tamil", wk:2, week:3.14, est:false, total:11.86, note:"Week 1 ₹8.72 Cr" },
+    { title:"Alias Rukmini", lang:"Telugu", wk:2, week:1.21, est:false, total:13.63, note:"Week 1 ₹12.42 Cr" },
+    { title:"Arivu", lang:"Tamil + Telugu", wk:1, week:1.11, est:false, total:1.11, note:"Opened Fri 11 Dec; rising daily", tag:"NEW" },
   ],
 };
 function IndiaWeeklyTop10() { return null; }
@@ -2615,20 +2615,20 @@ function IndiaWeeklyTop10_old() {
    page /india-box-office.html, which AI search and crawlers can read.
    All India figures nett, to the date in INDIA_BOARD.date. ~ = estimate. */
 const INDIA_BOARD = {
-  date: "Sat 12 Dec 2026",
-  week: "Fri 11 Dec - Sat 12 Dec",
-  trendDays: ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],
+  date: "Sun 13 Dec 2026",
+  week: "Fri 11 Dec - Sun 13 Dec",
+  trendDays: ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
   rows: [
-  {"title": "Eetha", "lang": "Hindi", "day": 9, "nett": 12, "prev": 6.75, "trend": [13, 6, 7.25, 6.25, 5.5, 6.75, 12], "week": 18.75, "total": 72.5, "ww": "₹96.84 Cr", "wwUsd": "$10.2M", "wwNote": "Worldwide gross after 9 days: India ₹86.34 Cr + overseas ₹10.50 Cr (industry figure)", "est": false},
+  {"title": "Eetha", "lang": "Hindi", "day": 10, "nett": 13.75, "prev": 12, "trend": [6, 7.25, 6.25, 5.5, 6.75, 12, 13.75], "week": 32.5, "total": 86.25, "ww": "₹114.69 Cr", "wwUsd": "$12.1M", "wwNote": "Worldwide gross after 10 days: India ₹102.69 Cr + overseas ₹12.00 Cr (industry figure)", "est": false},
   {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 39, "nett": 5.1, "prev": 4.35, "trend": [2.45, 3.1, 2.2, 1.95, 2.05, 4.35, 5.1], "week": 11.5, "total": 1093.65, "ww": "₹1,955 Cr", "wwUsd": "$207.8M", "wwNote": "running total, same as our live tracker", "est": false},
-  {"title": "Idupu Kayitham", "lang": "Telugu", "day": 2, "nett": 3.65, "prev": 1.85, "trend": [1.85, 3.65], "week": 5.5, "total": 5.5, "ww": "₹8.56 Cr", "wwUsd": "$0.9M", "wwNote": "Worldwide gross after 2 days: India ₹6.36 Cr + overseas ₹2.20 Cr (industry figure)", "est": false, "tag": "NEW"},
-  {"title": "Vrushakarma", "lang": "Telugu + Tamil, Hindi, Malayalam", "day": 9, "nett": 2.7, "prev": 1.7, "trend": [9.85, 3.65, 3.4, 2.65, 2.3, 1.7, 2.7], "week": 4.4, "total": 44.45, "ww": "₹64.25 Cr", "wwUsd": "$6.8M", "wwNote": "Worldwide gross after 9 days: India ₹51.60 Cr + overseas ₹12.65 Cr (industry figure)", "est": false},
-  {"title": "Mayan - Beyond The Shadows", "lang": "Malayalam", "day": 10, "nett": 2.4, "prev": 1.65, "trend": [5, 2.65, 2.35, 1.75, 1.45, 1.65, 2.4], "week": 4.05, "total": 27.6, "ww": "₹56.87 Cr", "wwUsd": "$6.0M", "wwNote": "Worldwide gross after 10 days: India ₹32.17 Cr + overseas ₹24.70 Cr (industry figure)", "est": false},
-  {"title": "Mr Bhaarath", "lang": "Tamil + Telugu", "day": 2, "nett": 1.35, "prev": 0.9, "trend": [0.9, 1.35], "week": 2.25, "total": 2.25, "ww": "₹2.65 Cr", "wwUsd": "$0.3M", "wwNote": "India gross to Sat 12 Dec; overseas not reported", "est": false, "tag": "NEW"},
-  {"title": "Maatrubhumi", "lang": "Hindi", "day": 9, "nett": 1.25, "prev": 0.9, "trend": [7.75, 2.5, 2.5, 1.75, 1.6, 0.9, 1.25], "week": 2.15, "total": 32.0, "ww": "₹49.71 Cr", "wwUsd": "$5.2M", "wwNote": "Worldwide gross after 9 days: India ₹37.86 Cr + overseas ₹11.85 Cr (industry figure)", "est": false},
-  {"title": "Makkal Kaavalan", "lang": "Tamil", "day": 9, "nett": 1.19, "prev": 0.73, "trend": [2.2, 0.95, 1.15, 0.97, 0.85, 0.73, 1.19], "week": 1.92, "total": 10.64, "ww": "₹12.22 Cr", "wwUsd": "$1.3M", "wwNote": "India gross to Sat 12 Dec (from the day-wise table); overseas not reported", "est": false},
-  {"title": "Alias Rukmini", "lang": "Telugu", "day": 9, "nett": 0.44, "prev": 0.35, "trend": [2.5, 1.25, 1.2, 1.07, 0.95, 0.35, 0.44], "week": 0.79, "total": 13.21, "ww": "₹18.44 Cr", "wwUsd": "$1.9M", "wwNote": "Worldwide gross after 7 days: India ₹14.39 Cr + overseas ₹4.05 Cr (industry figure); Days 8–9 not yet added", "est": false},
-  {"title": "King of Salangpur", "lang": "Gujarati", "day": 16, "nett": 0.43, "prev": 0.17, "trend": [0.95, 0.24, 0.58, 0.25, 0.2, 0.17, 0.43], "week": 0.6, "total": 7.3, "ww": "₹8.43 Cr", "wwUsd": "$0.9M", "wwNote": "India gross to Sat 12 Dec; overseas not reported", "est": false}
+  {"title": "Idupu Kayitham", "lang": "Telugu", "day": 3, "nett": 4.35, "prev": 3.65, "trend": [1.85, 3.65, 4.35], "week": 9.85, "total": 9.85, "ww": "₹14.86 Cr", "wwUsd": "$1.6M", "wwNote": "Worldwide gross after 3 days: India ₹11.41 Cr + overseas ₹3.45 Cr (industry figure)", "est": false, "tag": "NEW"},
+  {"title": "Vrushakarma", "lang": "Telugu + Tamil, Hindi, Malayalam", "day": 10, "nett": 2.7, "prev": 2.75, "trend": [3.65, 3.4, 2.65, 2.3, 1.7, 2.75, 2.7], "week": 7.15, "total": 47.2, "ww": "₹67.80 Cr", "wwUsd": "$7.1M", "wwNote": "Worldwide gross after 10 days: India ₹54.80 Cr + overseas ₹13.00 Cr (industry figure)", "est": false},
+  {"title": "Mayan - Beyond The Shadows", "lang": "Malayalam", "day": 11, "nett": 2.25, "prev": 2.4, "trend": [2.65, 2.35, 1.75, 1.45, 1.65, 2.4, 2.25], "week": 6.3, "total": 29.85, "ww": "₹60.97 Cr", "wwUsd": "$6.4M", "wwNote": "Worldwide gross after 11 days: India ₹34.77 Cr + overseas ₹26.20 Cr (industry figure)", "est": false},
+  {"title": "Mr Bhaarath", "lang": "Tamil + Telugu", "day": 3, "nett": 1.59, "prev": 1.35, "trend": [0.9, 1.35, 1.59], "week": 3.84, "total": 3.84, "ww": "₹4.47 Cr", "wwUsd": "$0.5M", "wwNote": "India gross to Sun 13 Dec; overseas not reported", "est": false, "tag": "NEW"},
+  {"title": "Maatrubhumi", "lang": "Hindi", "day": 10, "nett": 1.4, "prev": 1.25, "trend": [2.5, 2.5, 1.75, 1.6, 0.9, 1.25, 1.4], "week": 3.55, "total": 33.4, "ww": "₹51.86 Cr", "wwUsd": "$5.5M", "wwNote": "Worldwide gross after 10 days: India ₹39.51 Cr + overseas ₹12.35 Cr (industry figure)", "est": false},
+  {"title": "Makkal Kaavalan", "lang": "Tamil", "day": 10, "nett": 1.2, "prev": 1.24, "trend": [0.95, 1.15, 0.97, 0.85, 0.7, 1.24, 1.2], "week": 3.14, "total": 11.86, "ww": "₹13.63 Cr", "wwUsd": "$1.4M", "wwNote": "India gross to Sun 13 Dec; overseas not reported", "est": false},
+  {"title": "Arivu", "lang": "Tamil + Telugu", "day": 3, "nett": 0.51, "prev": 0.36, "trend": [0.24, 0.36, 0.51], "week": 1.11, "total": 1.11, "ww": "₹1.25 Cr", "wwUsd": "$0.1M", "wwNote": "India gross to Sun 13 Dec; overseas not reported", "est": false, "tag": "NEW"},
+  {"title": "King of Salangpur", "lang": "Gujarati", "day": 17, "nett": 0.48, "prev": 0.43, "trend": [0.24, 0.58, 0.25, 0.2, 0.17, 0.43, 0.48], "week": 1.08, "total": 7.78, "ww": "₹8.99 Cr", "wwUsd": "$0.9M", "wwNote": "India gross to Sun 13 Dec; overseas not reported", "est": false}
 ],
 };
 
