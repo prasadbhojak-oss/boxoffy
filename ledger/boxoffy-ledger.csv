@@ -26430,3 +26430,8 @@ king,King,Norway,2026-12-16,,,presale,tickets,31,tickets,,Boxoffy listing sweep,
 king,King,Denmark,2026-12-16,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-16T04:04Z,import:king
 king,King,Denmark,2026-12-16,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-16T04:04Z,import:king
 king,King,Denmark,2026-12-16,,,presale,tickets,20,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-16T04:04Z,import:king
+king,King,Canada,2026-12-16,,,presale,tickets,10618,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-16T05:04Z,import:king
+king,King,the UK,2026-12-16,,,presale,tickets,21972,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-16T05:04Z,import:king
+avengers-doomsday,Avengers: Doomsday,India,2026-12-16,,,presale,gross,250.95,INR_cr,26415789,industry figure,industry,live,"Industry figure as of 9:07 AM IST 16 Dec 2026, all show dates on sale, incl. block seats (₹226.96 Cr without); $ at ₹95",2026-12-16T04:12:00Z,doomsday-tracker-3h
+avengers-doomsday,Avengers: Doomsday,India,2026-12-16,,,presale,tickets,5722000,tickets,,industry figure,industry,live,"Industry figure as of 9:07 AM IST 16 Dec 2026, all show dates on sale, incl. block seats (51.74 lakh without)",2026-12-16T04:12:00Z,doomsday-tracker-3h
+avengers-doomsday,Avengers: Doomsday,India,2026-12-16,,,presale,shows,67200,count,,industry figure,industry,live,"Industry figure as of 9:07 AM IST 16 Dec 2026; 2,157 cinemas, 653 cities; Day 1: 24,230 shows, ₹109.70 Cr, 26.19 lakh tickets",2026-12-16T04:12:00Z,doomsday-tracker-3h
