@@ -5280,9 +5280,9 @@ const RAMAYANA_TRACKER = {
   // 5 NOV 21:40 CT: the homepage strip is now RAMAYANA ACTUALS - a compact
   // running total (previews + Day 1). Presale fields above stay as the record.
   actuals: {
-    asOf: "15 Dec · 6:50 PM CT",
+    asOf: "16 Dec · 3:55 AM CT",
     ww: "$208.5M", wwInr: "₹1,961 Cr · Sony to 1 Dec + 2–16 Dec running total",
-    india: "₹1,096.75 Cr", indiaNote: "nett to Tue 15 Dec (final) · Wed adv. ₹86.07 L gross",
+    india: "₹1,097.17 Cr", indiaNote: "nett incl. Wed 16 Dec live · Thu adv. ₹8.83 L gross",
     na: "$32.34M", naNote: "to Sun 13 Dec · biggest Indian film ever in N. America",
     overseas: "~$35.1M", overseasNote: "outside India & N. America · to Sun 6 Dec · Sony base + our count",
   },
