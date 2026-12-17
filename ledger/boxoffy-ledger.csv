@@ -27059,3 +27059,11 @@ ramayana,Ramayana: Part 1,United States · Arizona,2026-12-16,,42,day,tickets,2,
 ramayana,Ramayana: Part 1,United States · Portland/OR,2026-12-16,,42,day,tickets,2,tickets,,"Boxoffy Fandango seat reads, max per show across all reads (Hindi + English listings)",ours,partial,"1 shows read, 177 seats",2026-12-17T18:09Z,claude
 ramayana,Ramayana: Part 1,United States · Tennessee,2026-12-16,,42,day,tickets,0,tickets,,"Boxoffy Fandango seat reads, max per show across all reads (Hindi + English listings)",ours,partial,"2 shows read, 77 seats",2026-12-17T18:09Z,claude
 king,King,India,2026-12-17,,,presale,tickets,38621,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-17T19:09Z,import:king
+ramayana,Ramayana: Part 1,India,2026-12-17,2026-11-05,,to_date,nett,1330.39,INR_cr,,Ramayana tracker · Industry figure to Thu 17 Dec (live) · Sony to 6 Dec,studio,final,,2026-12-17T19:44Z,import:ramayana
+ramayana,Ramayana: Part 1,India,2026-12-17,,43,day,nett,0.3,INR_cr,,Ramayana tracker · Industry figure to Thu 17 Dec (live) · Sony to 6 Dec,industry,final,Thu Day 43 live,2026-12-17T19:44Z,import:ramayana
+ramayana,,India,2026-12-17,,43,day,nett,0.3,INR_cr,,industry figure,industry,live,"live at 12:00 AM IST 18 Dec; Hindi 0.20, Kannada 0.05, Malayalam 0.03, Tamil 0.02",2026-12-17T19:44Z,inbox:ramayana-india-20261217-1350
+ramayana,,India,2026-12-17,,43,day,gross,0.36,INR_cr,,industry figure,industry,live,"live; 17,339 tickets",2026-12-17T19:44Z,inbox:ramayana-india-20261217-1350
+ramayana,,India,2026-12-17,,43,day,shows,586,count,,industry figure,industry,live,"shows tracked, 8% occupancy",2026-12-17T19:44Z,inbox:ramayana-india-20261217-1350
+ramayana,,India,2026-12-17,2026-11-05,,to_date,nett,1098.3,INR_cr,,industry figure,industry,live,"43 days, Thu live",2026-12-17T19:44Z,inbox:ramayana-india-20261217-1350
+ramayana,,India,2026-12-17,2026-11-05,,to_date,gross,1311.15,INR_cr,,industry figure,industry,live,"43 days, Thu live",2026-12-17T19:44Z,inbox:ramayana-india-20261217-1350
+ramayana,,India,2026-12-18,,44,presale,gross,0.1215,INR_cr,,industry figure,industry,partial,"advance with block seats Rs 12.15 L (7.02 L without), 606 shows, 5,078 tickets, at 12:00 AM IST 18 Dec",2026-12-17T19:44Z,inbox:ramayana-india-20261217-1350
