@@ -2621,7 +2621,7 @@ const INDIA_BOARD = {
   rows: [
   {"title": "Eetha", "lang": "Hindi", "day": 13, "nett": 5.0, "prev": 6.25, "trend": [5.5, 6.75, 12, 13.75, 5.25, 6.25, 5.0], "week": 49.0, "total": 102.75, "ww": "₹135.59 Cr", "wwUsd": "$14.3M", "wwNote": "Worldwide gross after 13 days: India ₹122.09 Cr + overseas ₹13.50 Cr (industry figure)", "est": false},
   {"title": "Idupu Kayitham", "lang": "Telugu", "day": 6, "nett": 2.05, "prev": 2.3, "trend": [1.85, 3.65, 4.35, 2.5, 2.3, 2.05], "week": 16.7, "total": 16.7, "ww": "₹23.74 Cr", "wwUsd": "$2.5M", "wwNote": "Worldwide gross after 6 days: India ₹19.24 Cr + overseas ₹4.50 Cr (industry figure)", "est": false, "tag": "NEW"},
-  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 42, "nett": 1.25, "prev": 1.7, "trend": [1.95, 2.05, 4.35, 5.1, 1.4, 1.7, 1.25], "week": 15.85, "total": 1098.0, "ww": "₹1,962 Cr", "wwUsd": "$208.6M", "wwNote": "running total to Tue 15 Dec, same as our live tracker", "est": false},
+  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 42, "nett": 1.25, "prev": 1.7, "trend": [1.95, 2.05, 4.35, 5.1, 1.4, 1.7, 1.25], "week": 15.85, "total": 1098.0, "ww": "₹1,962 Cr", "wwUsd": "$208.7M", "wwNote": "running total to Fri 18 Dec, same as our live tracker", "est": false},
   {"title": "Vrushakarma", "lang": "Telugu + Tamil, Hindi, Malayalam", "day": 13, "nett": 0.78, "prev": 0.95, "trend": [2.3, 1.7, 2.75, 2.7, 1.0, 0.95, 0.78], "week": 9.88, "total": 49.93, "ww": "₹71.30 Cr", "wwUsd": "$7.5M", "wwNote": "Worldwide gross after 13 days: India ₹57.95 Cr + overseas ₹13.35 Cr (industry figure)", "est": false},
   {"title": "Mayan - Beyond The Shadows", "lang": "Malayalam", "day": 14, "nett": 0.53, "prev": 0.67, "trend": [1.45, 1.65, 2.4, 2.25, 0.75, 0.67, 0.53], "week": 8.25, "total": 31.8, "ww": "₹64.76 Cr", "wwUsd": "$6.8M", "wwNote": "Worldwide gross after 14 days: India ₹37.01 Cr + overseas ₹27.75 Cr (industry figure)", "est": false},
   {"title": "Mr Bhaarath", "lang": "Tamil + Telugu", "day": 6, "nett": 0.48, "prev": 0.6, "trend": [0.9, 1.35, 1.59, 0.6, 0.6, 0.48], "week": 5.52, "total": 5.52, "ww": "₹6.40 Cr", "wwUsd": "$0.7M", "wwNote": "India gross to Wed 16 Dec; overseas not reported", "est": false, "tag": "NEW"},
@@ -5280,9 +5280,9 @@ const RAMAYANA_TRACKER = {
   // 5 NOV 21:40 CT: the homepage strip is now RAMAYANA ACTUALS - a compact
   // running total (previews + Day 1). Presale fields above stay as the record.
   actuals: {
-    asOf: "17 Dec · 6:45 PM CT",
-    ww: "$208.6M", wwInr: "₹1,962 Cr · Sony to 1 Dec + 2–17 Dec running total",
-    india: "₹1,098.30 Cr", indiaNote: "nett to Thu 17 Dec (final) · Fri adv. ₹12.95 L gross",
+    asOf: "17 Dec · 11:50 PM CT",
+    ww: "$208.7M", wwInr: "₹1,962 Cr · Sony to 1 Dec + 2–18 Dec running total",
+    india: "₹1,098.30 Cr", indiaNote: "nett to Thu 17 Dec (final) · Fri adv. ₹12.89 L gross",
     na: "$32.34M", naNote: "to Sun 13 Dec · biggest Indian film ever in N. America",
     overseas: "~$35.1M", overseasNote: "outside India & N. America · to Sun 6 Dec · Sony base + our count",
   },
