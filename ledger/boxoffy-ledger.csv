@@ -27174,3 +27174,14 @@ avengers-doomsday,,India,2026-12-18,,,presale,shows,97236,count,,industry figure
 avengers-doomsday,,India,2026-12-17,,1,day,nett,131.5,INR_cr,,industry figure,industry,estimate,"Day 1 Thu 17 Dec India net (gross 155.75 Cr), industry figure published 1:29 AM IST 18 Dec",2026-12-18T02:09Z,inbox:doomsday-20261217-1915
 avengers-doomsday,,India,2026-12-17,,1,day,gross,155.75,INR_cr,16394737,industry figure,industry,estimate,"Day 1 Thu 17 Dec India gross, industry figure published 1:29 AM IST 18 Dec; usd at our 95 rate",2026-12-18T02:09Z,inbox:doomsday-20261217-1915
 king,King,India,2026-12-18,,,presale,tickets,78293,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-18T05:09Z,import:king
+ramayana,Ramayana: Part 1,Worldwide,2026-12-16,,,to_date,gross,1962,INR_cr,208700000,Boxoffy India board (industry figure),industry,final,,2026-12-18T05:44Z,import:board
+ramayana,Ramayana: Part 1,India,2026-12-18,,44,day,nett,0.11,INR_cr,,Ramayana tracker · Industry figure to Thu 17 Dec (final) · Sony to 6 Dec,industry,final,Fri Day 44 live,2026-12-18T05:44Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-12-17,2026-11-04,,to_date,gross,32385992,USD,,"Ramayana tracker · to Thu 17 Dec · The Numbers $32,342,604 to Sun 13 Dec + our count sinc",industry,final,,2026-12-18T05:44Z,import:ramayana
+king,King,Canada,2026-12-18,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-18T05:44Z,import:king
+king,King,Saudi Arabia,2026-12-18,,,listing,cinemas,5,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-18T05:44Z,import:king
+king,King,Kuwait,2026-12-18,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-18T05:44Z,import:king
+king,King,Bahrain,2026-12-18,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-18T05:44Z,import:king
+ramayana,,India,2026-12-18,,44,presale,gross,0.1289,INR_cr,,industry figure,industry,final,"Day 44 Fri 18 Dec advance gross with block seats, final at 6:00 AM IST (prev. read 12.95 L early)",2026-12-18T05:44Z,inbox:ramayana-india-20261217-2348
+ramayana,,India,2026-12-18,,44,day,shows,174,count,,industry figure,industry,live,"shows tracked today, read 11:15 AM IST",2026-12-18T05:44Z,inbox:ramayana-india-20261217-2348
+ramayana,,India,2026-12-18,,44,day,occupancy,11,pct,,industry figure,industry,live,"occupancy all shows tracked, read 11:15 AM IST",2026-12-18T05:44Z,inbox:ramayana-india-20261217-2348
+ramayana,,India,2026-12-19,,45,presale,gross,0.1721,INR_cr,,industry figure,industry,partial,"Day 45 Sat 19 Dec advance so far, read 11:15 AM IST Fri",2026-12-18T05:44Z,inbox:ramayana-india-20261217-2348
