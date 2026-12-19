@@ -32,6 +32,17 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://www.boxoffy.com/boxoffice-weekend-december-18-20-2026.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.95</priority>
+    <news:news>
+      <news:publication><news:name>Boxoffy</news:name><news:language>en</news:language></news:publication>
+      <news:publication_date>2026-12-19</news:publication_date>
+      <news:title>Box Office Weekend, 18–20 Dec: Dunesday Arrives — Doomsday&apos;s Record Previews, Dune&apos;s Best Start, and King Picks Up Speed</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://www.boxoffy.com/ramayana-worldwide-box-office.html</loc>
     <lastmod>2026-12-06</lastmod>
     <changefreq>daily</changefreq>
