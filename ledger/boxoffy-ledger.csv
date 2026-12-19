@@ -27842,3 +27842,13 @@ avengers-doomsday,,North America,2026-12-18,,1,day,gross,180000000,USD,180000000
 avengers-doomsday,,North America,2026-12-20,2026-12-18,,weekend,gross,377000000,USD,377000000,TheWrap,industry,estimate,industry-estimated opening weekend incl. previews (TheWrap 19 Dec 8:08 AM PT; Deadline Sat AM $370M+),2026-12-19T19:39Z,inbox:doomsday-20261219-1310
 avengers-doomsday,,Overseas,2026-12-18,2026-12-16,,to_date,gross,353000000,USD,353000000,TheWrap,industry,estimate,overseas through Fri 18 Dec (TheWrap 19 Dec 8:08 AM PT),2026-12-19T19:39Z,inbox:doomsday-20261219-1310
 avengers-doomsday,,Worldwide,2026-12-18,2026-12-16,,to_date,gross,533000000,USD,533000000,TheWrap,industry,estimate,worldwide through Fri 18 Dec: $180M North America + $353M overseas (TheWrap 19 Dec 8:08 AM PT),2026-12-19T19:39Z,inbox:doomsday-20261219-1310
+king,King,Canada,2026-12-19,,,listing,cinemas,50,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-19T19:44Z,import:king
+king,King,Canada,2026-12-19,,,presale,tickets,18151,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-19T19:44Z,import:king
+ramayana,,India,2026-12-19,,45,day,nett,0.61,INR_cr,,industry figure,industry,final,"day post 10:03 PM IST; 595 shows; Hindi 0.43, Kannada 0.07, Malayalam 0.06, Tamil 0.04, Telugu 0.01; +74.3% vs Fri",2026-12-19T19:44Z,inbox:ramayana-india-20261219-1343
+ramayana,,India,2026-12-19,,45,day,gross,0.73,INR_cr,,industry figure,industry,final,day post 10:03 PM IST,2026-12-19T19:44Z,inbox:ramayana-india-20261219-1343
+ramayana,,India,2026-12-19,,45,day,shows,595,count,,industry figure,industry,final,shows in day post,2026-12-19T19:44Z,inbox:ramayana-india-20261219-1343
+ramayana,,India,2026-12-19,2026-11-05,,to_date,nett,1099.26,INR_cr,,industry figure,industry,final,45 days to Sat 19 Dec,2026-12-19T19:44Z,inbox:ramayana-india-20261219-1343
+ramayana,,India,2026-12-19,2026-11-05,,to_date,gross,1312.3,INR_cr,,industry figure,industry,final,45 days to Sat 19 Dec,2026-12-19T19:44Z,inbox:ramayana-india-20261219-1343
+ramayana,,India,2026-12-20,,46,presale,gross,0.3804,INR_cr,,industry figure,industry,partial,"Day 46 advance with block seats, 12:00 AM IST 20 Dec snapshot; Rs 32.52 L without; 13,318 tickets; 614 shows; 15% full",2026-12-19T19:44Z,inbox:ramayana-india-20261219-1343
+ramayana,,India,2026-12-20,,46,presale,tickets,13318,tickets,,industry figure,industry,partial,"Day 46 advance with block seats, 12:00 AM IST",2026-12-19T19:44Z,inbox:ramayana-india-20261219-1343
+ramayana,,India,2026-12-21,,47,presale,gross,0.0612,INR_cr,,industry figure,industry,partial,"Day 47 advance with block seats, 12:00 AM IST 20 Dec; Rs 3.52 L without; 3,143 tickets; 334 shows; 6% full",2026-12-19T19:44Z,inbox:ramayana-india-20261219-1343
