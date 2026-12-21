@@ -29394,3 +29394,10 @@ king,King,Norway,2026-12-21,,,presale_snapshot,tickets,228,tickets,3457,Boxoffy 
 king,King,Denmark,2026-12-21,,,presale_snapshot,tickets,84,tickets,1655,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-21 00:26 CT; held 0; incl held 84 / $1655; baseline 2026-12-21T05:45:56Z: 0 tickets (0 $) at 0.0/hr,2026-12-21T06:26:17Z,deploy:king
 king,King,WORLDWIDE,2026-12-21,,,presale_snapshot,tickets,691355,tickets,5090847,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-21 00:26 CT; held 61563; incl held 752918 / $5408568; baseline 2026-12-21T05:45:56Z: 2513 tickets (35845 $) at 3736.8/hr,2026-12-21T06:26:17Z,deploy:king
 king,King,the UK,2026-12-21,,,presale,tickets,39865,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-21T07:09Z,import:king
+ramayana,,India,2026-12-21,,47,day,nett,0.11,INR_cr,,industry figure,industry,live,"live estimate 3:03 PM IST, 325 shows tracked; Hindi 0.09, Malayalam 0.02",2026-12-21T09:44Z,inbox:ramayana-india-20261221-0345
+ramayana,,India,2026-12-21,,47,day,gross,0.13,INR_cr,,industry figure,industry,live,live estimate 3:03 PM IST,2026-12-21T09:44Z,inbox:ramayana-india-20261221-0345
+ramayana,,India,2026-12-21,,47,day,shows,357,count,,industry figure,industry,live,"shows tracked today, 15% occupancy",2026-12-21T09:44Z,inbox:ramayana-india-20261221-0345
+ramayana,,India,2026-12-21,,47,day,occupancy,15,pct,,industry figure,industry,live,"all shows tracked, 3:03 PM IST",2026-12-21T09:44Z,inbox:ramayana-india-20261221-0345
+ramayana,,India,2026-12-22,,48,presale,gross,0.133,INR_cr,,industry figure,industry,partial,"advance so far 2 PM IST 21 Dec, with block seats Rs 13.30 L (Rs 9.38 L without); 7,126 tickets; 559 shows; 9%",2026-12-21T09:44Z,inbox:ramayana-india-20261221-0345
+ramayana,,India,2026-12-23,,49,presale,gross,0.0842,INR_cr,,industry figure,industry,partial,"advance so far 2 PM IST 21 Dec, with block seats Rs 8.42 L (Rs 5.94 L without); 4,322 tickets; 520 shows",2026-12-21T09:44Z,inbox:ramayana-india-20261221-0345
+ramayana,,India,2026-12-21,2026-11-05,,to_date,nett,1100.14,INR_cr,,industry figure,industry,live,to Day 47 incl. Mon live Rs 0.11 Cr,2026-12-21T09:44Z,inbox:ramayana-india-20261221-0345
