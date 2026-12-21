@@ -29276,3 +29276,17 @@ king,King,Canada,2026-12-21,,,presale,tickets,25147,tickets,,Boxoffy listing swe
 avengers-doomsday,,India,2026-12-21,,,presale,gross,360.93,INR_cr,37992453,industry figure,industry,live,"overall advance at 9:00 AM IST 21 Dec (= 9:30 PM CT 20 Dec), sum of all show dates Premiere-Day 10: Mon 21 final 15.40 Cr (12.93 Cr without block; 5.63 lakh tickets, 18,841 shows, final 6:00 AM IST), Tue 22 13.05 Cr, Wed 23 8.77 Cr, Thu 24 0.98 Cr, Fri 25 0.14 Cr, Sat 26 0.11 Cr; with block seats (321.85 Cr without); read 10:15 PM CT 20 Dec; usd at our 95 rate",2026-12-21T05:09Z,inbox:doomsday-20261220-2215
 avengers-doomsday,,India,2026-12-21,,,presale,tickets,9205434,tickets,,industry figure,industry,live,"overall advance at 9:00 AM IST 21 Dec, sum of all show dates, 92.05 lakh; 81.64 lakh without block seats",2026-12-21T05:09Z,inbox:doomsday-20261220-2215
 avengers-doomsday,,India,2026-12-21,,,presale,shows,144307,count,,industry figure,industry,live,"overall advance at 9:00 AM IST 21 Dec, all show dates",2026-12-21T05:09Z,inbox:doomsday-20261220-2215
+king,King,Australia,2026-12-21,,,listing,cinemas,102,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-21T05:44Z,import:king
+king,King,New Zealand,2026-12-21,,,listing,cinemas,21,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-21T05:44Z,import:king
+king,King,New Zealand,2026-12-21,,,presale,tickets,515,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-21T05:44Z,import:king
+king,King,Indonesia,2026-12-21,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-21T05:44Z,import:king
+king,King,Japan,2026-12-21,,,presale,tickets,465,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-21T05:44Z,import:king
+ramayana,,India,2026-12-21,,47,day,nett,0.04,INR_cr,,industry figure,industry,live,"live estimate 11:03 AM IST, 154 shows tracked; Hindi 0.03, Malayalam 0.01",2026-12-21T05:44Z,inbox:ramayana-india-20261220-2345
+ramayana,,India,2026-12-21,,47,day,gross,0.05,INR_cr,,industry figure,industry,live,live estimate 11:03 AM IST,2026-12-21T05:44Z,inbox:ramayana-india-20261220-2345
+ramayana,,India,2026-12-21,,47,day,shows,166,count,,industry figure,industry,live,"shows tracked today, 12% occupancy",2026-12-21T05:44Z,inbox:ramayana-india-20261220-2345
+ramayana,,India,2026-12-21,,47,day,occupancy,12,pct,,industry figure,industry,live,"all shows tracked, 11:03 AM IST",2026-12-21T05:44Z,inbox:ramayana-india-20261220-2345
+ramayana,,India,2026-12-21,,47,presale,gross,0.153,INR_cr,,industry figure,industry,final,"advance final 6 AM IST, with block seats Rs 15.30 L (Rs 12.04 L without); 7,113 tickets; 599 shows; 8%",2026-12-21T05:44Z,inbox:ramayana-india-20261220-2345
+ramayana,,India,2026-12-21,,47,presale,tickets,7113,tickets,,industry figure,industry,final,"advance final 6 AM IST, with block seats",2026-12-21T05:44Z,inbox:ramayana-india-20261220-2345
+ramayana,,India,2026-12-22,,48,presale,gross,0.1201,INR_cr,,industry figure,industry,partial,"advance so far 10 AM IST 21 Dec, with block seats Rs 12.01 L (Rs 8.05 L without); 6,511 tickets; 556 shows; 8%",2026-12-21T05:44Z,inbox:ramayana-india-20261220-2345
+ramayana,,India,2026-12-23,,49,presale,gross,0.0803,INR_cr,,industry figure,industry,partial,"advance so far 10 AM IST 21 Dec, with block seats Rs 8.03 L; 4,181 tickets; 514 shows",2026-12-21T05:44Z,inbox:ramayana-india-20261220-2345
+ramayana,,India,2026-12-21,2026-11-05,,to_date,nett,1100.07,INR_cr,,industry figure,industry,live,to Day 47 incl. Mon live Rs 0.04 Cr,2026-12-21T05:44Z,inbox:ramayana-india-20261220-2345
