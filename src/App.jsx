@@ -2573,18 +2573,18 @@ const INDIA_DAILY = {
   ],
 };
 const INDIA_WEEKLY = {
-  range: "Fri 18 Dec – Thu 24 Dec 2026 · running, to Fri 18",
+  range: "Fri 18 Dec – Thu 24 Dec 2026 · running, to Sun 20",
   rows: [
-    { title:"Avengers: Doomsday", lang:"English + Hindi, Tamil, Telugu", wk:1, week:69.15, est:false, total:195.65, note:"Thu 17 Dec opening revised to ₹126.50 Cr (from ₹131.50 Cr); Fri ₹69.15 Cr, down 45%", tag:"NEW" },
-    { title:"Dune: Part Three", lang:"English + Hindi", wk:1, week:5.85, est:false, total:10.85, note:"Opened Fri 18 Dec; Thu 17 Dec previews ₹5.00 Cr, India total includes them", tag:"NEW" },
-    { title:"Eetha", lang:"Hindi", wk:3, week:3.35, est:false, total:109.1, note:"Week 2 ₹52.00 Cr; Friday up 12% on Thursday" },
-    { title:"Idupu Kayitham", lang:"Telugu", wk:2, week:2.0, est:false, total:20.2, note:"Week 1 ₹18.20 Cr; Friday up 33%" },
-    { title:"Love Bite", lang:"Tamil", wk:1, week:1.7, est:false, total:1.7, note:"Santhanam zombie comedy, opened Fri 18 Dec", tag:"NEW" },
-    { title:"Mayan - Beyond The Shadows", lang:"Malayalam", wk:3, week:0.52, est:false, total:32.76, note:"Week 2 ₹8.69 Cr" },
-    { title:"Vrushakarma", lang:"Telugu + Tamil, Hindi, Malayalam", wk:3, week:0.43, est:false, total:50.82, note:"Week 2 ₹10.34 Cr" },
-    { title:"Hubballi Hunters", lang:"Kannada", wk:2, week:0.36, est:false, total:3.72, note:"Week 1 ₹3.36 Cr; Friday up 12%" },
-    { title:"Ramayana: Part 1", lang:"Hindi + 4 dubs", wk:7, week:0.35, est:false, total:1098.65, note:"Day 44; week 6 closed at ₹16.15 Cr" },
-    { title:"Sadhak Bamakhyapa", lang:"Bengali", wk:5, week:0.24, est:false, total:12.88, note:"Week 4 ₹2.58 Cr" },
+    { title:"Avengers: Doomsday", lang:"English + Hindi, Tamil, Telugu", wk:1, week:231.15, est:false, total:357.65, note:"Thu 17 Dec opening ₹126.50 Cr; Fri ₹69.15 Cr, Sat ₹80.00 Cr, Sun ₹82.00 Cr; ₹357.65 Cr in 4 days", tag:"NEW" },
+    { title:"Dune: Part Three", lang:"English + Hindi", wk:1, week:18.9, est:false, total:23.9, note:"Fri ₹5.85 Cr, Sat ₹6.65 Cr, Sun ₹6.40 Cr; India total includes ₹5.00 Cr Thu 17 Dec previews", tag:"NEW" },
+    { title:"Eetha", lang:"Hindi", wk:3, week:16.25, est:false, total:122.0, note:"Week 2 ₹52.00 Cr; Sunday ₹7.00 Cr, up 22%; ₹122 Cr total" },
+    { title:"Love Bite", lang:"Tamil", wk:1, week:8.55, est:false, total:8.55, note:"Santhanam zombie comedy; Sunday ₹3.70 Cr, up 23%", tag:"NEW" },
+    { title:"Idupu Kayitham", lang:"Telugu", wk:2, week:8.01, est:false, total:26.21, note:"Week 1 ₹18.20 Cr; Sunday ₹3.41 Cr, up 31%" },
+    { title:"Mayan - Beyond The Shadows", lang:"Malayalam", wk:3, week:2.05, est:false, total:34.29, note:"Week 2 ₹8.69 Cr; Sunday up 25%" },
+    { title:"Hubballi Hunters", lang:"Kannada", wk:2, week:1.77, est:false, total:5.13, note:"Week 1 ₹3.36 Cr; Sunday ₹84 L, up 47%" },
+    { title:"Ramayana: Part 1", lang:"Hindi + 4 dubs", wk:7, week:1.73, est:false, total:1100.03, note:"Day 46; week 6 closed at ₹16.15 Cr" },
+    { title:"Vrushakarma", lang:"Telugu + Tamil, Hindi, Malayalam", wk:3, week:1.7, est:false, total:52.09, note:"Week 2 ₹10.34 Cr" },
+    { title:"Sadhak Bamakhyapa", lang:"Bengali", wk:5, week:1.12, est:false, total:13.76, note:"Week 4 ₹2.58 Cr; Sunday ₹52 L, up 44%" },
   ],
 };
 function IndiaWeeklyTop10() { return null; }
@@ -2615,20 +2615,20 @@ function IndiaWeeklyTop10_old() {
    page /india-box-office.html, which AI search and crawlers can read.
    All India figures nett, to the date in INDIA_BOARD.date. ~ = estimate. */
 const INDIA_BOARD = {
-  date: "Fri 18 Dec 2026",
-  week: "Fri 18 Dec - Fri 18 Dec",
-  trendDays: ["Sat","Sun","Mon","Tue","Wed","Thu","Fri"],
+  date: "Sun 20 Dec 2026",
+  week: "Fri 18 Dec - Sun 20 Dec",
+  trendDays: ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"],
   rows: [
-  {"title": "Avengers: Doomsday", "lang": "English + Hindi, Tamil, Telugu", "day": 2, "nett": 69.15, "prev": 126.5, "trend": [126.5, 69.15], "week": 69.15, "total": 195.65, "ww": "₹232.25 Cr", "wwUsd": "$24.4M", "wwNote": "India gross after 2 days (industry figure); the global total is reported separately", "est": false, "tag": "NEW"},
-  {"title": "Dune: Part Three", "lang": "English + Hindi", "day": 1, "nett": 5.85, "trend": [5.85], "week": 5.85, "total": 10.85, "ww": "₹12.90 Cr", "wwUsd": "$1.4M", "wwNote": "India gross incl. Thu 17 Dec previews; overseas not reported", "est": false, "tag": "NEW"},
-  {"title": "Eetha", "lang": "Hindi", "day": 15, "nett": 3.35, "prev": 3.0, "trend": [12, 13.75, 5.25, 6.25, 5.0, 3.0, 3.35], "week": 3.35, "total": 109.1, "ww": "₹144.39 Cr", "wwUsd": "$15.2M", "wwNote": "Worldwide gross after 15 days: India ₹129.64 Cr + overseas ₹14.75 Cr (industry figure)", "est": false},
-  {"title": "Idupu Kayitham", "lang": "Telugu", "day": 8, "nett": 2.0, "prev": 1.5, "trend": [3.65, 4.35, 2.5, 2.3, 2.05, 1.5, 2.0], "week": 2.0, "total": 20.2, "ww": "₹28.57 Cr", "wwUsd": "$3.0M", "wwNote": "Worldwide gross after 8 days: India ₹23.32 Cr + overseas ₹5.25 Cr (industry figure)", "est": false},
-  {"title": "Love Bite", "lang": "Tamil", "day": 1, "nett": 1.7, "trend": [1.7], "week": 1.7, "total": 1.7, "ww": "₹2.00 Cr", "wwUsd": "$0.2M", "wwNote": "India gross to Fri 18 Dec; overseas not reported", "est": false, "tag": "NEW"},
-  {"title": "Mayan - Beyond The Shadows", "lang": "Malayalam", "day": 16, "nett": 0.52, "prev": 0.44, "trend": [2.4, 2.25, 0.75, 0.67, 0.53, 0.44, 0.52], "week": 0.52, "total": 32.76, "ww": "₹66.62 Cr", "wwUsd": "$7.0M", "wwNote": "Worldwide gross after 16 days: India ₹38.12 Cr + overseas ₹28.50 Cr (industry figure)", "est": false},
-  {"title": "Vrushakarma", "lang": "Telugu + Tamil, Hindi, Malayalam", "day": 15, "nett": 0.43, "prev": 0.46, "trend": [2.75, 2.7, 1.0, 0.95, 0.78, 0.46, 0.43], "week": 0.43, "total": 50.82, "ww": "₹72.43 Cr", "wwUsd": "$7.6M", "wwNote": "Worldwide gross after 15 days: India ₹58.98 Cr + overseas ₹13.45 Cr (industry figure)", "est": false},
-  {"title": "Hubballi Hunters", "lang": "Kannada", "day": 8, "nett": 0.36, "prev": 0.32, "trend": [0.48, 0.79, 0.5, 0.59, 0.47, 0.32, 0.36], "week": 0.36, "total": 3.72, "ww": "₹4.16 Cr", "wwUsd": "$0.4M", "wwNote": "India gross to Fri 18 Dec; overseas not reported", "est": false},
-  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 45, "nett": 0.61, "prev": 0.35, "trend": [5.1, 1.4, 1.7, 1.25, 0.3, 0.35, 0.61], "week": 0.96, "total": 1099.26, "ww": "₹1,963 Cr", "wwUsd": "$208.7M", "wwNote": "running total, same as our live tracker", "est": false},
-  {"title": "Sadhak Bamakhyapa", "lang": "Bengali", "day": 29, "nett": 0.24, "prev": 0.28, "trend": [0.51, 0.69, 0.24, 0.32, 0.28, 0.28, 0.24], "week": 0.24, "total": 12.88, "ww": "₹14.40 Cr", "wwUsd": "$1.5M", "wwNote": "India gross to Fri 18 Dec; overseas not reported", "est": false}
+  {"title": "Avengers: Doomsday", "lang": "English + Hindi, Tamil, Telugu", "day": 4, "nett": 82.0, "prev": 80.0, "trend": [126.5, 69.15, 80.0, 82.0], "week": 231.15, "total": 357.65, "ww": "₹426.25 Cr", "wwUsd": "$44.9M", "wwNote": "India gross after 4 days (industry figure); the global total is reported separately", "est": false, "tag": "NEW"},
+  {"title": "Eetha", "lang": "Hindi", "day": 17, "nett": 7.0, "prev": 5.75, "trend": [5.25, 6.25, 5.0, 3.0, 3.5, 5.75, 7.0], "week": 16.25, "total": 122.0, "ww": "₹160.89 Cr", "wwUsd": "$16.9M", "wwNote": "Worldwide gross after 17 days: India ₹144.89 Cr + overseas ₹16.00 Cr (industry figure)", "est": false},
+  {"title": "Dune: Part Three", "lang": "English + Hindi", "day": 3, "nett": 6.4, "prev": 6.65, "trend": [5.85, 6.65, 6.4], "week": 18.9, "total": 23.9, "ww": "₹28.30 Cr", "wwUsd": "$3.0M", "wwNote": "India gross incl. Thu 17 Dec previews; overseas not reported", "est": false, "tag": "NEW"},
+  {"title": "Love Bite", "lang": "Tamil", "day": 3, "nett": 3.7, "prev": 3.0, "trend": [1.85, 3.0, 3.7], "week": 8.55, "total": 8.55, "ww": "₹9.88 Cr", "wwUsd": "$1.0M", "wwNote": "India gross to Sun 20 Dec; overseas not reported", "est": false, "tag": "NEW"},
+  {"title": "Idupu Kayitham", "lang": "Telugu", "day": 10, "nett": 3.41, "prev": 2.6, "trend": [2.5, 2.3, 2.05, 1.5, 2.0, 2.6, 3.41], "week": 8.01, "total": 26.21, "ww": "₹35.89 Cr", "wwUsd": "$3.8M", "wwNote": "India gross ₹30.14 Cr + overseas ₹5.75 Cr as last published (industry figure)", "est": false},
+  {"title": "Mayan - Beyond The Shadows", "lang": "Malayalam", "day": 18, "nett": 0.85, "prev": 0.68, "trend": [0.75, 0.67, 0.53, 0.44, 0.52, 0.68, 0.85], "week": 2.05, "total": 34.29, "ww": "₹69.15 Cr", "wwUsd": "$7.3M", "wwNote": "Worldwide gross after 18 days: India ₹39.90 Cr + overseas ₹29.25 Cr (industry figure)", "est": false},
+  {"title": "Hubballi Hunters", "lang": "Kannada", "day": 10, "nett": 0.84, "prev": 0.57, "trend": [0.5, 0.59, 0.47, 0.32, 0.36, 0.57, 0.84], "week": 1.77, "total": 5.13, "ww": "₹5.74 Cr", "wwUsd": "$0.6M", "wwNote": "India gross to Sun 20 Dec; overseas not reported", "est": false},
+  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 46, "nett": 0.82, "prev": 0.56, "trend": [1.4, 1.7, 1.25, 0.3, 0.35, 0.56, 0.82], "week": 1.73, "total": 1100.03, "ww": "₹1,965 Cr", "wwUsd": "$208.9M", "wwNote": "running total, same as our live tracker", "est": false},
+  {"title": "Vrushakarma", "lang": "Telugu + Tamil, Hindi, Malayalam", "day": 17, "nett": 0.7, "prev": 0.57, "trend": [1.0, 0.95, 0.78, 0.46, 0.43, 0.57, 0.7], "week": 1.7, "total": 52.09, "ww": "₹72.43 Cr", "wwUsd": "$7.6M", "wwNote": "Worldwide gross after 17 days: India ₹58.98 Cr + overseas ₹13.45 Cr (industry figure)", "est": false},
+  {"title": "Sadhak Bamakhyapa", "lang": "Bengali", "day": 31, "nett": 0.52, "prev": 0.36, "trend": [0.24, 0.32, 0.28, 0.28, 0.24, 0.36, 0.52], "week": 1.12, "total": 13.76, "ww": "₹15.38 Cr", "wwUsd": "$1.6M", "wwNote": "India gross to Sun 20 Dec; overseas not reported", "est": false}
 ],
 };
 
@@ -5280,10 +5280,10 @@ const RAMAYANA_TRACKER = {
   // 5 NOV 21:40 CT: the homepage strip is now RAMAYANA ACTUALS - a compact
   // running total (previews + Day 1). Presale fields above stay as the record.
   actuals: {
-    asOf: "19 Dec · 7:15 PM CT",
-    ww: "$208.7M", wwInr: "₹1,963 Cr · Sony to 1 Dec + 2–20 Dec running total",
-    india: "₹1,099.26 Cr", indiaNote: "nett to Sat 19 Dec · Sun booked ₹41.33 L gross",
-    na: "$32.42M", naNote: "to Thu 17 Dec · biggest Indian film ever in N. America",
+    asOf: "21 Dec · 7:05 PM CT",
+    ww: "$208.9M", wwInr: "₹1,965 Cr · Sony to 1 Dec + 2–22 Dec running total",
+    india: "₹1,100.32 Cr", indiaNote: "nett to Mon 21 Dec (Mon final ₹0.29 Cr, Tue adv. ₹18.27 L)",
+    na: "$32.46M", naNote: "to Sun 20 Dec · biggest Indian film ever in N. America",
     overseas: "~$35.1M", overseasNote: "outside India & N. America · to Sun 6 Dec · Sony base + our count",
   },
 };
@@ -5318,7 +5318,7 @@ function EdSpark({ pts, w = 72, h = 20, color = ED.red, last = true }) {
 const daysTo = (iso) => { const n = new Date(), [y, m, d] = iso.split("-").map(Number); return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5); };
 const fM = v => "$" + (v >= 100 ? v.toFixed(0) : v.toFixed(1)) + "M";
 function useLiveSummary() {
-  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json"), E = useJSON("/eetha-live.json"), DU = useJSON("/dune-live.json");
+  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json"), E = useJSON("/eetha-live.json"), DU = useJSON("/dune-live.json"), AT = useJSON("/athimanoharam-live.json");
   const out = {};
   // Ramayana (actuals)
   const A = RAMAYANA_TRACKER.actuals;
@@ -5379,6 +5379,11 @@ function useLiveSummary() {
     out.king.n = K.countries.filter(c => ["selling","counted","listed"].includes(st(c))).length; out.king.sold = K.countries.reduce((a, c) => a + Math.max(0, (c.tickets || 0) - (c.blocked || 0)), 0); out.king.usd = K.countries.reduce((a, c) => a + (c.tickets > 0 ? (c.usd || 0) * Math.max(0, c.tickets - (c.blocked || 0)) / c.tickets : 0), 0);
     out.king.mk = K.countries.length;
   }
+  // Athimanoharam (20 Dec 2026, PB)
+  out.athi = { n:0, sold:0, usd:0, days: daysTo("2026-12-24") };
+  if (AT && Array.isArray(AT.countries)) {
+    out.athi.n = AT.countries.filter(c => c.tickets > 0).length; out.athi.sold = AT.countries.reduce((a, c) => a + Math.max(0, (c.tickets || 0) - (c.blocked || 0)), 0); out.athi.usd = AT.countries.reduce((a, c) => a + (c.tickets > 0 ? (c.usd || 0) * Math.max(0, c.tickets - (c.blocked || 0)) / c.tickets : 0), 0);
+  }
   return out;
 }
 const Kick = ({ children, color }) => <div style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", textTransform:"uppercase", color: color || ED.mute }}>{children}</div>;
@@ -5434,6 +5439,7 @@ function EdModuleNYT({ S }) {
              null)}
         {col("/king", `Presales · ${S.king.days} days to go`, "King", S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
              S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : `markets listed of ${S.king.mk || 0} tracked`, null)}
+        {col("/athimanoharam", `Presales · ${S.athi.days} days to go`, "Athimanoharam", fmtT(S.athi.sold), "tickets sold" + (S.athi.usd ? ", " + fU(S.athi.usd) : "") + ` · ${S.athi.n} countries`, null)}
       </div>
       <a href="/india-cinema-state-2026.html" style={{ display:"block", textDecoration:"none", padding:"8px 0 2px", fontFamily:ED.serif, fontSize:14.5, color:ED.ink }}>
         <span style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", textTransform:"uppercase", color:ED.red, marginRight:8 }}>Analysis</span>
@@ -5471,6 +5477,7 @@ function EdModuleWSJ({ S }) {
         {q("/maatrubhumi", "Maatrubhumi · actuals", S.mb.inr ? "₹" + (S.mb.inr / 1e7).toFixed(2) + " Cr" : (S.mb.t ? fmtT(S.mb.t) : "Live"), (S.mb.run ? "India nett, " + S.mb.run.day + " days" : "India Day 1 nett") + (S.mb.est ? " (est.)" : ""), null, null)}
         {q("/eetha", "Eetha · actuals", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : (S.eetha.t ? fmtT(S.eetha.t) : "Live"), (S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett") + (S.eetha.est ? " (est.)" : ""), null, null)}
         {q("/king", "King · presales", S.king.sold ? fmtT(S.king.sold) : S.king.n + " mkts", (S.king.usd ? fU(S.king.usd) + " · " : "") + S.king.days + " days to go", null, null)}
+        {q("/athimanoharam", "Athimanoharam · presales", fmtT(S.athi.sold), (S.athi.usd ? fU(S.athi.usd) + " · " : "") + S.athi.days + " days to go", null, null)}
       </div>
       <a href="/india-cinema-state-2026.html" style={{ display:"block", textDecoration:"none", padding:"7px 0 0", fontFamily:ED.serif, fontSize:14, color:ED.ink }}>
         <span style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", textTransform:"uppercase", color:ED.red, marginRight:8 }}>Analysis</span>
@@ -5510,6 +5517,7 @@ function EdModuleFT({ S }) {
             {row("/maatrubhumi", "Maatrubhumi", S.mb.inr ? "₹" + (S.mb.inr / 1e7).toFixed(2) + " Cr" : (S.mb.t ? fmtT(S.mb.t) : "Live"), `${S.mb.run ? "India nett, " + S.mb.run.day + " days" : "India Day 1 nett"}${S.mb.est ? " (est.)" : ""} · released Fri 4 Dec`)}
             {row("/eetha", "Eetha", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : (S.eetha.t ? fmtT(S.eetha.t) : "Live"), `${S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett"}${S.eetha.est ? " (est.)" : ""} · released Fri 4 Dec`)}
             {row("/king", "King", S.king.sold ? fmtT(S.king.sold) : S.king.n + " markets", `${S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : "listed so far"} · ${S.king.days} days to go`)}
+            {row("/athimanoharam", "Athimanoharam", fmtT(S.athi.sold), `tickets sold${S.athi.usd ? ", " + fU(S.athi.usd) : ""} · ${S.athi.days} days to go`)}
             <a href="/india-cinema-state-2026.html" style={{ display:"block", textDecoration:"none", padding:"9px 0 0", borderTop:`1px solid ${ED.rule}`, fontFamily:ED.serif, fontStyle:"italic", fontSize:14.5, color:ED.ink }}>Read: The State of Indian Cinema 2026 →</a>
           </div>
         </div>
@@ -5599,6 +5607,8 @@ function EdModuleMag({ S, days }) {
                    <EdSpark pts={S.ypml.spark} w={54} h={22} color={ED.up} />)}
               {row("/king", "/king-poster.jpg", "KING", "#1F2937", "King", S.king.sold ? fmtT(S.king.sold) : String(S.king.n), S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : "markets listed",
                    `${S.king.days} days to go · ${S.king.mk || 0} markets tracked`, null)}
+              {row("/athimanoharam", "/athimanoharam-poster.jpg", "ATHIMANOHARAM", "#0E7490", "Athimanoharam", fmtT(S.athi.sold), "tickets sold" + (S.athi.usd ? ", " + fU(S.athi.usd) : ""),
+                   `${S.athi.days} days to go · Mohanlal · ${S.athi.n} countries`, null)}
               <a href="/india-cinema-state-2026.html" style={{ display:"flex", justifyContent:"space-between", gap:10, textDecoration:"none", padding:"10px 0 0", borderTop:`1px solid ${ED.rule}`, color:ED.ink }}>
                 <span style={{ fontFamily:ED.serif, fontStyle:"italic", fontSize:14.5 }}><span style={{ fontFamily:ED.sans, fontStyle:"normal", fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", color:ED.red, marginRight:8 }}>ANALYSIS</span>The State of Indian Cinema 2026</span>
                 <span style={{ fontFamily:ED.sans, fontSize:12, color:ED.mute, whiteSpace:"nowrap" }}>12 min →</span>
@@ -5703,6 +5713,8 @@ function EdModuleGrid({ S }) {
           {col("/king", "/king-poster.jpg", "KING", "#1F2937", `Presales · ${S.king.days} days to go`, "King", S.king.usd ? fU(S.king.usd) : S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
                S.king.sold ? "presales so far · " + fmtT(S.king.sold) + " tickets sold" : `markets listed so far, of ${S.king.mk || 0} we track`,
                <MiniProgress n={S.king.n} of={Math.min(S.king.mk || 12, 24)} label={`${S.king.n} listed · bookings not open in most markets`} />, "Markets on sale")}
+          {col("/athimanoharam", "/athimanoharam-poster.jpg", "ATHIMANOHARAM", "#0E7490", `Presales · ${S.athi.days} days to go`, "Athimanoharam", S.athi.usd ? fU(S.athi.usd) : fmtT(S.athi.sold),
+               "presales so far · " + fmtT(S.athi.sold) + " tickets sold · " + S.athi.n + " countries", null, "Mohanlal · Malayalam")}
           <a href="/ai-in-hollywood-and-bollywood.html" className="ed-gcol" style={{ textDecoration:"none", display:"block", borderLeft:`1px solid ${ED.rule}`, minWidth:0, padding:0, overflow:"hidden", background:"#0b0810" }} aria-label="Lights, Camera, Algorithm — AI in Hollywood and Bollywood"><img src="/ai-cinema-card.jpg" alt="Lights, Camera, Algorithm: AI in Hollywood and Bollywood — a Boxoffy feature" loading="lazy" style={{ display:"block", width:"100%", height:"auto" }} /></a>
         </div>
         <a href="/india-cinema-state-2026.html" style={{ display:"flex", justifyContent:"space-between", gap:10, textDecoration:"none", padding:"8px 0 0", color:ED.ink }}>

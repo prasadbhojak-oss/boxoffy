@@ -157,6 +157,10 @@
       "destination": "/king.html"
     },
     {
+      "source": "/athimanoharam",
+      "destination": "/athimanoharam.html"
+    },
+    {
       "source": "/avengers-doomsday",
       "destination": "/avengers-doomsday.html"
     },
