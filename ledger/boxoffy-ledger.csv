@@ -30177,3 +30177,13 @@ ramayana,,India,2026-12-22,,48,presale,shows,606,count,,industry figure,industry
 ramayana,,India,2026-12-22,,48,presale,occupancy,11,pct,,industry figure,industry,live,"Tue 22 Dec advance occupancy with block seats (9% without), 5 AM IST",2026-12-22T00:44Z,inbox:ramayana-india-20261221-1845
 ramayana,,India,2026-12-23,,49,presale,gross,0.1402,INR_cr,,industry figure,industry,live,"Wed 23 Dec advance with block seats so far, 5 AM IST 22 Dec (Rs 9.20 L without); 6,330 tickets, 550 shows, 8% full",2026-12-22T00:44Z,inbox:ramayana-india-20261221-1845
 ramayana,,India,2026-12-24,,50,presale,gross,0.0275,INR_cr,,industry figure,industry,live,"Thu 24 Dec advance with block seats so far, 5 AM IST 22 Dec; 2,603 tickets, 19 shows",2026-12-22T00:44Z,inbox:ramayana-india-20261221-1845
+ramayana,Ramayana: Part 1,Worldwide,2026-12-20,,,to_date,gross,1965,INR_cr,208900000,Boxoffy India board (industry figure),industry,final,,2026-12-22T00:49Z,import:board
+ramayana,Ramayana: Part 1,North America,2026-12-20,2026-11-04,,to_date,gross,32462382,USD,,"Ramayana tracker · to Sun 20 Dec · $32,462,382 (The Numbers, published figure)",industry,final,,2026-12-22T00:49Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-12-18,,44,day,gross,8000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Fri Day 44 · The Numbers,2026-12-22T00:49Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-12-19,,45,day,gross,19000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Sat Day 45 · The Numbers,2026-12-22T00:49Z,import:ramayana
+ramayana,Ramayana: Part 1,North America,2026-12-20,,46,day,gross,20000,USD,,"The Numbers actuals (tracker chart, rounded)",official,final,Sun Day 46 · The Numbers,2026-12-22T00:49Z,import:ramayana
+ramayana,,North America,2026-12-18,,44,day,gross,7749,USD,,The Numbers,official,final,"Fri 18 Dec, 25 theaters",2026-12-22T00:49Z,inbox:ramayana-na-20261221-1905
+ramayana,,North America,2026-12-19,,45,day,gross,18673,USD,,The Numbers,official,final,"Sat 19 Dec, 25 theaters",2026-12-22T00:49Z,inbox:ramayana-na-20261221-1905
+ramayana,,North America,2026-12-20,,46,day,gross,20311,USD,,The Numbers,official,final,"Sun 20 Dec, 25 theaters",2026-12-22T00:49Z,inbox:ramayana-na-20261221-1905
+ramayana,,North America,2026-12-20,2026-12-18,,weekend,gross,46733,USD,,The Numbers,official,final,"7th weekend, -75%, 25 theaters",2026-12-22T00:49Z,inbox:ramayana-na-20261221-1905
+ramayana,,North America,2026-12-20,2026-11-04,,to_date,gross,32462382,USD,,The Numbers,official,final,domestic total to Sun 20 Dec,2026-12-22T00:49Z,inbox:ramayana-na-20261221-1905
