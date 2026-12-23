@@ -5318,7 +5318,7 @@ function EdSpark({ pts, w = 72, h = 20, color = ED.red, last = true }) {
 const daysTo = (iso) => { const n = new Date(), [y, m, d] = iso.split("-").map(Number); return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5); };
 const fM = v => "$" + (v >= 100 ? v.toFixed(0) : v.toFixed(1)) + "M";
 function useLiveSummary() {
-  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json"), E = useJSON("/eetha-live.json"), DU = useJSON("/dune-live.json"), AT = useJSON("/athimanoharam-live.json");
+  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json"), E = useJSON("/eetha-live.json"), DU = useJSON("/dune-live.json"), AT = SHOW_ATHI ? useJSON("/athimanoharam-live.json") : null;
   const out = {};
   // Ramayana (actuals)
   const A = RAMAYANA_TRACKER.actuals;
@@ -5387,6 +5387,8 @@ function useLiveSummary() {
   return out;
 }
 const Kick = ({ children, color }) => <div style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", textTransform:"uppercase", color: color || ED.mute }}>{children}</div>;
+// 22 Dec 2026 (PB): Athimanoharam is private at the distributor's request. Set to true to bring its public tracker back.
+const SHOW_ATHI = false;
 const LiveDot = () => <span style={{ width:6, height:6, borderRadius:"50%", background:ED.red, display:"inline-block", marginRight:6, verticalAlign:"1px" }} />;
 const fmtT = n => n == null ? "—" : n.toLocaleString("en-US");
 // 28 Nov 2026 (PB): every presales count shows its $ value too
@@ -5439,7 +5441,7 @@ function EdModuleNYT({ S }) {
              null)}
         {col("/king", `Presales · ${S.king.days} days to go`, "King", S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
              S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : `markets listed of ${S.king.mk || 0} tracked`, null)}
-        {col("/athimanoharam", `Presales · ${S.athi.days} days to go`, "Athimanoharam", fmtT(S.athi.sold), "tickets sold" + (S.athi.usd ? ", " + fU(S.athi.usd) : "") + ` · ${S.athi.n} countries`, null)}
+        {SHOW_ATHI && col("/athimanoharam", `Presales · ${S.athi.days} days to go`, "Athimanoharam", fmtT(S.athi.sold), "tickets sold" + (S.athi.usd ? ", " + fU(S.athi.usd) : "") + ` · ${S.athi.n} countries`, null)}
       </div>
       <a href="/india-cinema-state-2026.html" style={{ display:"block", textDecoration:"none", padding:"8px 0 2px", fontFamily:ED.serif, fontSize:14.5, color:ED.ink }}>
         <span style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", textTransform:"uppercase", color:ED.red, marginRight:8 }}>Analysis</span>
@@ -5477,7 +5479,7 @@ function EdModuleWSJ({ S }) {
         {q("/maatrubhumi", "Maatrubhumi · actuals", S.mb.inr ? "₹" + (S.mb.inr / 1e7).toFixed(2) + " Cr" : (S.mb.t ? fmtT(S.mb.t) : "Live"), (S.mb.run ? "India nett, " + S.mb.run.day + " days" : "India Day 1 nett") + (S.mb.est ? " (est.)" : ""), null, null)}
         {q("/eetha", "Eetha · actuals", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : (S.eetha.t ? fmtT(S.eetha.t) : "Live"), (S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett") + (S.eetha.est ? " (est.)" : ""), null, null)}
         {q("/king", "King · presales", S.king.sold ? fmtT(S.king.sold) : S.king.n + " mkts", (S.king.usd ? fU(S.king.usd) + " · " : "") + S.king.days + " days to go", null, null)}
-        {q("/athimanoharam", "Athimanoharam · presales", fmtT(S.athi.sold), (S.athi.usd ? fU(S.athi.usd) + " · " : "") + S.athi.days + " days to go", null, null)}
+        {SHOW_ATHI && q("/athimanoharam", "Athimanoharam · presales", fmtT(S.athi.sold), (S.athi.usd ? fU(S.athi.usd) + " · " : "") + S.athi.days + " days to go", null, null)}
       </div>
       <a href="/india-cinema-state-2026.html" style={{ display:"block", textDecoration:"none", padding:"7px 0 0", fontFamily:ED.serif, fontSize:14, color:ED.ink }}>
         <span style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", textTransform:"uppercase", color:ED.red, marginRight:8 }}>Analysis</span>
@@ -5517,7 +5519,7 @@ function EdModuleFT({ S }) {
             {row("/maatrubhumi", "Maatrubhumi", S.mb.inr ? "₹" + (S.mb.inr / 1e7).toFixed(2) + " Cr" : (S.mb.t ? fmtT(S.mb.t) : "Live"), `${S.mb.run ? "India nett, " + S.mb.run.day + " days" : "India Day 1 nett"}${S.mb.est ? " (est.)" : ""} · released Fri 4 Dec`)}
             {row("/eetha", "Eetha", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : (S.eetha.t ? fmtT(S.eetha.t) : "Live"), `${S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett"}${S.eetha.est ? " (est.)" : ""} · released Fri 4 Dec`)}
             {row("/king", "King", S.king.sold ? fmtT(S.king.sold) : S.king.n + " markets", `${S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : "listed so far"} · ${S.king.days} days to go`)}
-            {row("/athimanoharam", "Athimanoharam", fmtT(S.athi.sold), `tickets sold${S.athi.usd ? ", " + fU(S.athi.usd) : ""} · ${S.athi.days} days to go`)}
+            {SHOW_ATHI && row("/athimanoharam", "Athimanoharam", fmtT(S.athi.sold), `tickets sold${S.athi.usd ? ", " + fU(S.athi.usd) : ""} · ${S.athi.days} days to go`)}
             <a href="/india-cinema-state-2026.html" style={{ display:"block", textDecoration:"none", padding:"9px 0 0", borderTop:`1px solid ${ED.rule}`, fontFamily:ED.serif, fontStyle:"italic", fontSize:14.5, color:ED.ink }}>Read: The State of Indian Cinema 2026 →</a>
           </div>
         </div>
@@ -5607,7 +5609,7 @@ function EdModuleMag({ S, days }) {
                    <EdSpark pts={S.ypml.spark} w={54} h={22} color={ED.up} />)}
               {row("/king", "/king-poster.jpg", "KING", "#1F2937", "King", S.king.sold ? fmtT(S.king.sold) : String(S.king.n), S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : "markets listed",
                    `${S.king.days} days to go · ${S.king.mk || 0} markets tracked`, null)}
-              {row("/athimanoharam", "/athimanoharam-poster.jpg", "ATHIMANOHARAM", "#0E7490", "Athimanoharam", fmtT(S.athi.sold), "tickets sold" + (S.athi.usd ? ", " + fU(S.athi.usd) : ""),
+              {SHOW_ATHI && row("/athimanoharam", "/athimanoharam-poster.jpg", "ATHIMANOHARAM", "#0E7490", "Athimanoharam", fmtT(S.athi.sold), "tickets sold" + (S.athi.usd ? ", " + fU(S.athi.usd) : ""),
                    `${S.athi.days} days to go · Mohanlal · ${S.athi.n} countries`, null)}
               <a href="/india-cinema-state-2026.html" style={{ display:"flex", justifyContent:"space-between", gap:10, textDecoration:"none", padding:"10px 0 0", borderTop:`1px solid ${ED.rule}`, color:ED.ink }}>
                 <span style={{ fontFamily:ED.serif, fontStyle:"italic", fontSize:14.5 }}><span style={{ fontFamily:ED.sans, fontStyle:"normal", fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", color:ED.red, marginRight:8 }}>ANALYSIS</span>The State of Indian Cinema 2026</span>
@@ -5713,7 +5715,7 @@ function EdModuleGrid({ S }) {
           {col("/king", "/king-poster.jpg", "KING", "#1F2937", `Presales · ${S.king.days} days to go`, "King", S.king.usd ? fU(S.king.usd) : S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
                S.king.sold ? "presales so far · " + fmtT(S.king.sold) + " tickets sold" : `markets listed so far, of ${S.king.mk || 0} we track`,
                <MiniProgress n={S.king.n} of={Math.min(S.king.mk || 12, 24)} label={`${S.king.n} listed · bookings not open in most markets`} />, "Markets on sale")}
-          {col("/athimanoharam", "/athimanoharam-poster.jpg", "ATHIMANOHARAM", "#0E7490", `Presales · ${S.athi.days} days to go`, "Athimanoharam", S.athi.usd ? fU(S.athi.usd) : fmtT(S.athi.sold),
+          {SHOW_ATHI && col("/athimanoharam", "/athimanoharam-poster.jpg", "ATHIMANOHARAM", "#0E7490", `Presales · ${S.athi.days} days to go`, "Athimanoharam", S.athi.usd ? fU(S.athi.usd) : fmtT(S.athi.sold),
                "presales so far · " + fmtT(S.athi.sold) + " tickets sold · " + S.athi.n + " countries", null, "Mohanlal · Malayalam")}
           <a href="/ai-in-hollywood-and-bollywood.html" className="ed-gcol" style={{ textDecoration:"none", display:"block", borderLeft:`1px solid ${ED.rule}`, minWidth:0, padding:0, overflow:"hidden", background:"#0b0810" }} aria-label="Lights, Camera, Algorithm — AI in Hollywood and Bollywood"><img src="/ai-cinema-card.jpg" alt="Lights, Camera, Algorithm: AI in Hollywood and Bollywood — a Boxoffy feature" loading="lazy" style={{ display:"block", width:"100%", height:"auto" }} /></a>
         </div>

@@ -17,6 +17,26 @@
       "permanent": true
     },
     {
+      "source": "/athimanoharam-poster.jpg",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/athimanoharam-live.json",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/athimanoharam.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/athimanoharam",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/us-box-office.html",
       "destination": "/",
       "permanent": true
@@ -157,10 +177,6 @@
       "destination": "/king.html"
     },
     {
-      "source": "/athimanoharam",
-      "destination": "/athimanoharam.html"
-    },
-    {
       "source": "/avengers-doomsday",
       "destination": "/avengers-doomsday.html"
     },
@@ -256,6 +272,23 @@
         {
           "key": "Content-Type",
           "value": "application/xml; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "source": "/partner/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
         }
       ]
     }

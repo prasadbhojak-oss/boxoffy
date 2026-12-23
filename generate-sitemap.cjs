@@ -43,7 +43,7 @@ const DATA       = readJSON(path.join(ROOT, 'src/data/films.json')) || {};
 const EDITORIALS = readJSON(path.join(ROOT, 'src/data/editorials.json')) || [];
 
 /** Never submit these even though they exist. */
-const EXCLUDE = new Set(['boxoffy-admin.html', 'boxoffy-contest-wireframe.html', '404.html']);
+const EXCLUDE = new Set(['boxoffy-admin.html', 'boxoffy-contest-wireframe.html', '404.html', 'athimanoharam.html']);
 
 /** Pages whose canonical is a clean path (vercel.json rewrite) — list the canonical, not the .html. */
 const CLEAN = { 'ramayana.html': ['/ramayana', 'hourly', '0.95'], 'king.html': ['/king', 'daily', '0.9'], 'avengers-doomsday.html': ['/avengers-doomsday', 'hourly', '0.95'] };
