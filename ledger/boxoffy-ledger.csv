@@ -33097,3 +33097,5 @@ king,King,Czechia,2026-12-24,,,presale_snapshot,tickets,145,tickets,1595,Boxoffy
 king,King,Slovakia,2026-12-24,,,presale_snapshot,tickets,10,tickets,86,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-24 11:12 CT; held 0; incl held 10 / $86; baseline 2026-12-24T16:52:01Z: 0 tickets (0 $) at 0.0/hr,2026-12-24T17:12:01Z,deploy:king
 king,King,WORLDWIDE,2026-12-24,,,presale_snapshot,tickets,2318317,tickets,11279366,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-24 11:12 CT; held 142480; incl held 2460797 / $11753395; baseline 2026-12-24T16:52:01Z: 0 tickets (0 $) at 0.0/hr,2026-12-24T17:12:01Z,deploy:king
 king,King,Canada,2026-12-24,,,presale,tickets,47642,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-24T17:14Z,import:king
+king,King,United States,2026-12-24,,,listing,cinemas,655,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-24T18:14Z,import:king
+king,King,United States,2026-12-24,,,presale,tickets,126039,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-24T18:14Z,import:king
