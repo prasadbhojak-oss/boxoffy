@@ -2625,7 +2625,7 @@ const INDIA_BOARD = {
   {"title": "Love Bite", "lang": "Tamil", "day": 6, "nett": 1.85, "prev": 1.75, "trend": [1.85, 3.0, 3.85, 1.8, 1.75, 1.85], "week": 14.1, "total": 14.1, "ww": "₹16.32 Cr", "wwUsd": "$1.7M", "wwNote": "India gross to Wed 23 Dec; overseas not reported", "est": false, "tag": "NEW"},
   {"title": "Idupu Kayitham", "lang": "Telugu", "day": 13, "nett": 1.55, "prev": 1.65, "trend": [1.5, 2.0, 2.6, 3.45, 1.9, 1.65, 1.55], "week": 13.15, "total": 31.35, "ww": "₹42.22 Cr", "wwUsd": "$4.4M", "wwNote": "India gross ₹36.02 Cr + overseas ₹6.20 Cr (industry figure)", "est": false},
   {"title": "Mayan - Beyond The Shadows", "lang": "Malayalam", "day": 21, "nett": 0.4, "prev": 0.4, "trend": [0.44, 0.52, 0.68, 0.85, 0.44, 0.4, 0.4], "week": 3.29, "total": 35.53, "ww": "₹70.93 Cr", "wwUsd": "$7.5M", "wwNote": "Worldwide gross after 21 days: India ₹41.33 Cr + overseas ₹29.60 Cr (industry figure)", "est": false},
-  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 49, "nett": 0.37, "prev": 0.33, "trend": [0.3, 0.35, 0.56, 0.82, 0.29, 0.33, 0.37], "week": 2.72, "total": 1101.02, "ww": "₹1,965 Cr", "wwUsd": "$208.9M", "wwNote": "running total, same as our live tracker", "est": false},
+  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 49, "nett": 0.37, "prev": 0.33, "trend": [0.3, 0.35, 0.56, 0.82, 0.29, 0.33, 0.37], "week": 2.72, "total": 1101.02, "ww": "₹1,965 Cr", "wwUsd": "$209.0M", "wwNote": "running total, same as our live tracker", "est": false},
   {"title": "Vrushakarma", "lang": "Telugu + Tamil, Hindi, Malayalam", "day": 20, "nett": 0.33, "prev": 0.35, "trend": [0.46, 0.43, 0.6, 0.77, 0.37, 0.35, 0.33], "week": 2.85, "total": 53.24, "ww": "₹75.24 Cr", "wwUsd": "$7.9M", "wwNote": "Worldwide gross after 20 days: India ₹61.79 Cr + overseas ₹13.45 Cr (industry figure)", "est": false},
   {"title": "Hubballi Hunters", "lang": "Kannada", "day": 13, "nett": 0.32, "prev": 0.33, "trend": [0.32, 0.36, 0.57, 0.84, 0.3, 0.33, 0.32], "week": 2.72, "total": 6.08, "ww": "₹6.80 Cr", "wwUsd": "$0.7M", "wwNote": "India gross to Wed 23 Dec; overseas not reported", "est": false},
   {"title": "Sadhak Bamakhyapa", "lang": "Bengali", "day": 34, "nett": 0.26, "prev": 0.25, "trend": [0.28, 0.24, 0.36, 0.52, 0.25, 0.25, 0.26], "week": 1.88, "total": 14.52, "ww": "₹16.23 Cr", "wwUsd": "$1.7M", "wwNote": "India gross to Wed 23 Dec; overseas not reported", "est": false}
@@ -5280,9 +5280,9 @@ const RAMAYANA_TRACKER = {
   // 5 NOV 21:40 CT: the homepage strip is now RAMAYANA ACTUALS - a compact
   // running total (previews + Day 1). Presale fields above stay as the record.
   actuals: {
-    asOf: "24 Dec · 3:50 AM CT",
-    ww: "$208.9M", wwInr: "₹1,965 Cr · Sony to 1 Dec + 2–24 Dec running total",
-    india: "₹1,101.10 Cr", indiaNote: "nett incl. Thu live ₹0.08 Cr · Wed final ₹0.37 Cr (+12%)",
+    asOf: "24 Dec · 8:45 AM CT",
+    ww: "$209.0M", wwInr: "₹1,965 Cr · Sony to 1 Dec + 2–24 Dec running total",
+    india: "₹1,101.14 Cr", indiaNote: "nett incl. Thu live ₹0.12 Cr · Wed final ₹0.37 Cr (+12%)",
     na: "$32.46M", naNote: "to Sun 20 Dec · biggest Indian film ever in N. America",
     overseas: "~$35.1M", overseasNote: "outside India & N. America · to Sun 6 Dec · Sony base + our count",
   },
