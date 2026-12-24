@@ -32483,3 +32483,10 @@ king,King,United States,2026-12-23,,,listing,cinemas,654,count,,Boxoffy listing 
 king,King,United States,2026-12-23,,,presale,tickets,107339,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-23T23:14Z,import:king
 king,King,Canada,2026-12-23,,,listing,cinemas,89,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-23T23:14Z,import:king
 king,King,Canada,2026-12-23,,,presale,tickets,40106,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-23T23:14Z,import:king
+ramayana,,India,2026-12-23,,49,day,nett,0.37,INR_cr,,industry figure,industry,final,"Day 49 Wed final, all languages",2026-12-24T00:44Z,inbox:ramayana-india-20261223-1842
+ramayana,,India,2026-12-23,,49,day,gross,0.45,INR_cr,,industry figure,industry,final,Day 49 Wed final gross,2026-12-24T00:44Z,inbox:ramayana-india-20261223-1842
+ramayana,,India,2026-12-24,,50,presale,gross,0.062,INR_cr,,industry figure,industry,live,Thu 24 Dec advance with block seats at 5 AM IST 24 Dec (Rs 5.17 L without); final at 6 AM,2026-12-24T00:44Z,inbox:ramayana-india-20261223-1842
+ramayana,,India,2026-12-24,,50,presale,tickets,2306,tickets,,industry figure,industry,live,"Thu 24 Dec advance tickets with block seats, 5 AM IST",2026-12-24T00:44Z,inbox:ramayana-india-20261223-1842
+ramayana,,India,2026-12-24,,50,presale,shows,88,count,,industry figure,industry,live,"Thu 24 Dec advance shows, 5 AM IST",2026-12-24T00:44Z,inbox:ramayana-india-20261223-1842
+ramayana,,India,2026-12-24,,50,presale,occupancy,16,pct,,industry figure,industry,live,"Thu 24 Dec advance occupancy with block seats, 5 AM IST",2026-12-24T00:44Z,inbox:ramayana-india-20261223-1842
+ramayana,,India,2026-12-29,2026-12-25,,presale,gross,0.128,INR_cr,,industry figure,industry,live,"Fri 25-Tue 29 Dec advance with block seats, 176 shows, 5 AM IST 24 Dec",2026-12-24T00:44Z,inbox:ramayana-india-20261223-1842
