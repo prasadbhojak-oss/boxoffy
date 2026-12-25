@@ -169,6 +169,10 @@
   ],
   "rewrites": [
     {
+      "source": "/king-feed.json",
+      "destination": "https://boxoffy-king-feed.vercel.app/live.json"
+    },
+    {
       "source": "/partner/ap-95791b78bf/live.json",
       "destination": "https://boxoffy-ap-95791b78bf.vercel.app/live.json"
     },

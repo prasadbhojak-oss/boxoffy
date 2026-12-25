@@ -150,6 +150,10 @@ if (fs.existsSync(KF) && fs.existsSync(KJ)) {
     let k2 = fs.readFileSync(KF, 'utf8'), a, b;
     [k2, a] = fillId(k2, 'scap', esc(txt).replace(/&amp;/g, '&'));
     [k2, b] = fillId(k2, 'asof', esc(when));
+    // new actuals block: refresh the inline snapshot so the banner shows instantly
+    { const sn = { asOf: K.asOf, rate: K.rate, daily: K.daily, buckets: K.buckets, cutoff: K.cutoff, coverage: K.coverage };
+      const js = JSON.stringify(sn).replace(/</g, '\\u003c');
+      k2 = k2.replace(/(<script id="kxsnap" type="application\/json">)[\s\S]*?(<\/script>)/, (m, p1, p2) => p1 + js + p2); }
     fs.writeFileSync(KF, k2); log.push(`king summary ${a + b}/2 · ${live.length} markets`);
   } catch (e) { log.push('king summary skipped: ' + e.message); }
 }

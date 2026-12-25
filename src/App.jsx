@@ -5280,9 +5280,9 @@ const RAMAYANA_TRACKER = {
   // 5 NOV 21:40 CT: the homepage strip is now RAMAYANA ACTUALS - a compact
   // running total (previews + Day 1). Presale fields above stay as the record.
   actuals: {
-    asOf: "24 Dec · 8:45 AM CT",
-    ww: "$209.0M", wwInr: "₹1,965 Cr · Sony to 1 Dec + 2–24 Dec running total",
-    india: "₹1,101.14 Cr", indiaNote: "nett incl. Thu live ₹0.12 Cr · Wed final ₹0.37 Cr (+12%)",
+    asOf: "24 Dec · 11:50 PM CT",
+    ww: "$209.0M", wwInr: "₹1,965 Cr · Sony to 1 Dec + 2–25 Dec running total",
+    india: "₹1,101.14 Cr", indiaNote: "nett to Thu final ₹0.12 Cr · Fri advance ₹11.63 L gross",
     na: "$32.46M", naNote: "to Sun 20 Dec · biggest Indian film ever in N. America",
     overseas: "~$35.1M", overseasNote: "outside India & N. America · to Sun 6 Dec · Sony base + our count",
   },
@@ -5378,6 +5378,19 @@ function useLiveSummary() {
     const st = c => c.tickets > 0 ? "counted" : (c.status || (c.shows ? "selling" : "waiting"));
     out.king.n = K.countries.filter(c => ["selling","counted","listed"].includes(st(c))).length; out.king.sold = K.countries.reduce((a, c) => a + Math.max(0, (c.tickets || 0) - (c.blocked || 0)), 0); out.king.usd = K.countries.reduce((a, c) => a + (c.tickets > 0 ? (c.usd || 0) * Math.max(0, c.tickets - (c.blocked || 0)) / c.tickets : 0), 0);
     out.king.mk = K.countries.length;
+    // 24 Dec 2026 (PB): actuals mode. Day 1 worldwide estimate + Christmas Day advance + day buckets from king-live.json.
+    const dl = K.daily && Array.isArray(K.daily.days) ? K.daily.days : null;
+    if (dl) {
+      const d1 = dl.find(x => x.key === "d1"), d2 = dl.find(x => x.key === "d2");
+      if (d1 && d1.ww && d1.ww.mid) out.king.act = d1.ww;
+      if (d2 && Array.isArray(d2.rows)) out.king.d2t = d2.rows.reduce((a, r) => a + (r.t || 0), 0);
+    }
+    const bd = K.buckets && Array.isArray(K.buckets.days) ? K.buckets.days.slice(0, 4) : null;
+    if (bd && bd.length) {
+      const nm = ["Previews", "Day 1", "Day 2", "Day 3"];
+      out.king.bk = bd.map((b, i) => ({ v: (b.act && b.act.u) || (b.pre && b.pre.u) || 0, l: nm[i] || b.label }));
+      out.king.bkHi = Math.max(0, bd.findIndex(b => b.status === "active"));
+    }
   }
   // Athimanoharam (20 Dec 2026, PB)
   out.athi = { n:0, sold:0, usd:0, days: daysTo("2026-12-24") };
@@ -5433,9 +5446,6 @@ function EdModuleNYT({ S }) {
             <span>India {r.dayName} <b style={{ color:ED.ink }}>₹{r.day.toFixed(2)} Cr</b>{r.dayChg != null && <span style={{ color: r.dayChg >= 0 ? ED.up : ED.red, fontWeight:600 }}> {r.dayChg >= 0 ? "▲" : "▼"}{Math.abs(r.dayChg)}%</span>}</span>
           </div>}
         </a>
-        {col("/yeh-prem-mol-liya", (S.ypml.act ? "Actuals · in cinemas" : `Presales · ${S.ypml.days} days to go`), "Yeh Prem Mol Liya", (S.ypml.act || fmtT(S.ypml.t)),
-             <>{S.ypml.act ? S.ypml.actNote : <>tickets sold{S.ypml.usd ? ", ~$" + (S.ypml.usd / 1e3).toFixed(1) + "K" : ""}</>}{S.ypml.chg ? <span style={{ color:ED.up, fontWeight:600 }}> ▲{S.ypml.chg.toLocaleString("en-US")} today</span> : null}</>,
-             <EdSpark pts={S.ypml.spark} w={64} h={20} color={ED.ink} />)}
         {col("/avengers-doomsday", `Presales · ${S.dd.days} days to go`, "Avengers: Doomsday", S.dd.big || "—",
              <>{S.dd.label}{S.dd.india ? ", India " + S.dd.india : ""}{S.dd.ours ? <><br/>Our count: {(S.dd.ours.t / 1e6).toFixed(1)}M tickets{S.dd.ours.usd ? ", " + fU(S.dd.ours.usd) : ""}</> : null}</>,
              null)}
@@ -5475,7 +5485,6 @@ function EdModuleWSJ({ S }) {
         {q("/ramayana", "Ramayana · worldwide", r.big, r.split ? "" : "", null, null)}
         {q("/ramayana", "Ramayana · India nett", r.india, r.day ? `▲₹${r.day.toFixed(2)} Cr ${r.dayName || ""}` : "", true, <EdSpark pts={r.spark} w={56} h={18} />)}
         {q("/avengers-doomsday", "Doomsday · presales", S.dd.big || "—", S.dd.india ? "India " + S.dd.india : "", null, null)}
-        {q("/yeh-prem-mol-liya", (S.ypml.act ? "Yeh Prem Mol Liya · actuals" : "Yeh Prem Mol Liya · presales"), (S.ypml.act || fmtT(S.ypml.t)), (!S.ypml.act && S.ypml.usd ? fU(S.ypml.usd) + (S.ypml.chg ? " · " : "") : "") + (S.ypml.chg ? "▲" + S.ypml.chg.toLocaleString("en-US") + " today" : ""), true, <EdSpark pts={S.ypml.spark} w={56} h={18} color={ED.up} />)}
         {q("/maatrubhumi", "Maatrubhumi · actuals", S.mb.inr ? "₹" + (S.mb.inr / 1e7).toFixed(2) + " Cr" : (S.mb.t ? fmtT(S.mb.t) : "Live"), (S.mb.run ? "India nett, " + S.mb.run.day + " days" : "India Day 1 nett") + (S.mb.est ? " (est.)" : ""), null, null)}
         {q("/eetha", "Eetha · actuals", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : (S.eetha.t ? fmtT(S.eetha.t) : "Live"), (S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett") + (S.eetha.est ? " (est.)" : ""), null, null)}
         {q("/king", "King · presales", S.king.sold ? fmtT(S.king.sold) : S.king.n + " mkts", (S.king.usd ? fU(S.king.usd) + " · " : "") + S.king.days + " days to go", null, null)}
@@ -5515,7 +5524,6 @@ function EdModuleFT({ S }) {
           <Kick color={ED.ink}>Presales, counted seat by seat</Kick>
           <div style={{ marginTop:4 }}>
             {row("/avengers-doomsday", "Avengers: Doomsday", S.dd.big || "—", `${S.dd.label}${S.dd.india ? " · India " + S.dd.india : ""} · ${S.dd.days} days to go`)}
-            {row("/yeh-prem-mol-liya", "Yeh Prem Mol Liya", (S.ypml.act || fmtT(S.ypml.t)), (S.ypml.act ? S.ypml.actNote : `tickets sold${S.ypml.usd ? ", ~$" + (S.ypml.usd / 1e3).toFixed(1) + "K" : ""} · ${S.ypml.days} days to previews`))}
             {row("/maatrubhumi", "Maatrubhumi", S.mb.inr ? "₹" + (S.mb.inr / 1e7).toFixed(2) + " Cr" : (S.mb.t ? fmtT(S.mb.t) : "Live"), `${S.mb.run ? "India nett, " + S.mb.run.day + " days" : "India Day 1 nett"}${S.mb.est ? " (est.)" : ""} · released Fri 4 Dec`)}
             {row("/eetha", "Eetha", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : (S.eetha.t ? fmtT(S.eetha.t) : "Live"), `${S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett"}${S.eetha.est ? " (est.)" : ""} · released Fri 4 Dec`)}
             {row("/king", "King", S.king.sold ? fmtT(S.king.sold) : S.king.n + " markets", `${S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : "listed so far"} · ${S.king.days} days to go`)}
@@ -5604,9 +5612,6 @@ function EdModuleMag({ S, days }) {
             <div style={{ marginTop:6 }}>
               {row("/avengers-doomsday", "/doomsday-poster.jpg", "DOOMSDAY", "#3b0a0a", "Avengers: Doomsday", S.dd.big || "—", S.dd.label || "",
                    `${S.dd.india ? "India " + S.dd.india + " · " : ""}${S.dd.days} days to go${S.dd.ours ? " · our count " + (S.dd.ours.t / 1e6).toFixed(1) + "M tickets" + (S.dd.ours.usd ? ", " + fU(S.dd.ours.usd) : "") : ""}`, null)}
-              {row("/yeh-prem-mol-liya", "/ypml-poster.jpg", "YEH PREM MOL LIYA", "#5b1a2a", "Yeh Prem Mol Liya", (S.ypml.act || fmtT(S.ypml.t)), (S.ypml.act ? "worldwide so far" : "tickets sold"),
-                   <>{S.ypml.act ? S.ypml.actNote : <>{S.ypml.usd ? "~$" + (S.ypml.usd / 1e3).toFixed(1) + "K · " : ""}{S.ypml.days} days to previews</>}{S.ypml.chg ? <span style={{ color:ED.up, fontWeight:600 }}> · ▲{S.ypml.chg.toLocaleString("en-US")} today</span> : null}</>,
-                   <EdSpark pts={S.ypml.spark} w={54} h={22} color={ED.up} />)}
               {row("/king", "/king-poster.jpg", "KING", "#1F2937", "King", S.king.sold ? fmtT(S.king.sold) : String(S.king.n), S.king.sold ? "tickets sold" + (S.king.usd ? ", " + fU(S.king.usd) : "") : "markets listed",
                    `${S.king.days} days to go · ${S.king.mk || 0} markets tracked`, null)}
               {SHOW_ATHI && row("/athimanoharam", "/athimanoharam-poster.jpg", "ATHIMANOHARAM", "#0E7490", "Athimanoharam", fmtT(S.athi.sold), "tickets sold" + (S.athi.usd ? ", " + fU(S.athi.usd) : ""),
@@ -5695,26 +5700,25 @@ function EdModuleGrid({ S }) {
           <Kick color={ED.ink}><LiveDot />Live box office</Kick>
           <span style={{ fontFamily:ED.sans, fontSize:11.5, color:ED.mute }}>Updated {r.asOf} · our seat counts and industry figures</span>
         </div>
-        <div className="ed-ggrid" style={{ display:"grid", gridTemplateColumns:"repeat(4, minmax(0,1fr))", borderBottom:`1px solid ${ED.rule}` }}>
+        <div className="ed-ggrid" style={{ display:"grid", gridTemplateColumns:"repeat(3, minmax(0,1fr))", borderBottom:`1px solid ${ED.rule}` }}>
           {col("/ramayana", RAM_POSTER, "RAMAYANA", "linear-gradient(160deg,#5a2b10,#1b0d05)", `Actuals · day ${r.dayN}`, "Ramayana", r.big,
                <>worldwide · India <b style={{ color:ED.ink }}>{r.india}</b> nett{r.dayChg != null && <>, <span style={{ color: r.dayChg >= 0 ? ED.up : ED.red, fontWeight:600 }}>{r.dayName} {r.dayChg >= 0 ? "▲" : "▼"}{Math.abs(r.dayChg)}%</span></>}</>,
                <MiniBars vals={days.map(d => d.v)} labels={[days.length ? "Day 1" : "", days.length ? (days[days.length - 1].d + " ₹" + days[days.length - 1].v.toFixed(2) + " Cr") : ""]} hi={days.length - 1} />, "India nett by day")}
-          {col("/avengers-doomsday", "/doomsday-poster.jpg", "DOOMSDAY", "#3b0a0a", `Presales · ${S.dd.days} days to go`, "Avengers: Doomsday", S.dd.big || "—",
+          {col("/king", "/king-poster.jpg", "KING", "#1F2937", S.king.days <= 0 ? `Actuals · day ${1 - S.king.days}` : `Presales · ${S.king.days} days to go`, "King",
+               S.king.act ? "~" + fM(S.king.act.mid / 1e6) : S.king.usd ? fU(S.king.usd) : S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
+               S.king.act ? <>Day 1 worldwide (est., incl. North America previews){S.king.d2t ? <> · <b style={{ color:ED.ink }}>{fmtT(S.king.d2t)}</b> tickets already booked for Christmas Day</> : null}</> : S.king.sold ? "presales so far · " + fmtT(S.king.sold) + " tickets sold" : `markets listed so far, of ${S.king.mk || 0} we track`,
+               S.king.bk ? <MiniBars vals={S.king.bk.map(b => b.v)} labels={S.king.bk.map(b => b.l)} hi={S.king.bkHi} fmt={v => v >= 1e6 ? "$" + (v / 1e6).toFixed(1) + "M" : "$" + Math.round(v / 1e3) + "K"} /> : <MiniProgress n={S.king.n} of={Math.min(S.king.mk || 12, 24)} label={`${S.king.n} listed`} />,
+               S.king.bk ? "Day by day · counted so far" : "Markets on sale")}
+          {col("/avengers-doomsday", "/doomsday-poster.jpg", "DOOMSDAY", "#3b0a0a", S.dd.days <= 0 ? `In cinemas · day ${1 - S.dd.days}` : `Presales · ${S.dd.days} days to go`, "Avengers: Doomsday", S.dd.big || "—",
                <>{S.dd.label}{S.dd.india ? <>, India <b style={{ color:ED.ink }}>{S.dd.india}</b></> : null}</>,
                dd ? <MiniBars vals={dd.days} labels={["Thu", "Fri", "Sat", "Sun"]} hi={0} fmt={v => (v / 1e6).toFixed(1) + "M"} /> : null,
                dd ? `Our count: ${(dd.t / 1e6).toFixed(1)}M tickets${dd.usd ? " · " + fU(dd.usd) : ""}, opening 4 days` : "Opening days")}
-          {col("/dune", "/dune-poster.jpg", "DUNE", "#3a2a12", `Presales · ${S.dune.days} days to go`, "Dune: Part Three", S.dune.usd ? fU(S.dune.usd) : "Live",
+          {col("/dune", "/dune-poster.jpg", "DUNE", "#3a2a12", S.dune.days <= 0 ? `In cinemas · day ${1 - S.dune.days}` : `Presales · ${S.dune.days} days to go`, "Dune: Part Three", S.dune.usd ? fU(S.dune.usd) : "Live",
                <>worldwide presales so far · {fmtT(S.dune.t)} tickets · Insider 14 Dec + release 17 Dec</>,
                null, "Presales tracker")}
-          {col("/yeh-prem-mol-liya", "/ypml-poster.jpg", "YEH PREM MOL LIYA", "#5b1a2a", (S.ypml.act ? "Actuals · in cinemas" : `Presales · ${S.ypml.days} days to go`), "Yeh Prem Mol Liya", (S.ypml.act || fU(S.ypml.usd) || fmtT(S.ypml.t)),
-               <>{S.ypml.act ? S.ypml.actNote : <>presales so far · {fmtT(S.ypml.t)} tickets sold</>}{S.ypml.chg ? <span style={{ color:ED.up, fontWeight:600 }}> ▲{S.ypml.chg.toLocaleString("en-US")} today</span> : null}</>,
-               <MiniArea pts={S.ypml.spark} labels={["first read", "now"]} />, "Tickets sold, today's reads")}
           {col("/eetha", "/eetha-poster.jpg", "EETHA", "#4a1d3f", (S.eetha.run ? "Actuals · Day " + S.eetha.run.day : "Actuals · Day 1"), "Eetha", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : S.eetha.usd ? fU(S.eetha.usd) : "Live",
                <>{S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett"}{S.eetha.est ? " (est.)" : ""} · Shraddha Kapoor · released Fri 4 Dec</>,
                null, "Actuals tracker")}
-          {col("/king", "/king-poster.jpg", "KING", "#1F2937", `Presales · ${S.king.days} days to go`, "King", S.king.usd ? fU(S.king.usd) : S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
-               S.king.sold ? "presales so far · " + fmtT(S.king.sold) + " tickets sold" : `markets listed so far, of ${S.king.mk || 0} we track`,
-               <MiniProgress n={S.king.n} of={Math.min(S.king.mk || 12, 24)} label={`${S.king.n} listed · bookings not open in most markets`} />, "Markets on sale")}
           {SHOW_ATHI && col("/athimanoharam", "/athimanoharam-poster.jpg", "ATHIMANOHARAM", "#0E7490", `Presales · ${S.athi.days} days to go`, "Athimanoharam", S.athi.usd ? fU(S.athi.usd) : fmtT(S.athi.sold),
                "presales so far · " + fmtT(S.athi.sold) + " tickets sold · " + S.athi.n + " countries", null, "Mohanlal · Malayalam")}
           <a href="/ai-in-hollywood-and-bollywood.html" className="ed-gcol" style={{ textDecoration:"none", display:"block", borderLeft:`1px solid ${ED.rule}`, minWidth:0, padding:0, overflow:"hidden", background:"#0b0810" }} aria-label="Lights, Camera, Algorithm — AI in Hollywood and Bollywood"><img src="/ai-cinema-card.jpg" alt="Lights, Camera, Algorithm: AI in Hollywood and Bollywood — a Boxoffy feature" loading="lazy" style={{ display:"block", width:"100%", height:"auto" }} /></a>
@@ -5783,7 +5787,6 @@ function HeaderSnapshotCards({ activeSection }) {
   return (
     <div className={"bx-rail bx-rail-" + variant} role="list" aria-label="Live trackers">
       <MaatrubhumiLiveHero variant={variant} />
-      <YpmlLiveHero variant={variant} />
       <DoomsdayLiveHero variant={variant} />
       <KingLiveHero variant={variant} />
       <LiveCard href="/india-cinema-state-2026.html" accent="#0F2340" chip="📌 PINNED · DATA SCIENCE" title="State of Indian Cinema 2026" short="India 2025 report" tag="Report" big="₹13,395 Cr" label="2025 gross" big2="12 min read" variant={variant}
@@ -8187,7 +8190,7 @@ export default function App() {
         @media (max-width: 640px) { .ed-grid { grid-template-columns:1fr !important; } .ed-grid > .ed-col { border-left:none !important; padding:12px 0 !important; border-top:1px solid #E2E2E2; } .ed-col { display:grid !important; grid-template-columns:minmax(0,1fr) auto; column-gap:12px; align-items:center; } .ed-col > :nth-child(1) { grid-column:1; } .ed-col > :nth-child(2) { grid-column:1; margin:2px 0 2px !important; font-size:16px !important; } .ed-col > :nth-child(3) { grid-column:2; grid-row:1 / span 3; } .ed-col > :nth-child(3) svg { display:none; } .ed-col > :nth-child(4) { grid-column:1; margin-top:0 !important; } .ed-ft { grid-template-columns:1fr !important; } .ed-strip::-webkit-scrollbar { display:none; } }
         @media (max-width: 900px) { .ed-mag { grid-template-columns:1fr !important; } }
         @media (max-width: 640px) { .ed-lead { gap:14px !important; } .ed-leadposter > div { width:84px !important; height:126px !important; } }
-        @media (min-width: 1001px) { .ed-ggrid > .ed-gcol:nth-child(4n+1) { border-left:none !important; padding-left:0 !important; } .ed-ggrid > .ed-gcol:nth-child(n+5) { border-top:1px solid #E2E2E2; } }
+        @media (min-width: 1001px) { .ed-ggrid > .ed-gcol:nth-child(3n+1) { border-left:none !important; padding-left:0 !important; } .ed-ggrid > .ed-gcol:nth-child(n+4) { border-top:1px solid #E2E2E2; } }
         @media (max-width: 1000px) { .ed-ggrid { grid-template-columns:repeat(2, minmax(0,1fr)) !important; } .ed-ggrid > .ed-gcol:nth-child(odd) { border-left:none !important; padding-left:0 !important; } .ed-ggrid > .ed-gcol:nth-child(n+3) { border-top:1px solid #E2E2E2; } }
         @media (max-width: 640px) { .ed-ggrid { grid-template-columns:1fr !important; } .ed-ggrid > .ed-gcol { border-left:none !important; padding:14px 0 12px !important; border-top:1px solid #E2E2E2; } }
         @keyframes pulse { 0%,100% { opacity:1 } 50% { opacity:.35 } }
