@@ -2573,18 +2573,18 @@ const INDIA_DAILY = {
   ],
 };
 const INDIA_WEEKLY = {
-  range: "Fri 18 Dec – Thu 24 Dec 2026 · running, to Wed 23",
+  range: "Fri 18 Dec – Thu 24 Dec 2026 · final",
   rows: [
-    { title:"Avengers: Doomsday", lang:"English + Hindi, Tamil, Telugu", wk:1, week:292.45, est:false, total:418.95, note:"Thu 17 Dec opening ₹126.50 Cr; Fri ₹69.15 Cr, Sat ₹80.00 Cr, Sun ₹82.00 Cr, Mon ₹21.70 Cr, Tue ₹20.35 Cr, Wed ₹19.25 Cr; ₹418.95 Cr in 7 days", tag:"NEW" },
-    { title:"Dune: Part Three", lang:"English + Hindi", wk:1, week:26.3, est:false, total:31.3, note:"Wednesday ₹2.55 Cr, level with Tuesday; India total includes ₹5.00 Cr Thu 17 Dec previews", tag:"NEW" },
-    { title:"Eetha", lang:"Hindi", wk:3, week:24.65, est:false, total:130.4, note:"Week 2 ₹52.00 Cr; Wednesday ₹2.50 Cr; ₹130.40 Cr total" },
-    { title:"Love Bite", lang:"Tamil", wk:1, week:14.1, est:false, total:14.1, note:"Santhanam zombie comedy; Wednesday ₹1.85 Cr, up 6%", tag:"NEW" },
-    { title:"Idupu Kayitham", lang:"Telugu", wk:2, week:13.15, est:false, total:31.35, note:"Week 1 ₹18.20 Cr; Wednesday ₹1.55 Cr (Mon revised to ₹1.90 Cr, Tue ₹1.65 Cr)" },
-    { title:"Mayan - Beyond The Shadows", lang:"Malayalam", wk:3, week:3.29, est:false, total:35.53, note:"Week 2 ₹8.69 Cr; Wednesday ₹40 L" },
-    { title:"Vrushakarma", lang:"Telugu + Tamil, Hindi, Malayalam", wk:3, week:2.85, est:false, total:53.24, note:"Week 2 ₹10.34 Cr; Wednesday ₹33 L (weekend revised up)" },
-    { title:"Ramayana: Part 1", lang:"Hindi + 4 dubs", wk:7, week:2.72, est:false, total:1101.02, note:"Day 49 ₹37 L; week 6 closed at ₹16.15 Cr" },
-    { title:"Hubballi Hunters", lang:"Kannada", wk:2, week:2.72, est:false, total:6.08, note:"Week 1 ₹3.36 Cr; Wednesday ₹32 L" },
-    { title:"Sadhak Bamakhyapa", lang:"Bengali", wk:5, week:1.88, est:false, total:14.52, note:"Week 4 ₹2.58 Cr; Wednesday ₹26 L" },
+    { title:"Avengers: Doomsday", lang:"English + Hindi, Tamil, Telugu", wk:1, week:304.15, est:false, total:430.65, note:"Opened Thu 17 Dec with ₹126.50 Cr; first full week ₹304.15 Cr (Thu 24 Dec ₹11.70 Cr as King arrived); ₹430.65 Cr in 8 days", tag:"NEW" },
+    { title:"King", lang:"Hindi + Tamil, Telugu", wk:1, week:49.25, est:false, total:49.25, note:"Opened Thu 24 Dec: ₹49.25 Cr nett (Hindi ₹48.25 Cr), ₹99.05 Cr worldwide on day 1", tag:"NEW" },
+    { title:"Dune: Part Three", lang:"English + Hindi", wk:1, week:28.15, est:false, total:33.15, note:"First week ₹28.15 Cr; India total includes ₹5.00 Cr Thu 17 Dec previews", tag:"NEW" },
+    { title:"Eetha", lang:"Hindi", wk:3, week:25.85, est:false, total:131.6, note:"Week 2 ₹52.00 Cr; week 3 down 50%; ₹131.60 Cr total" },
+    { title:"Love Bite", lang:"Tamil", wk:1, week:15.69, est:false, total:15.69, note:"Santhanam zombie comedy; first week ₹15.69 Cr", tag:"NEW" },
+    { title:"Idupu Kayitham", lang:"Telugu", wk:2, week:14.1, est:false, total:32.3, note:"Week 1 ₹18.20 Cr; week 2 down 23%" },
+    { title:"Dada", lang:"Telugu", wk:1, week:12.5, est:false, total:12.5, note:"Opened Thu 24 Dec: ₹12.50 Cr nett, ₹21.75 Cr worldwide", tag:"NEW" },
+    { title:"Athimanoharam", lang:"Malayalam", wk:1, week:9.5, est:false, total:9.5, note:"Opened Thu 24 Dec: ₹9.50 Cr nett, ₹20.85 Cr worldwide (47% overseas)", tag:"NEW" },
+    { title:"Mayan - Beyond The Shadows", lang:"Malayalam", wk:3, week:3.4, est:false, total:35.64, note:"Week 2 ₹8.69 Cr; ₹35.64 Cr total" },
+    { title:"Vrushakarma", lang:"Telugu + Tamil, Hindi, Malayalam", wk:3, week:2.92, est:false, total:53.31, note:"Week 2 ₹10.34 Cr; ₹53.31 Cr total" },
   ],
 };
 function IndiaWeeklyTop10() { return null; }
@@ -2615,20 +2615,20 @@ function IndiaWeeklyTop10_old() {
    page /india-box-office.html, which AI search and crawlers can read.
    All India figures nett, to the date in INDIA_BOARD.date. ~ = estimate. */
 const INDIA_BOARD = {
-  date: "Wed 23 Dec 2026",
-  week: "Fri 18 Dec - Wed 23 Dec",
-  trendDays: ["Thu","Fri","Sat","Sun","Mon","Tue","Wed"],
+  date: "Thu 24 Dec 2026",
+  week: "Fri 18 Dec - Thu 24 Dec",
+  trendDays: ["Thu"], // labels the Film-in-focus bars, which start at index 0: King has one day (Thu 24 Dec)
   rows: [
-  {"title": "Avengers: Doomsday", "lang": "English + Hindi, Tamil, Telugu", "day": 7, "nett": 19.25, "prev": 20.35, "trend": [126.5, 69.15, 80.0, 82.0, 21.7, 20.35, 19.25], "week": 292.45, "total": 418.95, "ww": "₹499.60 Cr", "wwUsd": "$52.6M", "wwNote": "India gross after 7 days (industry figure); the global total is reported separately", "est": false, "tag": "NEW"},
-  {"title": "Dune: Part Three", "lang": "English + Hindi", "day": 6, "nett": 2.55, "prev": 2.55, "trend": [5.85, 6.65, 6.4, 2.3, 2.55, 2.55], "week": 26.3, "total": 31.3, "ww": "₹37.18 Cr", "wwUsd": "$3.9M", "wwNote": "India gross incl. Thu 17 Dec previews; overseas not reported", "est": false, "tag": "NEW"},
-  {"title": "Eetha", "lang": "Hindi", "day": 20, "nett": 2.5, "prev": 3.15, "trend": [3.0, 3.5, 5.75, 7.0, 2.75, 3.15, 2.5], "week": 24.65, "total": 130.4, "ww": "₹171.04 Cr", "wwUsd": "$18.0M", "wwNote": "Worldwide gross after 20 days: India ₹154.69 Cr + overseas ₹16.35 Cr (industry figure)", "est": false},
-  {"title": "Love Bite", "lang": "Tamil", "day": 6, "nett": 1.85, "prev": 1.75, "trend": [1.85, 3.0, 3.85, 1.8, 1.75, 1.85], "week": 14.1, "total": 14.1, "ww": "₹16.32 Cr", "wwUsd": "$1.7M", "wwNote": "India gross to Wed 23 Dec; overseas not reported", "est": false, "tag": "NEW"},
-  {"title": "Idupu Kayitham", "lang": "Telugu", "day": 13, "nett": 1.55, "prev": 1.65, "trend": [1.5, 2.0, 2.6, 3.45, 1.9, 1.65, 1.55], "week": 13.15, "total": 31.35, "ww": "₹42.22 Cr", "wwUsd": "$4.4M", "wwNote": "India gross ₹36.02 Cr + overseas ₹6.20 Cr (industry figure)", "est": false},
-  {"title": "Mayan - Beyond The Shadows", "lang": "Malayalam", "day": 21, "nett": 0.4, "prev": 0.4, "trend": [0.44, 0.52, 0.68, 0.85, 0.44, 0.4, 0.4], "week": 3.29, "total": 35.53, "ww": "₹70.93 Cr", "wwUsd": "$7.5M", "wwNote": "Worldwide gross after 21 days: India ₹41.33 Cr + overseas ₹29.60 Cr (industry figure)", "est": false},
-  {"title": "Ramayana: Part 1", "lang": "Hindi + 4 dubs", "day": 49, "nett": 0.37, "prev": 0.33, "trend": [0.3, 0.35, 0.56, 0.82, 0.29, 0.33, 0.37], "week": 2.72, "total": 1101.02, "ww": "₹1,965 Cr", "wwUsd": "$209.0M", "wwNote": "running total, same as our live tracker", "est": false},
-  {"title": "Vrushakarma", "lang": "Telugu + Tamil, Hindi, Malayalam", "day": 20, "nett": 0.33, "prev": 0.35, "trend": [0.46, 0.43, 0.6, 0.77, 0.37, 0.35, 0.33], "week": 2.85, "total": 53.24, "ww": "₹75.24 Cr", "wwUsd": "$7.9M", "wwNote": "Worldwide gross after 20 days: India ₹61.79 Cr + overseas ₹13.45 Cr (industry figure)", "est": false},
-  {"title": "Hubballi Hunters", "lang": "Kannada", "day": 13, "nett": 0.32, "prev": 0.33, "trend": [0.32, 0.36, 0.57, 0.84, 0.3, 0.33, 0.32], "week": 2.72, "total": 6.08, "ww": "₹6.80 Cr", "wwUsd": "$0.7M", "wwNote": "India gross to Wed 23 Dec; overseas not reported", "est": false},
-  {"title": "Sadhak Bamakhyapa", "lang": "Bengali", "day": 34, "nett": 0.26, "prev": 0.25, "trend": [0.28, 0.24, 0.36, 0.52, 0.25, 0.25, 0.26], "week": 1.88, "total": 14.52, "ww": "₹16.23 Cr", "wwUsd": "$1.7M", "wwNote": "India gross to Wed 23 Dec; overseas not reported", "est": false}
+  {"title": "King", "lang": "Hindi + Tamil, Telugu", "day": 1, "nett": 49.25, "prev": null, "trend": [49.25], "week": 49.25, "total": 49.25, "ww": "₹99.05 Cr", "wwUsd": "$10.4M", "wwNote": "Worldwide gross after day 1: India ₹59.05 Cr + overseas ₹40.00 Cr (industry figure)", "est": false, "tag": "NEW"},
+  {"title": "Dada", "lang": "Telugu", "day": 1, "nett": 12.5, "prev": null, "trend": [12.5], "week": 12.5, "total": 12.5, "ww": "₹21.75 Cr", "wwUsd": "$2.3M", "wwNote": "Worldwide gross after day 1: India ₹14.75 Cr + overseas ₹7.00 Cr (industry figure)", "est": false, "tag": "NEW"},
+  {"title": "Avengers: Doomsday", "lang": "English + Hindi, Tamil, Telugu", "day": 8, "nett": 11.7, "prev": 19.25, "trend": [69.15, 80.0, 82.0, 21.7, 20.35, 19.25, 11.7], "week": 304.15, "total": 430.65, "ww": "₹513.60 Cr", "wwUsd": "$54.1M", "wwNote": "India gross after 8 days (industry figure); the global total is reported separately", "est": false, "tag": "NEW"},
+  {"title": "Athimanoharam", "lang": "Malayalam", "day": 1, "nett": 9.5, "prev": null, "trend": [9.5], "week": 9.5, "total": 9.5, "ww": "₹20.85 Cr", "wwUsd": "$2.2M", "wwNote": "Worldwide gross after day 1: India ₹11.10 Cr + overseas ₹9.75 Cr (industry figure)", "est": false, "tag": "NEW"},
+  {"title": "Dune: Part Three", "lang": "English + Hindi", "day": 7, "nett": 1.85, "prev": 2.55, "trend": [5.85, 6.65, 6.4, 2.3, 2.55, 2.55, 1.85], "week": 28.15, "total": 33.15, "ww": "₹39.40 Cr", "wwUsd": "$4.1M", "wwNote": "India gross incl. Thu 17 Dec previews; overseas not reported", "est": false, "tag": "NEW"},
+  {"title": "Love Bite", "lang": "Tamil", "day": 7, "nett": 1.59, "prev": 1.85, "trend": [1.85, 3.0, 3.85, 1.8, 1.75, 1.85, 1.59], "week": 15.69, "total": 15.69, "ww": "₹18.15 Cr", "wwUsd": "$1.9M", "wwNote": "India gross to Thu 24 Dec; overseas not reported", "est": false, "tag": "NEW"},
+  {"title": "Eetha", "lang": "Hindi", "day": 21, "nett": 1.2, "prev": 2.5, "trend": [3.5, 5.75, 7.0, 2.75, 3.15, 2.5, 1.2], "week": 25.85, "total": 131.6, "ww": "₹172.57 Cr", "wwUsd": "$18.2M", "wwNote": "Worldwide gross after 21 days: India ₹156.12 Cr + overseas ₹16.45 Cr (industry figure)", "est": false},
+  {"title": "Idupu Kayitham", "lang": "Telugu", "day": 14, "nett": 0.95, "prev": 1.55, "trend": [2.0, 2.6, 3.45, 1.9, 1.65, 1.55, 0.95], "week": 14.1, "total": 32.3, "ww": "₹43.28 Cr", "wwUsd": "$4.6M", "wwNote": "India gross ₹37.08 Cr + overseas ₹6.20 Cr (industry figure)", "est": false},
+  {"title": "Thagappan", "lang": "Tamil", "day": 1, "nett": 0.9, "prev": null, "trend": [0.9], "week": 0.9, "total": 0.9, "ww": "₹1.05 Cr", "wwUsd": "$0.1M", "wwNote": "India gross after day 1; overseas not reported", "est": false, "tag": "NEW"},
+  {"title": "Anna From Mexico", "lang": "Kannada", "day": 1, "nett": 0.69, "prev": null, "trend": [0.69], "week": 0.69, "total": 0.69, "ww": "₹0.77 Cr", "wwUsd": "$0.1M", "wwNote": "India gross after day 1; overseas not reported", "est": false, "tag": "NEW"}
 ],
 };
 
