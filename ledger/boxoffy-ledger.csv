@@ -34464,3 +34464,9 @@ king,King,United States,2026-12-25,,,listing,cinemas,660,count,,Boxoffy listing 
 king,King,United States,2026-12-25,,,presale,tickets,148142,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-25T14:29Z,import:king
 king,King,Canada,2026-12-25,,,listing,cinemas,92,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-25T14:29Z,import:king
 king,King,Canada,2026-12-25,,,presale,tickets,54921,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-25T14:29Z,import:king
+ramayana,,India,2026-12-25,,51,day,nett,0.13,INR_cr,,industry figure,industry,live,"Day 51 live 8:03 PM IST; Hindi 0.08, Tamil 0.04, Malayalam 0.01",2026-12-25T14:44Z,inbox:ramayana-india-20261225-0850
+ramayana,,India,2026-12-25,,51,day,gross,0.15,INR_cr,,industry figure,industry,live,Day 51 live 8:03 PM IST,2026-12-25T14:44Z,inbox:ramayana-india-20261225-0850
+ramayana,,India,2026-12-25,,51,day,shows,72,count,,industry figure,industry,live,shows tracked,2026-12-25T14:44Z,inbox:ramayana-india-20261225-0850
+ramayana,,India,2026-12-25,,51,day,occupancy,66,pct,,industry figure,industry,live,all tracked shows,2026-12-25T14:44Z,inbox:ramayana-india-20261225-0850
+ramayana,,India,2026-12-26,2026-12-25,52,presale,gross,0.1265,INR_cr,,industry figure,industry,partial,"Sat Day 52 advance so far Rs 12.65 L, read 25 Dec 8:03 PM IST",2026-12-25T14:44Z,inbox:ramayana-india-20261225-0850
+ramayana,,India,2026-12-25,2026-11-05,,to_date,nett,1101.27,INR_cr,,industry figure,industry,live,"incl. Day 51 live; gross 1,314.69 Cr",2026-12-25T14:44Z,inbox:ramayana-india-20261225-0850
