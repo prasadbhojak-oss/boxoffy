@@ -34658,3 +34658,125 @@ ramayana,,India,2026-12-26,,52,presale,tickets,5591,tickets,,industry figure,ind
 ramayana,,India,2026-12-26,,52,presale,shows,91,count,,industry figure,industry,partial,"Sat 26 Dec advance, read 5:00 AM IST",2026-12-26T01:04Z,inbox:ramayana-india-20261225-1845
 ramayana,,India,2026-12-26,,52,presale,occupancy,38,pct,,industry figure,industry,partial,"Sat 26 Dec advance, read 5:00 AM IST",2026-12-26T01:04Z,inbox:ramayana-india-20261225-1845
 ramayana,,India,2026-12-27,,53,presale,gross,0.1126,INR_cr,,industry figure,industry,partial,"Sun 27 Dec advance incl. block seats, read 5:00 AM IST 26 Dec; 79 shows, 3,938 tickets",2026-12-26T01:04Z,inbox:ramayana-india-20261225-1845
+king,King,India,2026-12-25,,,presale_snapshot,tickets,4637373,tickets,14426636,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 146472; incl held 4783845 / $14882303; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,United States,2026-12-25,,,presale_snapshot,tickets,151809,tickets,2574389,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 747; incl held 152556 / $2587057; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Canada,2026-12-25,,,presale_snapshot,tickets,55007,tickets,837756,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 55007 / $837756; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,UK,2026-12-25,,,presale_snapshot,tickets,70913,tickets,1011501,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 70913 / $1011501; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,UAE,2026-12-25,,,presale_snapshot,tickets,37606,tickets,460805,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 37606 / $460805; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Saudi Arabia,2026-12-25,,,presale_snapshot,tickets,6951,tickets,77656,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 6951 / $77656; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Qatar,2026-12-25,,,presale_snapshot,tickets,3944,tickets,60561,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 3944 / $60561; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Kuwait,2026-12-25,,,presale_snapshot,tickets,786,tickets,8963,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 786 / $8963; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Oman,2026-12-25,,,presale_snapshot,tickets,3269,tickets,37005,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 3269 / $37005; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Bahrain,2026-12-25,,,presale_snapshot,tickets,370,tickets,2853,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 370 / $2853; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Australia,2026-12-25,,,presale_snapshot,tickets,29603,tickets,481044,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 29603 / $481044; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,New Zealand,2026-12-25,,,presale_snapshot,tickets,3562,tickets,62267,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 3562 / $62267; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Fiji,2026-12-25,,,presale_snapshot,tickets,4340,tickets,27342,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 4340 / $27342; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Malaysia,2026-12-25,,,presale_snapshot,tickets,164,tickets,804,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 164 / $804; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Indonesia,2026-12-25,,,presale_snapshot,tickets,384,tickets,950,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 384 / $950; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Thailand,2026-12-25,,,presale_snapshot,tickets,1101,tickets,7653,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 1101 / $7653; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Japan,2026-12-25,,,presale_snapshot,tickets,647,tickets,16105,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 647 / $16105; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Nepal,2026-12-25,,,presale_snapshot,tickets,15321,tickets,36196,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 15321 / $36196; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,South Africa,2026-12-25,,,presale_snapshot,tickets,518,tickets,3703,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 518 / $3703; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Kenya,2026-12-25,,,presale_snapshot,tickets,246,tickets,1925,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 246 / $1925; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Germany,2026-12-25,,,presale_snapshot,tickets,5226,tickets,84661,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 5226 / $84661; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Netherlands,2026-12-25,,,presale_snapshot,tickets,364,tickets,3286,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 147; incl held 511 / $4613; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Poland,2026-12-25,,,presale_snapshot,tickets,1041,tickets,7801,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 1041 / $7801; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Belgium,2026-12-25,,,presale_snapshot,tickets,607,tickets,8194,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 607 / $8194; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Ireland,2026-12-25,,,presale_snapshot,tickets,846,tickets,12791,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 78; incl held 924 / $13970; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Portugal,2026-12-25,,,presale_snapshot,tickets,112,tickets,968,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 112 / $968; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Sweden,2026-12-25,,,presale_snapshot,tickets,1494,tickets,18490,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 1494 / $18490; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Norway,2026-12-25,,,presale_snapshot,tickets,900,tickets,13646,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 900 / $13646; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Denmark,2026-12-25,,,presale_snapshot,tickets,91,tickets,1793,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 91 / $1793; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Finland,2026-12-25,,,presale_snapshot,tickets,396,tickets,5988,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 396 / $5988; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Czechia,2026-12-25,,,presale_snapshot,tickets,265,tickets,2915,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 265 / $2915; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,Slovakia,2026-12-25,,,presale_snapshot,tickets,10,tickets,86,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 0; incl held 10 / $86; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,WORLDWIDE,2026-12-25,,,presale_snapshot,tickets,5035266,tickets,20296733,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-25 19:27 CT; held 147444; incl held 5182710 / $20767574; baseline 2026-12-25T20:39:22Z: 0 tickets (0 $) at 0.0/hr,2026-12-26T01:27:02Z,deploy:king
+king,King,India,2026-12-26,,,listing,cinemas,918,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,India,2026-12-26,,,presale,tickets,4783845,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,United States,2026-12-26,,,listing,cinemas,662,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,United States,2026-12-26,,,presale,tickets,152556,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Canada,2026-12-26,,,listing,cinemas,93,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Canada,2026-12-26,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Canada,2026-12-26,,,presale,tickets,55007,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,the UK,2026-12-26,,,listing,cinemas,191,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,the UK,2026-12-26,,,listing,cinemas,4,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,the UK,2026-12-26,,,presale,tickets,70913,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,UAE,2026-12-26,,,listing,cinemas,22,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,UAE,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,UAE,2026-12-26,,,presale,tickets,37606,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Saudi Arabia,2026-12-26,,,listing,cinemas,21,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Saudi Arabia,2026-12-26,,,presale,tickets,6951,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Qatar,2026-12-26,,,listing,cinemas,10,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Qatar,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Qatar,2026-12-26,,,presale,tickets,3944,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Kuwait,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Kuwait,2026-12-26,,,presale,tickets,786,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Oman,2026-12-26,,,listing,cinemas,7,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Oman,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Oman,2026-12-26,,,presale,tickets,3269,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Bahrain,2026-12-26,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Bahrain,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Bahrain,2026-12-26,,,presale,tickets,370,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Australia,2026-12-26,,,listing,cinemas,104,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Australia,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Australia,2026-12-26,,,presale,tickets,29603,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,New Zealand,2026-12-26,,,listing,cinemas,22,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,New Zealand,2026-12-26,,,presale,tickets,3562,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Fiji,2026-12-26,,,listing,cinemas,5,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Fiji,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Fiji,2026-12-26,,,presale,tickets,4340,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Malaysia,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Malaysia,2026-12-26,,,listing,cinemas,4,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Malaysia,2026-12-26,,,presale,tickets,164,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Indonesia,2026-12-26,,,listing,cinemas,20,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Indonesia,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Indonesia,2026-12-26,,,presale,tickets,384,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Thailand,2026-12-26,,,listing,cinemas,17,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Thailand,2026-12-26,,,presale,tickets,1101,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Japan,2026-12-26,,,listing,cinemas,4,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Japan,2026-12-26,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Japan,2026-12-26,,,presale,tickets,647,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Nepal,2026-12-26,,,listing,cinemas,18,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Nepal,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Nepal,2026-12-26,,,presale,tickets,15321,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Sri Lanka,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,South Africa,2026-12-26,,,listing,cinemas,11,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,South Africa,2026-12-26,,,presale,tickets,518,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Kenya,2026-12-26,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Kenya,2026-12-26,,,presale,tickets,246,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Nigeria,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Nigeria,2026-12-26,,,listing,cinemas,3,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Ghana,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Germany,2026-12-26,,,listing,cinemas,34,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Germany,2026-12-26,,,presale,tickets,5226,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Netherlands,2026-12-26,,,listing,cinemas,22,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Netherlands,2026-12-26,,,presale,tickets,511,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Poland,2026-12-26,,,listing,cinemas,16,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Poland,2026-12-26,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Poland,2026-12-26,,,presale,tickets,1041,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Belgium,2026-12-26,,,listing,cinemas,5,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Belgium,2026-12-26,,,presale,tickets,607,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,France,2026-12-26,,,listing,cinemas,4,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Ireland,2026-12-26,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Ireland,2026-12-26,,,presale,tickets,924,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:04Z,import:king
+king,King,Spain,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Portugal,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:04Z,import:king
+king,King,Portugal,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:04Z,import:king
+king,King,Portugal,2026-12-26,,,presale,tickets,112,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:05Z,import:king
+king,King,Sweden,2026-12-26,,,listing,cinemas,7,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:05Z,import:king
+king,King,Sweden,2026-12-26,,,presale,tickets,1494,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:05Z,import:king
+king,King,Norway,2026-12-26,,,listing,cinemas,8,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:05Z,import:king
+king,King,Norway,2026-12-26,,,presale,tickets,900,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:05Z,import:king
+king,King,Denmark,2026-12-26,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:05Z,import:king
+king,King,Denmark,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:05Z,import:king
+king,King,Denmark,2026-12-26,,,presale,tickets,91,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:05Z,import:king
+king,King,Finland,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:05Z,import:king
+king,King,Finland,2026-12-26,,,presale,tickets,396,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:05Z,import:king
+king,King,Czechia,2026-12-26,,,listing,cinemas,7,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:05Z,import:king
+king,King,Czechia,2026-12-26,,,presale,tickets,265,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:05Z,import:king
+king,King,Slovakia,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:05Z,import:king
+king,King,Slovakia,2026-12-26,,,presale,tickets,10,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-26T02:05Z,import:king
+king,King,Trinidad & Tobago,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:05Z,import:king
+king,King,Egypt,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:05Z,import:king
+king,King,Lebanon,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-26T02:05Z,import:king
+king,King,Morocco,2026-12-26,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-26T02:05Z,import:king
