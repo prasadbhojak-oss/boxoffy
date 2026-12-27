@@ -5280,9 +5280,9 @@ const RAMAYANA_TRACKER = {
   // 5 NOV 21:40 CT: the homepage strip is now RAMAYANA ACTUALS - a compact
   // running total (previews + Day 1). Presale fields above stay as the record.
   actuals: {
-    asOf: "26 Dec · 1:55 PM CT",
+    asOf: "26 Dec · 11:50 PM CT",
     ww: "$209.0M", wwInr: "₹1,966 Cr · Sony to 1 Dec + 2–26 Dec running total",
-    india: "₹1,101.54 Cr", indiaNote: "nett to Sat 26 Dec · Sun advance ₹16.83 L gross",
+    india: "₹1,101.54 Cr", indiaNote: "nett to Sat 26 Dec · Sun advance ₹16.39 L gross (final)",
     na: "$32.46M", naNote: "to Sun 20 Dec · biggest Indian film ever in N. America",
     overseas: "~$35.1M", overseasNote: "outside India & N. America · to Sun 6 Dec · Sony base + our count",
   },
@@ -5384,9 +5384,15 @@ function useLiveSummary() {
       const d1 = dl.find(x => x.key === "d1"), d2 = dl.find(x => x.key === "d2");
       if (d1 && d1.ww && d1.ww.mid) out.king.act = d1.ww;
       if (d2 && Array.isArray(d2.rows)) out.king.d2t = d2.rows.reduce((a, r) => a + (r.t || 0), 0);
+      // 26 Dec 2026 (PB): home card shows the running worldwide total from the day-by-day block, not Day 1.
+      const dv = dl.filter(x => x.ww).map(x => ({ l: (x.label || "").split(" · ")[0], v: x.ww.kind === "estimate" ? (x.ww.cnt || x.ww.mid || 0) : (x.ww.mid || x.ww.lo || 0), est: x.ww.kind === "estimate" }));
+      if (dv.length) { out.king.wwTot = dv.reduce((a, x) => a + x.v, 0); out.king.dv = dv; out.king.dayN = dv.length - 1; out.king.inNet = dl.reduce((a, x) => { const r = (x.rows || []).find(y => y.iso === "IN"); return a + ((r && r.net) || 0); }, 0); }
     }
     const bd = K.buckets && Array.isArray(K.buckets.days) ? K.buckets.days.slice(0, 4) : null;
-    if (bd && bd.length) {
+    if (out.king.dv) {
+      out.king.bk = out.king.dv.map(x => ({ v: x.v, l: x.l }));
+      out.king.bkHi = Math.max(0, out.king.dv.findIndex(x => x.est));
+    } else if (bd && bd.length) {
       const nm = ["Previews", "Day 1", "Day 2", "Day 3"];
       out.king.bk = bd.map((b, i) => ({ v: (b.act && b.act.u) || (b.pre && b.pre.u) || 0, l: nm[i] || b.label }));
       out.king.bkHi = Math.max(0, bd.findIndex(b => b.status === "active"));
@@ -5705,16 +5711,16 @@ function EdModuleGrid({ S }) {
                <>worldwide · India <b style={{ color:ED.ink }}>{r.india}</b> nett{r.dayChg != null && <>, <span style={{ color: r.dayChg >= 0 ? ED.up : ED.red, fontWeight:600 }}>{r.dayName} {r.dayChg >= 0 ? "▲" : "▼"}{Math.abs(r.dayChg)}%</span></>}</>,
                <MiniBars vals={days.map(d => d.v)} labels={[days.length ? "Day 1" : "", days.length ? (days[days.length - 1].d + " ₹" + days[days.length - 1].v.toFixed(2) + " Cr") : ""]} hi={days.length - 1} />, "India nett by day")}
           {col("/king", "/king-poster.jpg", "KING", "#1F2937", S.king.days <= 0 ? `Actuals · day ${1 - S.king.days}` : `Presales · ${S.king.days} days to go`, "King",
-               S.king.act ? "~" + fM(S.king.act.mid / 1e6) : S.king.usd ? fU(S.king.usd) : S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
-               S.king.act ? <>Day 1 worldwide (est., incl. North America previews){S.king.d2t ? <> · <b style={{ color:ED.ink }}>{fmtT(S.king.d2t)}</b> tickets already booked for Christmas Day</> : null}</> : S.king.sold ? "presales so far · " + fmtT(S.king.sold) + " tickets sold" : `markets listed so far, of ${S.king.mk || 0} we track`,
+               S.king.wwTot ? "~" + fM(S.king.wwTot / 1e6) : S.king.act ? "~" + fM(S.king.act.mid / 1e6) : S.king.usd ? fU(S.king.usd) : S.king.sold ? fmtT(S.king.sold) : String(S.king.n),
+               S.king.wwTot ? <>worldwide, previews + {S.king.dayN} days · counted and reconciled with industry figures{S.king.inNet ? <> · India <b style={{ color:ED.ink }}>₹{(S.king.inNet / 1e7).toFixed(2)} Cr</b> nett</> : null}</> : S.king.act ? <>Day 1 worldwide (est., incl. North America previews){S.king.d2t ? <> · <b style={{ color:ED.ink }}>{fmtT(S.king.d2t)}</b> tickets already booked for Christmas Day</> : null}</> : S.king.sold ? "presales so far · " + fmtT(S.king.sold) + " tickets sold" : `markets listed so far, of ${S.king.mk || 0} we track`,
                S.king.bk ? <MiniBars vals={S.king.bk.map(b => b.v)} labels={S.king.bk.map(b => b.l)} hi={S.king.bkHi} fmt={v => v >= 1e6 ? "$" + (v / 1e6).toFixed(1) + "M" : "$" + Math.round(v / 1e3) + "K"} /> : <MiniProgress n={S.king.n} of={Math.min(S.king.mk || 12, 24)} label={`${S.king.n} listed`} />,
-               S.king.bk ? "Day by day · counted so far" : "Markets on sale")}
-          {col("/avengers-doomsday", "/doomsday-poster.jpg", "DOOMSDAY", "#3b0a0a", S.dd.days <= 0 ? `In cinemas · day ${1 - S.dd.days}` : `Presales · ${S.dd.days} days to go`, "Avengers: Doomsday", S.dd.big || "—",
-               <>{S.dd.label}{S.dd.india ? <>, India <b style={{ color:ED.ink }}>{S.dd.india}</b></> : null}</>,
+               S.king.dv ? "Day by day · today is an estimate" : S.king.bk ? "Day by day · counted so far" : "Markets on sale")}
+          {col("/avengers-doomsday", "/doomsday-poster.jpg", "DOOMSDAY", "#3b0a0a", S.dd.days <= 0 ? `In cinemas · day ${1 - S.dd.days}` : `Presales · ${S.dd.days} days to go`, "Avengers: Doomsday", "$1.2B+",
+               <>worldwide (industry figure, 26 Dec) · North America $519M+ through Christmas Eve · India <b style={{ color:ED.ink }}>₹448.40 Cr</b> nett, 9 days</>,
                dd ? <MiniBars vals={dd.days} labels={["Thu", "Fri", "Sat", "Sun"]} hi={0} fmt={v => (v / 1e6).toFixed(1) + "M"} /> : null,
                dd ? `Our count: ${(dd.t / 1e6).toFixed(1)}M tickets${dd.usd ? " · " + fU(dd.usd) : ""}, opening 4 days` : "Opening days")}
-          {col("/dune", "/dune-poster.jpg", "DUNE", "#3a2a12", S.dune.days <= 0 ? `In cinemas · day ${1 - S.dune.days}` : `Presales · ${S.dune.days} days to go`, "Dune: Part Three", S.dune.usd ? fU(S.dune.usd) : "Live",
-               <>worldwide presales so far · {fmtT(S.dune.t)} tickets · Insider 14 Dec + release 17 Dec</>,
+          {col("/dune", "/dune-poster.jpg", "DUNE", "#3a2a12", S.dune.days <= 0 ? `In cinemas · day ${1 - S.dune.days}` : `Presales · ${S.dune.days} days to go`, "Dune: Part Three", "$200M+",
+               <>worldwide (industry figure, 23 Dec) · North America $88M · second weekend under way</>,
                null, "Presales tracker")}
           {col("/eetha", "/eetha-poster.jpg", "EETHA", "#4a1d3f", (S.eetha.run ? "Actuals · Day " + S.eetha.run.day : "Actuals · Day 1"), "Eetha", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : S.eetha.usd ? fU(S.eetha.usd) : "Live",
                <>{S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett"}{S.eetha.est ? " (est.)" : ""} · Shraddha Kapoor · released Fri 4 Dec</>,
