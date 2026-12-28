@@ -37531,3 +37531,8 @@ king,King,Trinidad & Tobago,2026-12-28,,,listing,cinemas,1,count,,Boxoffy listin
 king,King,Egypt,2026-12-28,,,listing,cinemas,2,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-28T00:39Z,import:king
 king,King,Lebanon,2026-12-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,booking open,2026-12-28T00:39Z,import:king
 king,King,Morocco,2026-12-28,,,listing,cinemas,1,count,,Boxoffy listing sweep,ours,final,"listed, not open",2026-12-28T00:39Z,import:king
+ramayana,,India,2026-12-28,,54,presale,gross,0.0562,INR_cr,,industry figure,industry,partial,"Mon 28 Dec advance with block seats, 5 AM IST 28 Dec; Rs 4.75 L without block seats",2026-12-28T00:44Z,inbox:ramayana-india-20261227-1850
+ramayana,,India,2026-12-28,,54,presale,tickets,2444,tickets,,industry figure,industry,partial,"Mon 28 Dec advance tickets, 5 AM IST, 92 shows, 17% full",2026-12-28T00:44Z,inbox:ramayana-india-20261227-1850
+ramayana,,India,2026-12-28,,54,presale,shows,92,count,,industry figure,industry,partial,"Mon 28 Dec advance shows, 5 AM IST",2026-12-28T00:44Z,inbox:ramayana-india-20261227-1850
+ramayana,,India,2026-12-29,,55,presale,gross,0.0374,INR_cr,,industry figure,industry,partial,"Tue 29 Dec advance with block seats, 5 AM IST 28 Dec; 86 shows, 1,875 tickets",2026-12-28T00:44Z,inbox:ramayana-india-20261227-1850
+ramayana,,India,2026-12-27,,53,day,nett,0.29,INR_cr,,industry figure,industry,estimate,"Sun 27 Dec, day-wise table 5 AM IST 28 Dec, day post not yet out; gross 0.30 Cr, 10,643 tickets",2026-12-28T00:44Z,inbox:ramayana-india-20261227-1850
