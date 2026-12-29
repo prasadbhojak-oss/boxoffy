@@ -46,7 +46,7 @@ const EDITORIALS = readJSON(path.join(ROOT, 'src/data/editorials.json')) || [];
 const EXCLUDE = new Set(['boxoffy-admin.html', 'boxoffy-contest-wireframe.html', '404.html', 'athimanoharam.html']);
 
 /** Pages whose canonical is a clean path (vercel.json rewrite) — list the canonical, not the .html. */
-const CLEAN = { 'ramayana.html': ['/ramayana', 'hourly', '0.95'], 'king.html': ['/king', 'daily', '0.9'], 'avengers-doomsday.html': ['/avengers-doomsday', 'hourly', '0.95'] };
+const CLEAN = { 'ramayana.html': ['/ramayana', 'hourly', '0.95'], 'loveandwar.html': ['/love-and-war', 'daily', '0.9'], 'king.html': ['/king', 'daily', '0.9'], 'avengers-doomsday.html': ['/avengers-doomsday', 'hourly', '0.95'] };
 
 function readJSON(p) {
   try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return null; }

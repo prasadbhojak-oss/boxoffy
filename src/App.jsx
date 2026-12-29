@@ -5318,7 +5318,7 @@ function EdSpark({ pts, w = 72, h = 20, color = ED.red, last = true }) {
 const daysTo = (iso) => { const n = new Date(), [y, m, d] = iso.split("-").map(Number); return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5); };
 const fM = v => "$" + (v >= 100 ? v.toFixed(0) : v.toFixed(1)) + "M";
 function useLiveSummary() {
-  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json"), E = useJSON("/eetha-live.json"), DU = useJSON("/dune-live.json"), G5 = useJSON("/golmaal5-live.json"), AT = SHOW_ATHI ? useJSON("/athimanoharam-live.json") : null;
+  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json"), E = useJSON("/eetha-live.json"), DU = useJSON("/dune-live.json"), G5 = useJSON("/golmaal5-live.json"), LW = useJSON("/loveandwar-live.json"), AT = SHOW_ATHI ? useJSON("/athimanoharam-live.json") : null;
   const out = {};
   // Ramayana (actuals)
   const A = RAMAYANA_TRACKER.actuals;
@@ -5401,6 +5401,9 @@ function useLiveSummary() {
   // Golmaal 5 (29 Dec 2026, PB: "make sure this shows on the home page"): summary block written into golmaal5-live.json with every count
   out.g5 = { t:0, usd:0, n:0, shows:0, by:null, days: daysTo("2027-01-08") };
   if (G5 && G5.summary) { const g = G5.summary; out.g5.t = g.tickets || 0; out.g5.usd = g.usd || 0; out.g5.n = g.countries || 0; out.g5.shows = g.shows || 0; out.g5.by = g.showsByDay || null; }
+  // Love & War (29 Dec 2026, PB: "make sure the tracker shows on the main page, replace eetha with this"): summary block in loveandwar-live.json
+  out.lw = { t:0, usd:0, n:0, shows:0, by:null, bl:null, days: daysTo("2027-01-21") };
+  if (LW && LW.summary) { const g = LW.summary; out.lw.t = g.tickets || 0; out.lw.usd = g.usd || 0; out.lw.n = g.countries || 0; out.lw.shows = g.shows || 0; out.lw.by = g.showsByDay || null; out.lw.bl = g.dayLabels || null; }
   // Athimanoharam (20 Dec 2026, PB)
   out.athi = { n:0, sold:0, usd:0, days: daysTo("2026-12-24") };
   if (AT && Array.isArray(AT.countries)) {
@@ -5726,12 +5729,13 @@ function EdModuleGrid({ S }) {
                S.g5.usd ? "$" + Math.round(S.g5.usd).toLocaleString("en-US") : "Live",
                <>presales so far · <b style={{ color:ED.ink }}>{fmtT(S.g5.t)}</b> tickets sold · booking open in {S.g5.n || "—"} countries</>,
                S.g5.by ? <MiniBars vals={S.g5.by} labels={["Fri 8 Jan", "Sat 9 Jan", "Sun 10 Jan"]} hi={0} fmt={v => String(v)} /> : null, "Shows on sale by day")}
+          {col("/love-and-war", "https://image.tmdb.org/t/p/w500/eNNsYveQyZduWb37KG8WMOlaVgJ.jpg", "LOVE & WAR", "#2b2a4d", S.lw.days <= 0 ? `In cinemas · day ${1 - S.lw.days}` : `Presales · ${S.lw.days} days to go`, "Love & War",
+               S.lw.usd ? "$" + Math.round(S.lw.usd).toLocaleString("en-US") : S.lw.shows ? S.lw.shows + " shows" : "Live",
+               S.lw.t ? <>presales so far · <b style={{ color:ED.ink }}>{fmtT(S.lw.t)}</b> tickets sold · booking open in {S.lw.n || "—"} countries</> : <>on sale so far · booking open in {S.lw.n || "—"} countries</>,
+               S.lw.by ? <MiniBars vals={S.lw.by} labels={S.lw.bl || []} hi={0} fmt={v => String(v)} /> : null, "Shows on sale by day")}
           {col("/dune", "/dune-poster.jpg", "DUNE", "#3a2a12", S.dune.days <= 0 ? `In cinemas · day ${1 - S.dune.days}` : `Presales · ${S.dune.days} days to go`, "Dune: Part Three", "$200M+",
                <>worldwide (industry figure, 23 Dec) · North America $88M · second weekend under way</>,
                null, "Presales tracker")}
-          {col("/eetha", "/eetha-poster.jpg", "EETHA", "#4a1d3f", (S.eetha.run ? "Actuals · Day " + S.eetha.run.day : "Actuals · Day 1"), "Eetha", S.eetha.inr ? "₹" + (S.eetha.inr / 1e7).toFixed(2) + " Cr" : S.eetha.usd ? fU(S.eetha.usd) : "Live",
-               <>{S.eetha.run ? "India nett, " + S.eetha.run.day + " days" : "India Day 1 nett"}{S.eetha.est ? " (est.)" : ""} · Shraddha Kapoor · released Fri 4 Dec</>,
-               null, "Actuals tracker")}
           {SHOW_ATHI && col("/athimanoharam", "/athimanoharam-poster.jpg", "ATHIMANOHARAM", "#0E7490", `Presales · ${S.athi.days} days to go`, "Athimanoharam", S.athi.usd ? fU(S.athi.usd) : fmtT(S.athi.sold),
                "presales so far · " + fmtT(S.athi.sold) + " tickets sold · " + S.athi.n + " countries", null, "Mohanlal · Malayalam")}
         </div>
