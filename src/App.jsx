@@ -5280,7 +5280,7 @@ const RAMAYANA_TRACKER = {
   // 5 NOV 21:40 CT: the homepage strip is now RAMAYANA ACTUALS - a compact
   // running total (previews + Day 1). Presale fields above stay as the record.
   actuals: {
-    asOf: "28 Dec · 11:50 PM CT",
+    asOf: "29 Dec · 8:50 AM CT",
     ww: "$209.1M", wwInr: "₹1,967 Cr · Sony to 1 Dec + 2–29 Dec running total",
     india: "₹1,101.85 Cr", indiaNote: "nett to Mon 28 Dec (final) · Tue live ₹6.97 L gross",
     na: "$32.46M", naNote: "to Sun 20 Dec · biggest Indian film ever in N. America",
@@ -5318,7 +5318,7 @@ function EdSpark({ pts, w = 72, h = 20, color = ED.red, last = true }) {
 const daysTo = (iso) => { const n = new Date(), [y, m, d] = iso.split("-").map(Number); return Math.round((Date.UTC(y, m - 1, d) - Date.UTC(n.getFullYear(), n.getMonth(), n.getDate())) / 864e5); };
 const fM = v => "$" + (v >= 100 ? v.toFixed(0) : v.toFixed(1)) + "M";
 function useLiveSummary() {
-  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json"), E = useJSON("/eetha-live.json"), DU = useJSON("/dune-live.json"), AT = SHOW_ATHI ? useJSON("/athimanoharam-live.json") : null;
+  const R = useJSON("/ramayana-live-data.json"), Y = useJSON("/ypml-live.json"), MB = useJSON("/maatrubhumi-live.json"), D = useJSON("/doomsday-live.json"), K = useJSON("/king-live.json"), E = useJSON("/eetha-live.json"), DU = useJSON("/dune-live.json"), G5 = useJSON("/golmaal5-live.json"), AT = SHOW_ATHI ? useJSON("/athimanoharam-live.json") : null;
   const out = {};
   // Ramayana (actuals)
   const A = RAMAYANA_TRACKER.actuals;
@@ -5398,6 +5398,9 @@ function useLiveSummary() {
       out.king.bkHi = Math.max(0, bd.findIndex(b => b.status === "active"));
     }
   }
+  // Golmaal 5 (29 Dec 2026, PB: "make sure this shows on the home page"): summary block written into golmaal5-live.json with every count
+  out.g5 = { t:0, usd:0, n:0, shows:0, by:null, days: daysTo("2027-01-08") };
+  if (G5 && G5.summary) { const g = G5.summary; out.g5.t = g.tickets || 0; out.g5.usd = g.usd || 0; out.g5.n = g.countries || 0; out.g5.shows = g.shows || 0; out.g5.by = g.showsByDay || null; }
   // Athimanoharam (20 Dec 2026, PB)
   out.athi = { n:0, sold:0, usd:0, days: daysTo("2026-12-24") };
   if (AT && Array.isArray(AT.countries)) {
@@ -5719,6 +5722,10 @@ function EdModuleGrid({ S }) {
                <>worldwide (industry figure, 26 Dec) · North America $519M+ through Christmas Eve · India <b style={{ color:ED.ink }}>₹448.40 Cr</b> nett, 9 days</>,
                dd ? <MiniBars vals={dd.days} labels={["Thu", "Fri", "Sat", "Sun"]} hi={0} fmt={v => (v / 1e6).toFixed(1) + "M"} /> : null,
                dd ? `Our count: ${(dd.t / 1e6).toFixed(1)}M tickets${dd.usd ? " · " + fU(dd.usd) : ""}, opening 4 days` : "Opening days")}
+          {col("/golmaal5", "/golmaal5-poster.jpg", "GOLMAAL 5", "#0B4A8F", S.g5.days <= 0 ? `In cinemas · day ${1 - S.g5.days}` : `Presales · ${S.g5.days} days to go`, "Golmaal 5",
+               S.g5.usd ? "$" + Math.round(S.g5.usd).toLocaleString("en-US") : "Live",
+               <>presales so far · <b style={{ color:ED.ink }}>{fmtT(S.g5.t)}</b> tickets sold · booking open in {S.g5.n || "—"} countries</>,
+               S.g5.by ? <MiniBars vals={S.g5.by} labels={["Fri 8 Jan", "Sat 9 Jan", "Sun 10 Jan"]} hi={0} fmt={v => String(v)} /> : null, "Shows on sale by day")}
           {col("/dune", "/dune-poster.jpg", "DUNE", "#3a2a12", S.dune.days <= 0 ? `In cinemas · day ${1 - S.dune.days}` : `Presales · ${S.dune.days} days to go`, "Dune: Part Three", "$200M+",
                <>worldwide (industry figure, 23 Dec) · North America $88M · second weekend under way</>,
                null, "Presales tracker")}
@@ -5727,8 +5734,11 @@ function EdModuleGrid({ S }) {
                null, "Actuals tracker")}
           {SHOW_ATHI && col("/athimanoharam", "/athimanoharam-poster.jpg", "ATHIMANOHARAM", "#0E7490", `Presales · ${S.athi.days} days to go`, "Athimanoharam", S.athi.usd ? fU(S.athi.usd) : fmtT(S.athi.sold),
                "presales so far · " + fmtT(S.athi.sold) + " tickets sold · " + S.athi.n + " countries", null, "Mohanlal · Malayalam")}
-          <a href="/ai-in-hollywood-and-bollywood.html" className="ed-gcol" style={{ textDecoration:"none", display:"block", borderLeft:`1px solid ${ED.rule}`, minWidth:0, padding:0, overflow:"hidden", background:"#0b0810" }} aria-label="Lights, Camera, Algorithm — AI in Hollywood and Bollywood"><img src="/ai-cinema-card.jpg" alt="Lights, Camera, Algorithm: AI in Hollywood and Bollywood — a Boxoffy feature" loading="lazy" style={{ display:"block", width:"100%", height:"auto" }} /></a>
         </div>
+        <a href="/ai-in-hollywood-and-bollywood.html" style={{ display:"flex", alignItems:"center", gap:12, textDecoration:"none", padding:"8px 0", color:ED.ink, borderBottom:`1px solid ${ED.rule}` }}>
+          <img src="/ai-cinema-card.jpg" alt="" width={56} height={56} loading="lazy" style={{ width:56, height:56, objectFit:"cover", flexShrink:0 }} />
+          <span style={{ fontFamily:ED.serif, fontSize:14.5 }}><span style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", color:ED.red, marginRight:8 }}>FEATURE</span>Lights, Camera, Algorithm: AI in Hollywood and Bollywood</span>
+        </a>
         <a href="/india-cinema-state-2026.html" style={{ display:"flex", justifyContent:"space-between", gap:10, textDecoration:"none", padding:"8px 0 0", color:ED.ink }}>
           <span style={{ fontFamily:ED.serif, fontSize:14.5 }}><span style={{ fontFamily:ED.sans, fontSize:10.5, fontWeight:700, letterSpacing:"0.1em", color:ED.red, marginRight:8 }}>ANALYSIS</span>The State of Indian Cinema 2026: record revenue, fewer seats</span>
           <span style={{ fontFamily:ED.sans, fontSize:12, color:ED.mute, whiteSpace:"nowrap" }}>12 min →</span>
