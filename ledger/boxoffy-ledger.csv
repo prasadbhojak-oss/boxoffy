@@ -39624,3 +39624,116 @@ king,King,Finland,2026-12-29,,,presale_snapshot,tickets,396,tickets,5988,Boxoffy
 king,King,Czechia,2026-12-29,,,presale_snapshot,tickets,265,tickets,2915,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-29 07:02 CT; held 0; incl held 265 / $2915; baseline 2026-12-29T08:57:47Z: 0 tickets (0 $) at 0.0/hr,2026-12-29T13:02:04Z,deploy:king
 king,King,Slovakia,2026-12-29,,,presale_snapshot,tickets,10,tickets,86,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-29 07:02 CT; held 0; incl held 10 / $86; baseline 2026-12-29T08:57:47Z: 0 tickets (0 $) at 0.0/hr,2026-12-29T13:02:04Z,deploy:king
 king,King,WORLDWIDE,2026-12-29,,,presale_snapshot,tickets,8287387,tickets,30532617,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-29 07:02 CT; held 199494; incl held 8486881 / $31165847; baseline 2026-12-29T08:57:47Z: 8235 tickets (316646 $) at 2022.7/hr,2026-12-29T13:02:04Z,deploy:king
+king,King,India,2026-12-27,,4,day,nett,38,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+king,King,India,2026-12-28,,5,day,nett,15.35,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+king,King,India,2026-12-28,,,to_date,nett,184.9,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+king,King,Worldwide,2026-12-28,,,to_date,gross,357.73,INR_cr,37700000,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+irandu-vaanam,Irandu Vaanam,India,2026-12-28,,4,day,nett,10.85,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+irandu-vaanam,Irandu Vaanam,India,2026-12-28,,,to_date,nett,31.2,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+irandu-vaanam,Irandu Vaanam,Worldwide,2026-12-28,,,to_date,gross,39.2,INR_cr,4100000,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+avengers-doomsday,Avengers: Doomsday,India,2026-12-28,,12,day,nett,5.9,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+avengers-doomsday,Avengers: Doomsday,India,2026-12-28,,,to_date,nett,482.4,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+avengers-doomsday,Avengers: Doomsday,Worldwide,2026-12-28,,,to_date,gross,575.39,INR_cr,60600000,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+athimanoharam,Athimanoharam,India,2026-12-28,,5,day,nett,3.55,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+athimanoharam,Athimanoharam,India,2026-12-28,,,to_date,nett,38.35,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+athimanoharam,Athimanoharam,Worldwide,2026-12-28,,,to_date,gross,78.3,INR_cr,8200000,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+reality,Reality,India,2026-12-28,,4,day,nett,3.5,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+reality,Reality,India,2026-12-28,,,to_date,nett,24.6,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+reality,Reality,Worldwide,2026-12-28,,,to_date,gross,32.6,INR_cr,3400000,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+eetha,Eetha,India,2026-12-28,,25,day,nett,1.4,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+eetha,Eetha,India,2026-12-28,,,to_date,nett,141.25,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+eetha,Eetha,Worldwide,2026-12-28,,,to_date,gross,184.55,INR_cr,19400000,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+dune-part-three,Dune: Part Three,India,2026-12-26,,9,day,nett,2.42,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+dune-part-three,Dune: Part Three,India,2026-12-27,,10,day,nett,2.37,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+dune-part-three,Dune: Part Three,India,2026-12-28,,11,day,nett,1.26,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+dune-part-three,Dune: Part Three,India,2026-12-28,,,to_date,nett,41.49,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+dune-part-three,Dune: Part Three,Worldwide,2026-12-28,,,to_date,gross,49.26,INR_cr,5200000,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+dada,Dada,India,2026-12-28,,5,day,nett,1.2,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+dada,Dada,India,2026-12-28,,,to_date,nett,24.6,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+dada,Dada,Worldwide,2026-12-28,,,to_date,gross,35.2,INR_cr,3700000,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+love-bite,Love Bite,India,2026-12-26,,9,day,nett,2.3,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+love-bite,Love Bite,India,2026-12-27,,10,day,nett,2.27,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+love-bite,Love Bite,India,2026-12-28,,11,day,nett,1.04,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+love-bite,Love Bite,India,2026-12-28,,,to_date,nett,23.91,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+love-bite,Love Bite,Worldwide,2026-12-28,,,to_date,gross,27.66,INR_cr,2900000,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+thagappan,Thagappan,India,2026-12-26,,3,day,nett,1.32,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+thagappan,Thagappan,India,2026-12-27,,4,day,nett,1.5,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+thagappan,Thagappan,India,2026-12-28,,5,day,nett,0.74,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+thagappan,Thagappan,India,2026-12-28,,,to_date,nett,5.91,INR_cr,,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+thagappan,Thagappan,Worldwide,2026-12-28,,,to_date,gross,6.7,INR_cr,700000,Boxoffy India board (industry figure),industry,final,,2026-12-29T13:49Z,import:board
+king,King,India,2026-12-28,,5,day,nett,15.35,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+king,King,India,2026-12-28,2026-12-25,,week,nett,135.65,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+king,King,India,2026-12-28,,,to_date,nett,184.9,INR_cr,,industry figure,industry,final,5 days,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+king,King,India,2026-12-28,,,to_date,gross,221.73,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+king,King,Overseas,2026-12-28,,,to_date,gross,136,INR_cr,,industry figure,industry,final,overseas gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+king,King,Worldwide,2026-12-28,,,to_date,gross,357.73,INR_cr,,industry figure,industry,final,India gross + overseas,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+irandu-vaanam,Irandu Vaanam,India,2026-12-28,,4,day,nett,10.85,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+irandu-vaanam,Irandu Vaanam,India,2026-12-28,2026-12-25,,week,nett,31.2,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+irandu-vaanam,Irandu Vaanam,India,2026-12-28,,,to_date,nett,31.2,INR_cr,,industry figure,industry,final,4 days,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+irandu-vaanam,Irandu Vaanam,India,2026-12-28,,,to_date,gross,36.2,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+irandu-vaanam,Irandu Vaanam,Overseas,2026-12-28,,,to_date,gross,3,INR_cr,,industry figure,industry,final,overseas gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+irandu-vaanam,Irandu Vaanam,Worldwide,2026-12-28,,,to_date,gross,39.2,INR_cr,,industry figure,industry,final,India gross + overseas,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+avengers-doomsday,Avengers: Doomsday,India,2026-12-28,,12,day,nett,5.9,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+avengers-doomsday,Avengers: Doomsday,India,2026-12-28,2026-12-25,,week,nett,51.75,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+avengers-doomsday,Avengers: Doomsday,India,2026-12-28,,,to_date,nett,482.4,INR_cr,,industry figure,industry,final,12 days,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+avengers-doomsday,Avengers: Doomsday,India,2026-12-28,,,to_date,gross,575.39,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+athimanoharam,Athimanoharam,India,2026-12-28,,5,day,nett,3.55,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+athimanoharam,Athimanoharam,India,2026-12-28,2026-12-25,,week,nett,28.85,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+athimanoharam,Athimanoharam,India,2026-12-28,,,to_date,nett,38.35,INR_cr,,industry figure,industry,final,5 days,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+athimanoharam,Athimanoharam,India,2026-12-28,,,to_date,gross,44.7,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+athimanoharam,Athimanoharam,Overseas,2026-12-28,,,to_date,gross,33.6,INR_cr,,industry figure,industry,final,overseas gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+athimanoharam,Athimanoharam,Worldwide,2026-12-28,,,to_date,gross,78.3,INR_cr,,industry figure,industry,final,India gross + overseas,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+reality,Reality,India,2026-12-28,,4,day,nett,3.5,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+reality,Reality,India,2026-12-28,2026-12-25,,week,nett,24.6,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+reality,Reality,India,2026-12-28,,,to_date,nett,24.6,INR_cr,,industry figure,industry,final,4 days,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+reality,Reality,India,2026-12-28,,,to_date,gross,28.6,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+reality,Reality,Overseas,2026-12-28,,,to_date,gross,4,INR_cr,,industry figure,industry,final,overseas gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+reality,Reality,Worldwide,2026-12-28,,,to_date,gross,32.6,INR_cr,,industry figure,industry,final,India gross + overseas,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+eetha,Eetha,India,2026-12-28,,25,day,nett,1.4,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+eetha,Eetha,India,2026-12-28,2026-12-25,,week,nett,9.65,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+eetha,Eetha,India,2026-12-28,,,to_date,nett,141.25,INR_cr,,industry figure,industry,final,25 days,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+eetha,Eetha,India,2026-12-28,,,to_date,gross,167.65,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+eetha,Eetha,Overseas,2026-12-28,,,to_date,gross,16.9,INR_cr,,industry figure,industry,final,overseas gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+eetha,Eetha,Worldwide,2026-12-28,,,to_date,gross,184.55,INR_cr,,industry figure,industry,final,India gross + overseas,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+dune-part-three,Dune: Part Three,India,2026-12-28,,11,day,nett,1.26,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+dune-part-three,Dune: Part Three,India,2026-12-28,2026-12-25,,week,nett,8.32,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+dune-part-three,Dune: Part Three,India,2026-12-28,,,to_date,nett,41.49,INR_cr,,industry figure,industry,final,11 days + Thu 17 Dec previews,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+dune-part-three,Dune: Part Three,India,2026-12-28,,,to_date,gross,49.26,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+dada,Dada,India,2026-12-28,,5,day,nett,1.2,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+dada,Dada,India,2026-12-28,2026-12-25,,week,nett,12.1,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+dada,Dada,India,2026-12-28,,,to_date,nett,24.6,INR_cr,,industry figure,industry,final,5 days,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+dada,Dada,India,2026-12-28,,,to_date,gross,28.7,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+dada,Dada,Overseas,2026-12-28,,,to_date,gross,6.5,INR_cr,,industry figure,industry,final,overseas gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+dada,Dada,Worldwide,2026-12-28,,,to_date,gross,35.2,INR_cr,,industry figure,industry,final,India gross + overseas,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+love-bite,Love Bite,India,2026-12-28,,11,day,nett,1.04,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+love-bite,Love Bite,India,2026-12-28,2026-12-25,,week,nett,8.21,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+love-bite,Love Bite,India,2026-12-28,,,to_date,nett,23.91,INR_cr,,industry figure,industry,final,11 days,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+love-bite,Love Bite,India,2026-12-28,,,to_date,gross,27.66,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+thagappan,Thagappan,India,2026-12-28,,5,day,nett,0.74,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+thagappan,Thagappan,India,2026-12-28,2026-12-25,,week,nett,5.01,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+thagappan,Thagappan,India,2026-12-28,,,to_date,nett,5.91,INR_cr,,industry figure,industry,final,5 days,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+thagappan,Thagappan,India,2026-12-28,,,to_date,gross,6.7,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+amba,Amba,India,2026-12-28,,18,day,nett,0.65,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+amba,Amba,India,2026-12-28,2026-12-25,,week,nett,5.05,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+amba,Amba,India,2026-12-28,,,to_date,nett,18.95,INR_cr,,industry figure,industry,final,18 days,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+amba,Amba,India,2026-12-28,,,to_date,gross,22.07,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+anna-from-mexico,Anna From Mexico,India,2026-12-28,,5,day,nett,0.55,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+anna-from-mexico,Anna From Mexico,India,2026-12-28,2026-12-25,,week,nett,3.9,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+anna-from-mexico,Anna From Mexico,India,2026-12-28,,,to_date,nett,4.59,INR_cr,,industry figure,industry,final,5 days,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+anna-from-mexico,Anna From Mexico,India,2026-12-28,,,to_date,gross,5.14,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+idupu-kayitham,Idupu Kayitham,India,2026-12-28,,18,day,nett,0.48,INR_cr,,industry figure,industry,final,Mon 28 Dec; day-wise table read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+idupu-kayitham,Idupu Kayitham,India,2026-12-28,2026-12-25,,week,nett,3.79,INR_cr,,industry figure,industry,final,"board week Fri 25 - Thu 31 Dec, 4 days so far",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+idupu-kayitham,Idupu Kayitham,India,2026-12-28,,,to_date,nett,36.04,INR_cr,,industry figure,industry,final,18 days,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+idupu-kayitham,Idupu Kayitham,India,2026-12-28,,,to_date,gross,41.39,INR_cr,,industry figure,industry,final,India gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+idupu-kayitham,Idupu Kayitham,Overseas,2026-12-28,,,to_date,gross,6.3,INR_cr,,industry figure,industry,final,overseas gross to Mon 28 Dec,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+idupu-kayitham,Idupu Kayitham,Worldwide,2026-12-28,,,to_date,gross,47.69,INR_cr,,industry figure,industry,final,India gross + overseas,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+king,King,India,2026-12-27,,4,day,nett,38,INR_cr,,industry figure,industry,final,Sun 27 Dec revised from 36.75; read 29 Dec 7:06 PM IST,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+king,King,India,2026-12-27,,,to_date,nett,169.55,INR_cr,,industry figure,industry,final,"4 days, after Sun revision",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+dune-part-three,Dune: Part Three,India,2026-12-26,,9,day,nett,2.42,INR_cr,,industry figure,industry,final,Sat 26 Dec revised from 3.35,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+dune-part-three,Dune: Part Three,India,2026-12-27,,10,day,nett,2.37,INR_cr,,industry figure,industry,final,Sun 27 Dec revised from 3.32,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+love-bite,Love Bite,India,2026-12-26,,9,day,nett,2.3,INR_cr,,industry figure,industry,final,Sat 26 Dec revised from 2.29,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+love-bite,Love Bite,India,2026-12-27,,10,day,nett,2.27,INR_cr,,industry figure,industry,final,Sun 27 Dec revised from 2.19,2026-12-29T13:49Z,inbox:india-board-20261229-0740
+king,King,India,2026-12-29,,6,day,nett,9.04,INR_cr,,industry figure,industry,live,"Tue 29 Dec live, 7 PM IST",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+irandu-vaanam,Irandu Vaanam,India,2026-12-29,,5,day,nett,8.69,INR_cr,,industry figure,industry,live,"Tue 29 Dec live, 7 PM IST",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+reality,Reality,India,2026-12-29,,5,day,nett,2.1,INR_cr,,industry figure,industry,live,"Tue 29 Dec live, 7 PM IST",2026-12-29T13:49Z,inbox:india-board-20261229-0740
+athimanoharam,Athimanoharam,India,2026-12-29,,6,day,nett,1.76,INR_cr,,industry figure,industry,live,"Tue 29 Dec live, 7 PM IST",2026-12-29T13:49Z,inbox:india-board-20261229-0740
