@@ -181,6 +181,10 @@
       "destination": "/ramayana.html"
     },
     {
+      "source": "/golmaal5",
+      "destination": "/golmaal5.html"
+    },
+    {
       "source": "/king",
       "destination": "/king.html"
     },
