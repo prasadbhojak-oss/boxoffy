@@ -42789,3 +42789,8 @@ king,King,Aruba,2026-12-31,,,presale_snapshot,tickets,49,tickets,260,Boxoffy dep
 king,King,Antigua and Barbuda,2026-12-31,,,presale_snapshot,tickets,32,tickets,213,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-31 00:17 CT; held 0; incl held 32 / $213; baseline 2026-12-31T05:52:19Z: 0 tickets (0 $) at 0.0/hr,2026-12-31T06:17:02Z,deploy:king
 king,King,St. Lucia,2026-12-31,,,presale_snapshot,tickets,10,tickets,66,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-31 00:17 CT; held 0; incl held 10 / $66; baseline 2026-12-31T05:52:19Z: 0 tickets (0 $) at 0.0/hr,2026-12-31T06:17:02Z,deploy:king
 king,King,WORLDWIDE,2026-12-31,,,presale_snapshot,tickets,9194239,tickets,40069790,Boxoffy deploy snapshot,ours,partial,deploy 2026-12-31 00:17 CT; held 205131; incl held 9399370 / $40742396; baseline 2026-12-31T05:52:19Z: 0 tickets (-2766712 $) at 0.0/hr,2026-12-31T06:17:02Z,deploy:king
+king,King,India,2026-12-31,,,presale,tickets,8325705,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-31T09:09Z,import:king
+king,King,United States,2026-12-31,,,presale,tickets,262087,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-31T09:09Z,import:king
+king,King,Canada,2026-12-31,,,presale,tickets,97689,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-31T09:09Z,import:king
+king,King,the UK,2026-12-31,,,presale,tickets,150816,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-31T09:09Z,import:king
+king,King,Ireland,2026-12-31,,,presale,tickets,4030,tickets,,Boxoffy listing sweep,ours,partial,,2026-12-31T09:09Z,import:king
