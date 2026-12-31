@@ -43176,3 +43176,9 @@ king,,Canada,2026-12-31,,8,day,tickets,756,tickets,,Boxoffy seat count,ours,part
 king,,Canada,2026-12-31,,8,day,gross,8339,USD,8339,Boxoffy seat count,ours,partial,"Landmark only, US$11.03/ticket",2026-12-31T16:29Z,inbox:king-d8-landmark-20261231-1048
 king,,Canada,2026-12-31,,8,day,tickets,1890,tickets,,Boxoffy seat count,ours,partial,"Cineplex 1,134 (7:18 AM) + Landmark 756 (10:48 AM)",2026-12-31T16:29Z,inbox:king-d8-landmark-20261231-1048
 king,,Canada,2026-12-31,,8,day,gross,20849,USD,20849,Boxoffy seat count,ours,partial,"Cineplex $12,510 + Landmark $8,339",2026-12-31T16:29Z,inbox:king-d8-landmark-20261231-1048
+king,,Canada,2026-12-31,,8,day,tickets,2014,tickets,,Boxoffy seat count,ours,partial,"Cineplex 1,258 (per-show max of 7:18 + 10:32 reads) + Landmark 756",2026-12-31T16:49Z,inbox:king-d8-na-20261231-1050
+king,,Canada,2026-12-31,,8,day,gross,22214,USD,22214,Boxoffy seat count,ours,partial,"2,014 x US$11.03",2026-12-31T16:49Z,inbox:king-d8-na-20261231-1050
+king,,North America,2026-12-31,,8,day,tickets,6995,tickets,,Boxoffy seat count,ours,partial,"US 4,981 + Canada 2,014; 1,118 shows, 524 cinemas, 5.4% full; read to 10:48 AM CT",2026-12-31T16:49Z,inbox:king-d8-na-20261231-1050
+king,,North America,2026-12-31,,8,day,gross,106692,USD,106692,Boxoffy seat count,ours,partial,"US $84,478 + Canada $22,214",2026-12-31T16:49Z,inbox:king-d8-na-20261231-1050
+king,,United States,2026-12-31,,8,day,tickets,4981,tickets,,Boxoffy seat count,ours,partial,"Fandango per-show max across 4 reads to 10:14 AM CT run; 857 shows, 439 cinemas",2026-12-31T16:49Z,inbox:king-d8-us-20261231-1045
+king,,United States,2026-12-31,,8,day,gross,84478,USD,84478,Boxoffy seat count,ours,partial,"4,981 x $16.96",2026-12-31T16:49Z,inbox:king-d8-us-20261231-1045
