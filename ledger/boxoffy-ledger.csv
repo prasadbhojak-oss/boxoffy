@@ -44064,3 +44064,40 @@ king,King,St. Lucia,2027-01-01,,,presale_snapshot,tickets,10,tickets,66,Boxoffy 
 king,King,WORLDWIDE,2027-01-01,,,presale_snapshot,tickets,9791834,tickets,42543067,Boxoffy deploy snapshot,ours,partial,deploy 2027-01-01 13:02 CT; held 205131; incl held 9996965 / $43215654; baseline 2027-01-01T18:22:02Z: 0 tickets (0 $) at 0.0/hr,2027-01-01T19:02:02Z,deploy:king
 king,,USA,2027-01-01,,9,day,tickets,6650,tickets,,Boxoffy seat count,ours,partial,"Fandango 1 PM CT: 609 of 751 shows read, 390 cinemas, 10.9% full; x $16.96 = $112,784",2027-01-01T19:04Z,inbox:king-d9-na-20270101-1300
 king,,Canada,2027-01-01,,9,day,tickets,2462,tickets,,Boxoffy seat count,ours,partial,"Cineplex 162 shows / 62 cinemas, conservative room sizes (range 2,462-4,760); x US$11.03 = $27,156; Landmark not read",2027-01-01T19:04Z,inbox:king-d9-na-20270101-1300
+king,King,India,2027-01-01,,,presale,tickets,9204136,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,United States,2027-01-01,,,presale,tickets,272479,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Canada,2027-01-01,,,presale,tickets,103448,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Saudi Arabia,2027-01-01,,,presale,tickets,54449,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Qatar,2027-01-01,,,presale,tickets,21029,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Kuwait,2027-01-01,,,presale,tickets,20196,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Oman,2027-01-01,,,presale,tickets,22254,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Bahrain,2027-01-01,,,presale,tickets,8101,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Australia,2027-01-01,,,presale,tickets,78258,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,New Zealand,2027-01-01,,,presale,tickets,12263,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Fiji,2027-01-01,,,presale,tickets,27517,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Singapore,2027-01-01,,,presale,tickets,7721,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Malaysia,2027-01-01,,,presale,tickets,91089,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Indonesia,2027-01-01,,,presale,tickets,152421,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Thailand,2027-01-01,,,presale,tickets,3285,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Nepal,2027-01-01,,,presale,tickets,80591,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Sri Lanka,2027-01-01,,,presale,tickets,8936,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Mauritius,2027-01-01,,,presale,tickets,13528,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,South Africa,2027-01-01,,,presale,tickets,22055,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Kenya,2027-01-01,,,presale,tickets,5616,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Nigeria,2027-01-01,,,presale,tickets,767,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Germany,2027-01-01,,,presale,tickets,10612,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Netherlands,2027-01-01,,,presale,tickets,7034,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Belgium,2027-01-01,,,presale,tickets,1768,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,France,2027-01-01,,,presale,tickets,5098,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Austria,2027-01-01,,,presale,tickets,1112,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Italy,2027-01-01,,,presale,tickets,3021,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Sweden,2027-01-01,,,presale,tickets,2915,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Norway,2027-01-01,,,presale,tickets,1991,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Denmark,2027-01-01,,,presale,tickets,1382,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Finland,2027-01-01,,,presale,tickets,728,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Trinidad & Tobago,2027-01-01,,,presale,tickets,1996,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Egypt,2027-01-01,,,presale,tickets,11226,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Iraq,2027-01-01,,,presale,tickets,1867,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Tanzania,2027-01-01,,,presale,tickets,2062,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Uganda,2027-01-01,,,presale,tickets,570,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
+king,King,Maldives,2027-01-01,,,presale,tickets,866,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-01T19:14Z,import:king
