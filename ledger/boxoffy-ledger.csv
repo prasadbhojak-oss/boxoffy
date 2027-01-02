@@ -44907,3 +44907,68 @@ king,King,St. Lucia,2027-01-01,,,presale_snapshot,tickets,21,tickets,138,Boxoffy
 king,King,WORLDWIDE,2027-01-01,,,presale_snapshot,tickets,10803626,tickets,48642111,Boxoffy deploy snapshot,ours,partial,deploy 2027-01-01 23:37 CT; held 205131; incl held 11008757 / $49314466; baseline 2027-01-02T05:27:04Z: 0 tickets (0 $) at 0.0/hr,2027-01-02T05:37:03Z,deploy:king
 king,King,United States,2027-01-02,,,presale,tickets,300821,tickets,,Boxoffy listing sweep,ours,partial,,2027-01-02T07:24Z,import:king
 avengers-doomsday,Avengers: Doomsday,Worldwide,2026-12-31,2026-12-16,,to_date,gross,1700000000,USD,1700000000,Collider,industry,estimate,"global total 'over $1.7 billion', 12th biggest ever, past Inside Out 2 (Collider, 1 Jan); floor figure, day not stated",2027-01-02T13:24Z,inbox:doomsday-nightly-20270102-0630
+irandu-vaanam,Irandu Vaanam,Worldwide,2027-01-01,,,to_date,gross,144.35,INR_cr,15200000,Boxoffy India board (industry figure),industry,final,,2027-01-02T13:54Z,import:board
+king,King,India,2027-01-01,,9,day,nett,15.25,INR_cr,,Boxoffy India board (industry figure),industry,final,,2027-01-02T13:54Z,import:board
+king,King,India,2027-01-01,,,to_date,nett,236.2,INR_cr,,Boxoffy India board (industry figure),industry,final,,2027-01-02T13:54Z,import:board
+jumanji-open-world,Jumanji: Open World,Worldwide,2027-01-01,,,to_date,gross,20.2,INR_cr,2100000,Boxoffy India board (industry figure),industry,final,,2027-01-02T13:54Z,import:board
+reality,Reality,Worldwide,2027-01-01,,,to_date,gross,50.85,INR_cr,5400000,Boxoffy India board (industry figure),industry,final,,2027-01-02T13:54Z,import:board
+avengers-doomsday,Avengers: Doomsday,Worldwide,2027-01-01,,,to_date,gross,600.01,INR_cr,63200000,Boxoffy India board (industry figure),industry,final,,2027-01-02T13:54Z,import:board
+athimanoharam,Athimanoharam,Worldwide,2027-01-01,,,to_date,gross,93.08,INR_cr,9800000,Boxoffy India board (industry figure),industry,final,,2027-01-02T13:54Z,import:board
+eetha,Eetha,Worldwide,2027-01-01,,,to_date,gross,192.06,INR_cr,20200000,Boxoffy India board (industry figure),industry,final,,2027-01-02T13:54Z,import:board
+love-bite,Love Bite,India,2026-12-31,,14,day,nett,0.63,INR_cr,,Boxoffy India board (industry figure),industry,final,,2027-01-02T13:54Z,import:board
+love-bite,Love Bite,India,2027-01-01,,15,day,nett,0.92,INR_cr,,Boxoffy India board (industry figure),industry,final,,2027-01-02T13:54Z,import:board
+love-bite,Love Bite,India,2027-01-01,,,to_date,nett,27.2,INR_cr,,Boxoffy India board (industry figure),industry,final,,2027-01-02T13:54Z,import:board
+love-bite,Love Bite,Worldwide,2027-01-01,,,to_date,gross,31.44,INR_cr,3300000,Boxoffy India board (industry figure),industry,final,,2027-01-02T13:54Z,import:board
+irandu-vaanam,Irandu Vaanam,India,2027-01-01,,8,day,nett,20.95,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+irandu-vaanam,Irandu Vaanam,India,2027-01-01,2027-01-01,,week,nett,20.95,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,Fri 1 - Thu 7 Jan week so far (1 day),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+irandu-vaanam,Irandu Vaanam,India,2027-01-01,,,to_date,nett,90.55,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+irandu-vaanam,Irandu Vaanam,India,2027-01-01,,,to_date,gross,105.1,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India gross,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+irandu-vaanam,Irandu Vaanam,Worldwide,2027-01-01,,,to_date,gross,144.35,INR_cr,15194737,"industry figure (Sacnilk day-wise, BCM12)",industry,final,worldwide gross; usd at Rs95/$ (ours),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+king,King,India,2027-01-01,,9,day,nett,15.25,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+king,King,India,2027-01-01,2027-01-01,,week,nett,15.25,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,Fri 1 - Thu 7 Jan week so far (1 day),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+king,King,India,2027-01-01,,,to_date,nett,236.2,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+king,King,India,2027-01-01,,,to_date,gross,283.19,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India gross,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+jumanji-open-world,Jumanji: Open World,India,2027-01-01,,2,day,nett,9.55,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+jumanji-open-world,Jumanji: Open World,India,2027-01-01,2027-01-01,,week,nett,9.55,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,Fri 1 - Thu 7 Jan week so far (1 day),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+jumanji-open-world,Jumanji: Open World,India,2027-01-01,,,to_date,nett,16.85,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+jumanji-open-world,Jumanji: Open World,India,2027-01-01,,,to_date,gross,20.2,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India gross,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+jumanji-open-world,Jumanji: Open World,Worldwide,2027-01-01,,,to_date,gross,20.2,INR_cr,2126316,"industry figure (Sacnilk day-wise, BCM12)",industry,final,worldwide gross; usd at Rs95/$ (ours),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+reality,Reality,India,2027-01-01,,8,day,nett,5.25,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+reality,Reality,India,2027-01-01,2027-01-01,,week,nett,5.25,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,Fri 1 - Thu 7 Jan week so far (1 day),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+reality,Reality,India,2027-01-01,,,to_date,nett,37.9,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+reality,Reality,India,2027-01-01,,,to_date,gross,43.95,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India gross,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+reality,Reality,Worldwide,2027-01-01,,,to_date,gross,50.85,INR_cr,5352632,"industry figure (Sacnilk day-wise, BCM12)",industry,final,worldwide gross; usd at Rs95/$ (ours),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+avengers-doomsday,Avengers: Doomsday,India,2027-01-01,,16,day,nett,5.05,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+avengers-doomsday,Avengers: Doomsday,India,2027-01-01,2027-01-01,,week,nett,5.05,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,Fri 1 - Thu 7 Jan week so far (1 day),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+avengers-doomsday,Avengers: Doomsday,India,2027-01-01,,,to_date,nett,502.95,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+avengers-doomsday,Avengers: Doomsday,India,2027-01-01,,,to_date,gross,600.01,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India gross,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+avengers-doomsday,Avengers: Doomsday,Worldwide,2027-01-01,,,to_date,gross,600.01,INR_cr,63158947,"industry figure (Sacnilk day-wise, BCM12)",industry,final,worldwide gross; usd at Rs95/$ (ours),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+mysaa,Mysaa,India,2027-01-01,,1,day,nett,3.9,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+mysaa,Mysaa,India,2027-01-01,2027-01-01,,week,nett,3.9,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,Fri 1 - Thu 7 Jan week so far (1 day),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+mysaa,Mysaa,India,2027-01-01,,,to_date,nett,3.9,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+mysaa,Mysaa,India,2027-01-01,,,to_date,gross,4.5,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India gross,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+mysaa,Mysaa,Worldwide,2027-01-01,,,to_date,gross,4.5,INR_cr,473684,"industry figure (Sacnilk day-wise, BCM12)",industry,final,worldwide gross; usd at Rs95/$ (ours),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+jhimma-3,Jhimma 3,India,2027-01-01,,1,day,nett,2.3,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+jhimma-3,Jhimma 3,India,2027-01-01,2027-01-01,,week,nett,2.3,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,Fri 1 - Thu 7 Jan week so far (1 day),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+jhimma-3,Jhimma 3,India,2027-01-01,,,to_date,nett,2.3,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+jhimma-3,Jhimma 3,India,2027-01-01,,,to_date,gross,2.75,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India gross,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+jhimma-3,Jhimma 3,Worldwide,2027-01-01,,,to_date,gross,2.75,INR_cr,289474,"industry figure (Sacnilk day-wise, BCM12)",industry,final,worldwide gross; usd at Rs95/$ (ours),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+athimanoharam,Athimanoharam,India,2027-01-01,,9,day,nett,2.2,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+athimanoharam,Athimanoharam,India,2027-01-01,2027-01-01,,week,nett,2.2,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,Fri 1 - Thu 7 Jan week so far (1 day),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+athimanoharam,Athimanoharam,India,2027-01-01,,,to_date,nett,46.9,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+athimanoharam,Athimanoharam,India,2027-01-01,,,to_date,gross,54.68,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India gross,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+athimanoharam,Athimanoharam,Worldwide,2027-01-01,,,to_date,gross,93.08,INR_cr,9797895,"industry figure (Sacnilk day-wise, BCM12)",industry,final,worldwide gross; usd at Rs95/$ (ours),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+eetha,Eetha,India,2027-01-01,,29,day,nett,2,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+eetha,Eetha,India,2027-01-01,2027-01-01,,week,nett,2,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,Fri 1 - Thu 7 Jan week so far (1 day),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+eetha,Eetha,India,2027-01-01,,,to_date,nett,147.6,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+eetha,Eetha,India,2027-01-01,,,to_date,gross,175.16,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India gross,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+eetha,Eetha,Worldwide,2027-01-01,,,to_date,gross,192.06,INR_cr,20216842,"industry figure (Sacnilk day-wise, BCM12)",industry,final,worldwide gross; usd at Rs95/$ (ours),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+love-bite,Love Bite,India,2027-01-01,,15,day,nett,0.92,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+love-bite,Love Bite,India,2027-01-01,2027-01-01,,week,nett,0.92,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,Fri 1 - Thu 7 Jan week so far (1 day),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+love-bite,Love Bite,India,2027-01-01,,,to_date,nett,27.2,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+love-bite,Love Bite,India,2027-01-01,,,to_date,gross,31.44,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India gross,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+love-bite,Love Bite,Worldwide,2027-01-01,,,to_date,gross,31.44,INR_cr,3309474,"industry figure (Sacnilk day-wise, BCM12)",industry,final,worldwide gross; usd at Rs95/$ (ours),2027-01-02T13:54Z,inbox:india-board-20270102-0745
+king,King,India,2027-01-01,,9,day,shows,9544,count,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+reality,Reality,India,2026-12-31,2026-12-25,,week,nett,32.65,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,"correction: week 1 is 32.65 (Day 7 2.55), earlier row 32.5",2027-01-02T13:54Z,inbox:india-board-20270102-0745
+irandu-vaanam,Irandu Vaanam,Overseas,2027-01-01,,,to_date,gross,39.25,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,India board 2 Jan run,2027-01-02T13:54Z,inbox:india-board-20270102-0745
+love-bite,Love Bite,India,2027-01-01,2026-12-25,,week,nett,10.58,INR_cr,,"industry figure (Sacnilk day-wise, BCM12)",industry,final,week 2 Fri 25-Thu 31 Dec,2027-01-02T13:54Z,inbox:india-board-20270102-0745
