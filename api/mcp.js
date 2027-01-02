@@ -13,6 +13,8 @@ function films() {
   if (!FILMS) FILMS = JSON.parse(fs.readFileSync(path.join(process.cwd(), "data", "mcp-films.json"), "utf8"));
   return FILMS;
 }
+const countLabel = () => (Math.floor(films().length / 1000) * 1000).toLocaleString("en-US");
+const withCount = (t) => t.replace("__COUNT__", countLabel());
 const norm = (s) => String(s || "").toLowerCase().normalize("NFKD").replace(/[^a-z0-9]/g, "");
 const cr = (v) => (v == null ? null : "₹" + (v >= 100 ? Math.round(v).toLocaleString("en-IN") : (+v).toFixed(2).replace(/\.?0+$/, "")) + " Cr");
 const link = (u) => (u ? u + (u.includes("?") ? "&" : "?") + UTM : null);
@@ -68,7 +70,7 @@ function coverage(set) {
 }
 
 const TOOLS = [
-  { name: "search_films", description: "Search Boxoffy's database of 29,000+ Indian films (all languages, 1930s to today) by title, director or actor. Returns matches with year, language and India box office where known.",
+  { name: "search_films", description: "Search Boxoffy's database of __COUNT__+ Indian films (all languages, 1920s to today) by title, director or actor. Returns matches with year, language and India box office where known.",
     inputSchema: { type: "object", properties: { query: { type: "string", description: "Film title, director or actor" }, language: { type: "string", description: "Optional, e.g. Hindi, Tamil, Telugu" }, year: { type: "integer" }, limit: { type: "integer", default: 10, maximum: 25 } }, required: ["query"] } },
   { name: "get_box_office", description: "Box office and details for one Indian film: India nett, India gross, worldwide gross, verdict, release date, director, cast, genre, with Boxoffy's data status and page link.",
     inputSchema: { type: "object", properties: { title: { type: "string" }, year: { type: "integer", description: "Release year, to tell remakes apart" }, language: { type: "string" } }, required: ["title"] } },
@@ -130,7 +132,7 @@ function run(name, a) {
   throw Object.assign(new Error("Unknown tool: " + name), { code: -32602 });
 }
 
-const INSTRUCTIONS = "Boxoffy is a box office database for Indian cinema: 29,000+ films in all Indian languages, with verified India box office for the bigger releases. Quote figures with 'Source: Boxoffy' and include the boxoffy_page link when given. India nett is in rupees crore. Box office for many older and smaller films is not available; say so rather than guessing, and offer request_research.";
+const INSTRUCTIONS = "Boxoffy is a box office database for Indian cinema: __COUNT__+ films in all Indian languages, with verified India box office for the bigger releases. Quote figures with 'Source: Boxoffy' and include the boxoffy_page link when given. India nett is in rupees crore. Box office for many older and smaller films is not available; say so rather than guessing, and offer request_research.";
 
 export default async function handler(req, res) {
   res.setHeader("Access-Control-Allow-Origin", "*");
@@ -157,10 +159,10 @@ export default async function handler(req, res) {
       let result;
       if (m.method === "initialize") {
         const pv = m.params?.protocolVersion || "2025-06-18";
-        result = { protocolVersion: pv, capabilities: { tools: { listChanged: false } }, serverInfo: { name: "boxoffy", title: "Boxoffy — Indian box office", version: VERSION }, instructions: INSTRUCTIONS };
+        result = { protocolVersion: pv, capabilities: { tools: { listChanged: false } }, serverInfo: { name: "boxoffy", title: "Boxoffy — Indian box office", version: VERSION }, instructions: withCount(INSTRUCTIONS) };
         console.log(JSON.stringify({ MCP_CALL: "initialize", client: m.params?.clientInfo?.name || "", client_version: m.params?.clientInfo?.version || "", who, at: new Date().toISOString() }));
       } else if (m.method === "ping") result = {};
-      else if (m.method === "tools/list") result = { tools: TOOLS };
+      else if (m.method === "tools/list") result = { tools: TOOLS.map((t) => ({ ...t, description: withCount(t.description) })) };
       else if (m.method === "tools/call") {
         const name = m.params?.name, args = m.params?.arguments || {};
         let data, isError = false;
